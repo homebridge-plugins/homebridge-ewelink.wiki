@@ -19,6 +19,6 @@
   * Garage Doors
   * Blinds
   * Cameras
-* Roadmap]]
+* Roadmap
 * Support and Feedback
 * [[Credits]]
