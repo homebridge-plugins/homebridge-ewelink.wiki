@@ -1,0 +1,24 @@
+### Menu
+* [[Home]]
+* [[Installation]]
+* [[Configuration]]
+* [[Beta Version]]
+* Features
+  * [[Connection Methods]]
+* [[Supported Devices]]
+  * Switches
+  * Light Bulbs
+  * Light Switches
+  * Outlets
+  * Sensors
+  * [[RF Bridge]]
+  * ZigBee Bridge
+  * Thermostats
+  * Fans
+  * Sprinklers
+  * Garage Doors
+  * Blinds
+  * Cameras
+* Roadmap]]
+* Support and Feedback
+* [[Credits]]
