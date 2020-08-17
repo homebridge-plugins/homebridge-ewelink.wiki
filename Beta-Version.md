@@ -5,12 +5,12 @@ To switch between the different versions you can use Homebridge Config UI X to u
 ### Beta Version ([homebridge-ewelink-beta](https://github.com/thepotterfamily/homebridge-ewelink-beta))
 To change to the beta version:
 ```bash
-$ sudo npm uninstall homebridge-ewelink-sonoff -g
+$ sudo npm uninstall homebridge-ewelink -g
 $ sudo npm install homebridge-ewelink-beta -g
 ```
-### Stable Version (homebridge-ewelink-sonoff)
+### Stable Version (homebridge-ewelink)
 To change to the stable version:
 ```bash
 $ sudo npm uninstall homebridge-ewelink-beta -g
-$ sudo npm install homebridge-ewelink-sonoff -g
+$ sudo npm install homebridge-ewelink -g
 ```
