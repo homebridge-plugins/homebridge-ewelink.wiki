@@ -1,3 +1,4 @@
+I am gradually adding to this wiki!
 ### Menu
 * [[Home]]
 * [[Installation]]
@@ -19,6 +20,6 @@
   * Garage Doors
   * Blinds
   * Cameras
-* Roadmap
+* [[Roadmap]]
 * Support and Feedback
 * [[Credits]]
