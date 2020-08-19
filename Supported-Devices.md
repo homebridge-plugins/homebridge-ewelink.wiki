@@ -14,7 +14,7 @@ The plugin **should** work with Sonoff outlets. Unfortunately there is no native
 The plugin **should** work with the sensors listed below. Sensors connected to an RF Bridge can also be exposed (see below).
 - **Supported:** DW1 (via RF Bridge), DW2
 ### 🟢 RF Bridge
-The plugin **should** work with the Sonoff RF Bridge, by default exposing each connected device as a motion sensor. Different types of sensors and buttons can be set up with the [[Configuration]].
+The plugin **should** work with the Sonoff RF Bridge, exposing buttons and sensors to Homebridge. Different types of sensors can be set up with the [[Configuration]].
 ### 🟠 ZigBee Bridge
 The plugin **should** work with the Sonoff ZigBee Bridge with the following sub-devices:
 - **Supported:** ZB Door/Window Sensor
