@@ -1,12 +1,11 @@
-The RF bridge will initially expose all its sub-devices as motion sensors. You can then use the configuration to change the device type. The valid options are:
+The RF bridge will expose buttons as switches and sensors as motion sensors by default. You can use the configuration to change the sensor types. The valid options are:
 - `water` for a leak sensor
 - `smoke` for a smoke detector
 - `co` for a carbon monoxide detector
 - `co2` for a carbon dioxide detector
 - `contact` for a contact sensor (this can be further customised in the Home app as a door/window/garage sensor)
-- `occupancy` for an occupancy sensor
-- `motion` for a motion sensor (this is the default option), or
-- `button` for a button.
+- `occupancy` for an occupancy sensor, or
+- `motion` for a motion sensor (this is the default option).
 
 ### 1/3 - Find `RF Bridge Device ID` and `Sensor Device ID`
 To enable different device types, you will need to find the `RF Bridge Device ID` and the `Sensor Device ID`. These can be found from the "Accessories" page in the Homebridge Config UI.
@@ -37,7 +36,7 @@ Or if you feel confident editing the Homebridge config.json file directly, a con
 <td align="center"><code>[]</code></td>
 <td>
 
-Values for `type` can be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy`, `motion` and `button`.
+Values for `type` can be `motion`, `water`, `smoke`, `co`, `co2`, `contact`, and `occupancy`.
 
 Example:
 ```json
@@ -49,7 +48,7 @@ Example:
    },
    {
       "deviceId": "10009553c8", 
-      "type": "button",
+      "type": "co2",
       "fullDeviceId": "10009553c8SW2"
    }
 ]
