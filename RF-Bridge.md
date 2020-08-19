@@ -1,4 +1,4 @@
-The RF bridge will expose buttons as switches and sensors as motion sensors by default. You can use the configuration to change the sensor types. The valid options are:
+The RF bridge will expose buttons as switches, and sensors as motion sensors by default. You can use the configuration to change the sensor types. The valid options are:
 - `water` for a leak sensor
 - `smoke` for a smoke detector
 - `co` for a carbon monoxide detector
