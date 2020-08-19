@@ -1,6 +1,6 @@
 Here is a list of features I would like to add to this project. Please feel free to submit an issue on here if you have any further suggestions!
 ### Features
-🔴 Groupings for RF Bridge buttons mirroring their grouping in the eWeLink app
+🟠 Groupings for RF Bridge buttons mirroring their grouping in the eWeLink app
 
 🔴 Show power consumption for outlets (visible through the Eve app)
 
