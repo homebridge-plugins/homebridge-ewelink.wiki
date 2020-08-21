@@ -6,7 +6,8 @@ I am gradually adding to this wiki!
 * [[Beta Version]]
 * Features
   * [[Connection Methods]]
-* [[How to guides]]
+* How to guides
+  * [[How to copy homebridge logs]]
 * [[Supported Devices]]
   * Switches
   * Light Bulbs
