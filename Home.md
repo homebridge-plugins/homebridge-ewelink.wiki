@@ -6,7 +6,7 @@ I am gradually adding to this wiki!
 * [[Beta Version]]
 * Features
   * [[Connection Methods]]
-* How to guides
+* How-to Guides
   * [[How to copy homebridge logs]]
   * [[How to enable/disable plugin extended logging]]
 * [[Supported Devices]]
