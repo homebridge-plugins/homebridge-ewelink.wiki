@@ -8,6 +8,7 @@ I am gradually adding to this wiki!
   * [[Connection Methods]]
 * How to guides
   * [[How to copy homebridge logs]]
+  * [[How to enable/disable plugin extended logging]]
 * [[Supported Devices]]
   * Switches
   * Light Bulbs
