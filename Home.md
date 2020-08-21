@@ -6,6 +6,7 @@ I am gradually adding to this wiki!
 * [[Beta Version]]
 * Features
   * [[Connection Methods]]
+* [[How to guides]]
 * [[Supported Devices]]
   * Switches
   * Light Bulbs
