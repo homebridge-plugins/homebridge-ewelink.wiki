@@ -20,5 +20,4 @@
   * Blinds
   * Cameras
 * [[Roadmap]]
-* Support and Feedback
 * [[Credits]]
