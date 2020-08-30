@@ -24,5 +24,4 @@ I am gradually adding to this wiki!
   * Blinds
   * Cameras
 * [[Roadmap]]
-* Support and Feedback
 * [[Credits]]
