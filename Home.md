@@ -1,5 +1,8 @@
-I am gradually adding to this wiki!
-### Menu
+I am gradually adding to this wiki.
+
+### Support
+If you are experiencing issues with this plugin or have a suggestion then please [create an issue](https://github.com/bwp91/homebridge-ewelink/issues) here on GitHub.
+### Main Menu
 * [[Home]]
 * [[Installation]]
 * [[Configuration]]
