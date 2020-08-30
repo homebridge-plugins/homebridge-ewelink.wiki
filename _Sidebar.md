@@ -1,5 +1,4 @@
 **Setup**
-* [[Home]]
 * [[Installation]]
 * [[Configuration]]
 * [[Beta Version]]
