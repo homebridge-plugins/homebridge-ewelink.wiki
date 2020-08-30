@@ -4,20 +4,7 @@
 * [[Configuration]]
 * [[Beta Version]]
 * Features
+  * [[Supported Devices]]
   * [[Connection Methods]]
-* [[Supported Devices]]
-  * Switches
-  * Light Bulbs
-  * Light Switches
-  * Outlets
-  * Sensors
-  * [[RF Bridge]]
-  * ZigBee Bridge
-  * Thermostats
-  * Fans
-  * Sprinklers
-  * Garage Doors
-  * Blinds
-  * Cameras
 * [[Roadmap]]
 * [[Credits]]
