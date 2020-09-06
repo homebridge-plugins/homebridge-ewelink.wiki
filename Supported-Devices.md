@@ -34,4 +34,5 @@ The plugin **should** work with the following devices (albeit not Sonoff), expos
 ### 🟠 Blinds
 - **Needs Testing:** Blinds (with a Sonoff two-channel device)
 ### 🟢 Cameras
-The Sonoff camera (GK-200MP2-B) is not natively supported with this plugin but can be added to Homebridge using the homebridge-ffmpeg plugin. Please see [[this article|How-to-set-up-Sonoff-Camera]] for more details.
+The Sonoff camera is not natively supported with this plugin but can be added to Homebridge using the homebridge-ffmpeg plugin. Please see [[this article|How-to-set-up-Sonoff-Camera]] for more details.
+- **Available:** GK-200MP2-B
