@@ -14,7 +14,7 @@ The plugin **should** work with Sonoff outlets. Unfortunately there is no native
 The plugin **should** work with the sensors listed below. Sensors connected to an RF Bridge can also be exposed (see below).
 - **Supported:** DW1 (via RF Bridge), DW2
 ### 🟢 RF Bridge
-The plugin **should** work with the Sonoff RF Bridge, exposing buttons and sensors to Homebridge. Different types of sensors can be set up with the [[Configuration]].
+The plugin **should** work with the Sonoff RF Bridge, exposing buttons and sensors to Homebridge. Different types of sensors can be set up with instructions detailed in [[this article|How-to-set-up-RF-Bridge-sensors]].
 ### 🟠 ZigBee Bridge
 The plugin **should** work with the Sonoff ZigBee Bridge with the following sub-devices:
 - **Supported:** ZB Door/Window Sensor
@@ -33,5 +33,5 @@ The plugin **should** work with the following devices (albeit not Sonoff), expos
 - **Coming Soon:** Garage Doors (with a Sonoff two-channel device)
 ### 🟠 Blinds
 - **Needs Testing:** Blinds (with a Sonoff two-channel device)
-### 🔴 Cameras
-I currently have no plans to support the Sonoff camera (GK-200MP2-B) or the [eWeLink Camera](https://help.ewelink.cc/hc/en-us/articles/360025017471-Use-your-phone-as-IP-camera). I hope to add some documentation on how these can be used with the [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) plugin.
+### 🟢 Cameras
+The Sonoff camera (GK-200MP2-B) is not natively supported with this plugin but can be added to Homebridge using the homebridge-ffmpeg plugin. Please see [[this article|How-to-set-up-Sonoff-Camera]] for more details.
