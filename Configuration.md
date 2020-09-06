@@ -86,7 +86,7 @@ Example:
 <td align="center"><code>[]</code></td>
 <td>
 
-Values for `type` can be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy`, `motion` and `button`.
+Values for `type` can be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` and `motion`.
 
 Example:
 ```json
@@ -98,7 +98,7 @@ Example:
    },
    {
       "deviceId": "10009553c8", 
-      "type": "button",
+      "type": "contact",
       "fullDeviceId": "10009553c8SW2"
    }
 ]
