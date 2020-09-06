@@ -1,5 +1,5 @@
 **Setup**
-* [[Installation]]
+* [[Installation (Homebridge)]]
 * [[Configuration]]
 * [[Beta Version]]
 
