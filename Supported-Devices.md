@@ -26,7 +26,7 @@ The plugin **should** work with Sonoff Thermostat devices, exposing a temperatur
 The plugin **should** work with Sonoff Fan devices, giving you control of the fan light and four speed states for the fan (off, low, medium and high).
 - **Supported:** iFan02, iFan03
 ### 🟢 Sprinklers
-The plugin **should** work with the following devices (albeit not Sonoff), exposing valve accessories in Homebridge.
+The plugin **should** work with the following devices, exposing valve accessories in Homebridge.
 - **Supported:** [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
 ### 🟠 Garage Doors
 - **Needs Testing:** Garage Doors (with a Sonoff one-channel device and optional Sonoff DW2 sensor)
@@ -34,5 +34,5 @@ The plugin **should** work with the following devices (albeit not Sonoff), expos
 ### 🟠 Blinds
 - **Needs Testing:** Blinds (with a Sonoff two-channel device)
 ### 🟢 Cameras
-The Sonoff camera is not natively supported with this plugin but can be added to Homebridge using the homebridge-ffmpeg plugin. Please see [[this article|How-to-set-up-Sonoff-Camera]] for more details.
+The Sonoff camera is not natively supported with this plugin but can be added to Homebridge using the homebridge-camera-ffmpeg plugin. Please see [[this article|How-to-set-up-Sonoff-Camera]] for more details.
 - **Available:** GK-200MP2-B
