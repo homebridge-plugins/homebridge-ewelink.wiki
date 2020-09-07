@@ -62,7 +62,7 @@ All of these settings are optional - just pick and choose the ones you require.
 <td align="center"><code>[]</code></td>
 <td>
 
-Values for `type` can be `garage` or `blind`. Value for `setup` must be `"oneSwitch"`. Value for `operationTime` is the amount of time in deciseconds that the blind or garage door takes to open/close. Value for `inched` is `bool` depending on whether switch has inching setup in your eWeLink app. `sensorId` is optional.
+Values for `type` can be `garage` or `blind`. Value for `setup` must be `"oneSwitch"`. Value for `operationTime` is the amount of time in deciseconds that the blind or garage door takes to open/close. `sensorId` is optional.
 
 Example:
 ```json
@@ -72,8 +72,7 @@ Example:
       "type": "garage",
       "sensorId": "10009553c9",
       "setup": "oneSwitch",
-      "operationTime": 75,
-      "inched": false
+      "operationTime": 75
    }
 ]
 ```
