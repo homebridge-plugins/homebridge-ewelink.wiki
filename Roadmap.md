@@ -4,7 +4,9 @@ Here is a list of features I would like to add to this project. Please feel free
 
 🔴 Show power consumption for outlets (visible through the Eve app)
 
-🟠 ~~Perform LAN discovery every X minutes in case of device IP changes~~ Update IP address of LAN mode supported devices if the IP changes
+🟢 Lock accessory type for "door unlock" buttons added in 2.25.*
+
+🟢 Update IP address of LAN mode supported devices if the IP changes added in 2.25.*
 
 🟢 Groupings for RF Bridge buttons mirroring their grouping in the eWeLink app added in 2.23.*
 
