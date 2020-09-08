@@ -62,7 +62,7 @@ All of these settings are optional - just pick and choose the ones you require.
 <td align="center"><code>[]</code></td>
 <td>
 
-Values for `type` can be `garage` or `blind`. Value for `setup` must be `"oneSwitch"`. Value for `operationTime` is the amount of time in deciseconds that the blind or garage door takes to open/close. `sensorId` is optional.
+Value for `type` must be `garage`, `blind` or `lock`. Value for `setup` must be `"oneSwitch"` or `"twoSwitch"`. Value for `operationTime` is the amount of time in deciseconds that the blind or garage door takes to open/close or the lock stays unlocked for. `sensorId` is optional.
 
 Example:
 ```json
@@ -70,9 +70,9 @@ Example:
    {
       "deviceId": "10009553c8",
       "type": "garage",
-      "sensorId": "10009553c9",
       "setup": "oneSwitch",
-      "operationTime": 75
+      "operationTime": 75,
+      "sensorId": "10009553c9"
    }
 ]
 ```
