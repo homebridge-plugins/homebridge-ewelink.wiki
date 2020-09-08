@@ -2,7 +2,7 @@
 The plugin **should** work with Sonoff switches (single and multi-channel).
 - **Supported:** BASIC, MINI, 4CH
 ### 🟢 Light Bulbs
-The plugin **should** work with Sonoff bulbs and LED strips, giving you control of the brightness and colour (🇬🇧!) of your device.
+The plugin **should** work with Sonoff bulbs and LED strips, giving you control of the brightness and colour of your device.
 - **Supported:** B1, L1
 ### 🟢 Light Switches
 The plugin **should** work with Sonoff light and dimmer switches, and will be exposed as lights in Homebridge.
@@ -15,10 +15,9 @@ The plugin **should** work with the sensors listed below. Sensors connected to a
 - **Supported:** DW1 (via RF Bridge), DW2
 ### 🟢 RF Bridge
 The plugin **should** work with the Sonoff RF Bridge, exposing buttons and sensors to Homebridge. Different types of sensors can be set up with instructions detailed in [[this article|How-to-set-up-RF-Bridge-sensors]].
-### 🟠 ZigBee Bridge
+### 🟢 ZigBee Bridge
 The plugin **should** work with the Sonoff ZigBee Bridge with the following sub-devices:
-- **Supported:** ZB Door/Window Sensor
-- **Coming Soon:** ZB Switch, ZB Temp Sensor, ZB Motion Sensor, ZB Basic, ZB Lite
+- **Supported:** ZB Door/Window Sensor, ZB Switch, ZB Temp Sensor, ZB Motion Sensor
 ### 🟢 Thermostats
 The plugin **should** work with Sonoff Thermostat devices, exposing a temperature sensor, a humidity sensor (if the device supports it) and a switch in Homebridge for the connected device.
 - **Supported:** TH10, TH16
@@ -29,10 +28,15 @@ The plugin **should** work with Sonoff Fan devices, giving you control of the fa
 The plugin **should** work with the following devices, exposing valve accessories in Homebridge.
 - **Supported:** [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
 ### 🟠 Garage Doors
-- **Needs Testing:** Garage Doors (with a Sonoff one-channel device and optional Sonoff DW2 sensor)
-- **Coming Soon:** Garage Doors (with a Sonoff two-channel device and optional Sonoff DW2 sensor)
+Extra configuration is needed to set up garage doors. Please refer to [[the configuration|Configuration]].
+- **Needs Testing:** Garage Doors with a Sonoff one-channel device and optional Sonoff DW2 sensor
+- **Coming Soon:** Garage Doors with a Sonoff two-channel device and optional Sonoff DW2 sensor
 ### 🟠 Blinds
-- **Needs Testing:** Blinds (with a Sonoff two-channel device)
+Extra configuration is needed to set up blinds. Please refer to [[the configuration|Configuration]].
+- **Needs Testing:** Blinds with a Sonoff two-channel device
+### 🟢 Locks
+Extra configuration is needed to set up locks. Please refer to [[the configuration|Configuration]].
+- **Supported:** Single lock with a Sonoff one-channel device to mimic a "door-unlock" button
 ### 🟢 Cameras
 The Sonoff camera is not natively supported with this plugin but can be added to Homebridge using the homebridge-camera-ffmpeg plugin. Please see [[this article|How-to-set-up-Sonoff-Camera]] for more details.
 - **Available:** GK-200MP2-B
