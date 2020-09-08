@@ -30,7 +30,7 @@ The plugin **should** work with the following devices, exposing valve accessorie
 - **Supported:** [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
 ### 🟠 Garage Doors
 - **Needs Testing:** Garage Doors (with a Sonoff one-channel device and optional Sonoff DW2 sensor)
-- **Coming Soon:** Garage Doors (with a Sonoff two-channel device)
+- **Coming Soon:** Garage Doors (with a Sonoff two-channel device and optional Sonoff DW2 sensor)
 ### 🟠 Blinds
 - **Needs Testing:** Blinds (with a Sonoff two-channel device)
 ### 🟢 Cameras
