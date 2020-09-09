@@ -27,9 +27,9 @@ The plugin **should** work with Sonoff Fan devices, giving you control of the fa
 ### 🟢 Sprinklers
 The plugin **should** work with the following devices, exposing valve accessories in Homebridge.
 - **Supported:** [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
-### 🟠 Garage Doors
+### 🟢 Garage Doors
 Extra configuration is needed to set up garage doors. Please refer to [[the configuration|Configuration]].
-- **Needs Testing:** Garage Doors with a Sonoff one-channel device and optional Sonoff DW2 sensor
+- **Supported:** Garage Doors with a Sonoff one-channel device and optional Sonoff DW2 sensor
 - **Coming Soon:** Garage Doors with a Sonoff two-channel device and optional Sonoff DW2 sensor
 ### 🟠 Blinds
 Extra configuration is needed to set up blinds. Please refer to [[the configuration|Configuration]].
