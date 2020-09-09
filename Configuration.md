@@ -13,6 +13,8 @@ Add the following to your Homebridge configuration file in the appropriate place
 
 ### Additional Configuration
 All of these settings are optional - just pick and choose the ones you require.
+
+The following entries are also available to configure through the `homebridge-config-ui-x` plugin settings interface.
 <table>
 <thead>
 <th>Entry</th>
@@ -103,6 +105,61 @@ Example:
 ]
 ```
 
+</td>
+</tr>
+</table>
+
+The following entries are **not** available to configure through the `homebridge-config-ui-x` plugin settings interface. They can only be added by directly editing the config json file.
+
+<table>
+<thead>
+<th>Entry</th>
+<th>Type</th>
+<th>Default</th>
+<th>Explanation</th>
+</thead>
+<tr>
+<td><code>nameOverride</code></td>
+<td align="center"><code>object</code></td>
+<td align="center"><code>{}</code></td>
+<td>
+
+You can override the default name that accessories are given when added to Homebridge. Example:
+```json
+{
+   "10009553c8": "Bedroom Lamp"
+}
+```
+Another example with multiple devices:
+```json
+{
+   "10009553c8": "Bedroom Lamp",
+   "10009553c7": "Bathroom Light",
+   "10009553b6": "Kitchen RF Bridge"
+}
+```
+</td>
+</tr>
+<tr>
+<td><code>ipOverride</code></td>
+<td align="center"><code>object</code></td>
+<td align="center"><code>{}</code></td>
+<td>
+
+You can override a device's IP (for LAN mode) which can be useful for example if you have devices located on a VLAN. Example:
+```json
+{
+   "10009553c8": "192.168.1.14"
+}
+```
+Another example with multiple devices:
+```json
+{
+   "10009553c8": "192.168.1.14",
+   "10009553c7": "192.168.1.17",
+   "10009553b6": "192.168.1.23"
+}
+```
 </td>
 </tr>
 </table>
