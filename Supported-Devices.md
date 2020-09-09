@@ -29,12 +29,12 @@ The plugin **should** work with the following devices, exposing valve accessorie
 - **Supported:** [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
 ### 🟢 Garage Doors
 Extra configuration is needed to set up garage doors. Please refer to [[the configuration|Configuration]].
-- **Supported:** Garage Doors with a Sonoff one-channel device and optional Sonoff DW2 sensor
-- **Coming Soon:** Garage Doors with a Sonoff two-channel device and optional Sonoff DW2 sensor
+- **Supported:** Garage doors with a Sonoff one-channel device and optional Sonoff DW2 sensor
+- **Supported:** Garage doors with a Sonoff multi-channel device and optional Sonoff DW2 sensor (channel 0 for up motor and channel 1 for down motor)
 ### 🟠 Blinds
 Extra configuration is needed to set up blinds. Please refer to [[the configuration|Configuration]].
 - **Coming Soon:** Blinds with a Sonoff one-channel device
-- **Coming Soon:** Blinds with a Sonoff two-channel device
+- **Coming Soon:** Blinds with a Sonoff multi-channel device
 ### 🟢 Locks
 Extra configuration is needed to set up locks. Please refer to [[the configuration|Configuration]].
 - **Supported:** Single lock with a Sonoff one-channel device to mimic a "door-unlock" button
