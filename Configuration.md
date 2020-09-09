@@ -87,7 +87,7 @@ Example:
 <td align="center"><code>[]</code></td>
 <td>
 
-Values for `type` can be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` and `motion`.
+Value for `type` must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` and `motion`.
 
 Example:
 ```json
