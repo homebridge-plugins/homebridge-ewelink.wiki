@@ -2,7 +2,7 @@ Here is a list of features I would like to add to this project. Please feel free
 ### Features
 
 
-🔴 Show power consumption for outlets (visible through the Eve app)
+🟠 Show power consumption for outlets (visible through the Eve app)
 
 🟢 Lock accessory type for "door unlock" buttons added in 2.25.*
 
@@ -21,4 +21,4 @@ Here is a list of features I would like to add to this project. Please feel free
 
 🟠 Feature under construction
 
-🔴 Feature I would need help with implementing (from a scripting point of view)
+🔴 Feature I would like to add in the future
