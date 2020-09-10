@@ -21,5 +21,4 @@ Here is a list of features I would like to add to this project. Please feel free
 
 🟠 Feature under construction
 
-🔴 Feature I hope to implement one day
-
+🔴 Feature I would need help with implementing (from a scripting point of view)
