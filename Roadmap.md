@@ -1,6 +1,7 @@
 Here is a list of features I would like to add to this project. Please feel free to submit an issue on here if you have any further suggestions!
 ### Features
 
+🔴 Historical records in Eve app for: thermostats, contact sensors, motion sensors and switches. Energy to have reset and total consumption.
 
 🟠 Show power consumption for outlets (visible through the Eve app)
 
