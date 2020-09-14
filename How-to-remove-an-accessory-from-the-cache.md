@@ -9,7 +9,7 @@ Click on the `⋮` in the top right hand corner and click on `Homebridge Setting
 
 ![Homebridge Settings](https://user-images.githubusercontent.com/43026681/93014435-ff043c80-f5a8-11ea-9431-ebe3e71a2206.png)
 ### 2. Go to `Manage Cached Accessories`
-From the `Homebridge Settings` page, scroll down to the `Manage Cached Accessories` section. Click the box to open the `Remove Single Cached Accessory` option. If you don't see this section then you probably don't have Homebridge [installed as a service](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command)
+From the `Homebridge Settings` page, scroll down to the `Manage Cached Accessories` section. Click the box to open the `Remove Single Cached Accessory` option. If you don't see this section then you probably don't have Homebridge [installed as a service].(https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command)
 
 ![Manage Cached Accessories](https://user-images.githubusercontent.com/43026681/93014440-0e838580-f5a9-11ea-9764-31f5b139f3f7.png)
 ### 3. Remove the accessory
