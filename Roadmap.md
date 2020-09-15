@@ -1,6 +1,8 @@
 Here is a list of features I would like to add to this project. Please feel free to submit an issue on here if you have any further suggestions!
 ### Features
 
+🟠 Battery information for all ZigBee devices, the DW1 sensor and DW2 sensor
+
 🟢 Historical records in Eve app for power usage (Sonoff POW) and temperature/humidity (TH10/TH16) added in 2.26.*
 
 🟢 Show power consumption for outlets (visible through the Eve app) added in 2.26.*
