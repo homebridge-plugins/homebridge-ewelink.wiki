@@ -1,7 +1,9 @@
 Here is a list of features I would like to add to this project. Please feel free to submit an issue on here if you have any further suggestions!
 ### Features
 
-🟠 Battery information for all ZigBee devices and DW2 sensor
+🟠 Ability to hide SW0 (master switches) or multi channel devices
+
+🟢 Battery information for all ZigBee devices and DW2 sensor added in 2.27.*
 
 🟢 Historical records in Eve app for power usage (Sonoff POW) and temperature/humidity (TH10/TH16) added in 2.26.*
 
