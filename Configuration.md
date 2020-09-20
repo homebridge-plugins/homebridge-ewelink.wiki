@@ -146,7 +146,7 @@ Another example with multiple devices:
 <td align="center"><code>{}</code></td>
 <td>
 
-You can override a device's IP (for LAN mode) which can be useful for example if you have devices located on a VLAN. Example:
+Devices that support LAN mode will have their IP addresses automatically discovered. You can use this setting to override a device's IP which can be useful for example if you have devices located on a VLAN. Example:
 ```json
 {
    "10009553c8": "192.168.1.14"
