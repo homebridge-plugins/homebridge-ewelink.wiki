@@ -64,7 +64,7 @@ The following entries are also available to configure through the `homebridge-co
 <td align="center"><code>[]</code></td>
 <td>
 
-Value for `type` must be `garage`, `blind` or `lock`. Value for `setup` must be `"oneSwitch"` or `"twoSwitch"` for garage doors, `"oneSwitch"` for blinds, and can be any value for locks. Value for `operationTime` is the amount of time in deciseconds that the blind or garage door takes to open/close or the lock stays unlocked for. `sensorId` is optional.
+Value for `type` must be `garage`, `blind` or `lock`. Value for `setup` must be `"oneSwitch"` or `"twoSwitch"` for garage doors, `"twoSwitch"` for blinds, and can be any value for locks. Value for `operationTime` is the amount of time in deciseconds that the blind or garage door takes to open/close or the lock stays unlocked for. `sensorId` is optional and can only be used with a garage door setup.
 
 Example:
 ```json
