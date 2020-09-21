@@ -33,8 +33,7 @@ Extra configuration is needed to set up garage doors. Please refer to [[the conf
 - **Supported:** Garage doors with a Sonoff multi-channel device (channel 0 for up motor and channel 1 for down motor) and optional Sonoff DW2 sensor
 ### 🟠 Blinds
 Extra configuration is needed to set up blinds. Please refer to [[the configuration|Configuration]].
-- **Coming Soon:** Blinds with a Sonoff one-channel device
-- **Coming Soon:** Blinds with a Sonoff multi-channel device
+- **Coming Soon:** Blinds with a Sonoff multi-channel device (channel 0 for up motor and channel 1 for down motor)
 ### 🟢 Locks
 Extra configuration is needed to set up locks. Please refer to [[the configuration|Configuration]].
 - **Supported:** Single lock with a Sonoff one-channel device to mimic a "door-unlock" button
