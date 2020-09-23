@@ -32,8 +32,8 @@ The plugin **should** work with the following devices, exposing valve accessorie
 - **Supported:** Garage doors with a Sonoff one-channel device and optional Sonoff DW2 sensor
 - **Supported:** Garage doors with a Sonoff multi-channel device (channel 0 for up motor and channel 1 for down motor) and optional Sonoff DW2 sensor
 - **Coming Soon:** GD-DC5 garage door device
-### 🟠 Blinds
-- **Coming Soon:** KING-Q4 blind/curtain cover switch
+### 🟢 Blinds
+- **Supported:** KING-Q4 
 > Extra configuration is needed to set up the following blind setups. Please refer to [[the configuration|Configuration]].
 - **Coming Soon:** Blinds with a Sonoff multi-channel device (channel 0 for up motor and channel 1 for down motor)
 ### 🟢 Locks
