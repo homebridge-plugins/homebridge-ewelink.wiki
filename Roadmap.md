@@ -1,7 +1,7 @@
 Here is a list of features I would like to add to this project. Please feel free to submit an issue on here if you have any further suggestions!
 ### Features
 
-🟠 Ability to hide SW0 (master switches) of multi channel devices
+🟢 Ability to hide SW0 (master switches) of multi channel devices added in 3.0.*
 
 🟢 Battery information for all ZigBee devices and DW2 sensor added in 2.27.*
 
