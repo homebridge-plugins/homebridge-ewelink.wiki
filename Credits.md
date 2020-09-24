@@ -1,6 +1,3 @@
-### Sponsors (by initials)
-- GM
-- VV
 ### Device Owners
 - @ozzyobr - for his continued support throughout, e.g. his work with colour conversion, his help with supporting the L1 LED strip.
 - @attarawnneh - for his hours of patience whilst we trialled and errored with the RF Bridge - we got there I hope!
