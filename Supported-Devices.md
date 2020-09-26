@@ -35,7 +35,7 @@ The plugin **should** work with the following devices, exposing valve accessorie
 ### 🟢 Blinds
 - **Supported:** KING-Q4 
 > Extra configuration is needed to set up the following blind setups. Please refer to [[the configuration|Configuration]].
-- **Coming Soon:** Blinds with a Sonoff multi-channel device (channel 0 for up motor and channel 1 for down motor)
+- **Supported:** Blinds with a Sonoff multi-channel device (channel 0 for up motor and channel 1 for down motor)
 ### 🟢 Locks
 > Extra configuration is needed to set up the following lock setups. Please refer to [[the configuration|Configuration]].
 - **Supported:** Single lock with a Sonoff one-channel device to mimic a "door-unlock" button
