@@ -41,10 +41,28 @@ The following entries are also available to configure through the `homebridge-co
 <td>A list of eWeLink devices to hide from Homebridge. For example <code>"10009553c8"</code> or multiple devices separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
 </tr>
 <tr>
+<td><code>hideMasters</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If set to <code>true</code>, the 'SW0' accessory of multi-channel light and switch devices will be hidden from Homebridge.</td>
+</tr>
+<tr>
 <td><code>hideFromHB</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
 <td>A list of device channels to hide from Homebridge. For example <code>"10009553c8SW1"</code> or multiple channels separated with a comma <code>"10009553c8SW1,10009553c9SW2"</code>.</td>
+</tr>
+<tr>
+<td><code>disableHTTPRefresh</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If set to <code>true</code>, devices will not be refreshed with their most recent status from eWeLink when Homebridge starts. This setting can be useful for users who block their devices from accessing the internet.</td>
+</tr>
+<tr>
+<td><code>lowBattThreshold</code></td>
+<td align="center"><code>integer</code></td>
+<td align="center"><code>25</code></td>
+<td>Homebridge will set the low battery status for supported devices when the device battery reaches this pecentage level.</td>
 </tr>
 <tr>
 <td><code>sensorTimeLength</code></td>
@@ -57,6 +75,30 @@ The following entries are also available to configure through the `homebridge-co
 <td align="center"><code>integer</code></td>
 <td align="center"><code>120</code></td>
 <td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and Homebridge receiving the notification.</td>
+</tr>
+<tr>
+<td><code>valveTimeLength</code></td>
+<td align="center"><code>integer</code></td>
+<td align="center"><code>20</code></td>
+<td>The default number of seconds that irrigation valves will run for.</td>
+</tr>
+<tr>
+<td><code>inUsePowerThreshold</code></td>
+<td align="center"><code>integer</code></td>
+<td align="center"><code>0</code></td>
+<td>Homebridge will set the 'In Use' status of outlet devices to true when the wattage is above this number.</td>
+</tr>
+<tr>
+<td><code>hideTHSwitch</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If enabled, the switch for the TH10/TH16 devices will be hidden from Homebridge.</td>
+</tr>
+<tr>
+<td><code>hideZBLDPress</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If enabled, double and long press options will be hidden for the ZigBee button.</td>
 </tr>
 <tr>
 <td><code>groups</code></td>
