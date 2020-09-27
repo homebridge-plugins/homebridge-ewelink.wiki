@@ -77,12 +77,6 @@ The following entries are also available to configure through the `homebridge-co
 <td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and Homebridge receiving the notification.</td>
 </tr>
 <tr>
-<td><code>valveTimeLength</code></td>
-<td align="center"><code>integer</code></td>
-<td align="center"><code>20</code></td>
-<td>The default number of seconds that irrigation valves will run for.</td>
-</tr>
-<tr>
 <td><code>inUsePowerThreshold</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>0</code></td>
@@ -106,7 +100,7 @@ The following entries are also available to configure through the `homebridge-co
 <td align="center"><code>[]</code></td>
 <td>
 
-Value for `type` must be `garage`, `blind` or `lock`. Value for `setup` must be `"oneSwitch"` or `"twoSwitch"` for garage doors, `"twoSwitch"` for blinds, and can be any value for locks. Value for `operationTime` is the amount of time in deciseconds that the blind or garage door takes to open/close or the lock stays unlocked for. `sensorId` is optional and can only be used with a garage door setup.
+Value for `type` must be `garage`, `blind`, `lock` or `valve`. Value for `setup` must be `"oneSwitch"` or `"twoSwitch"` for garage doors, `"twoSwitch"` for blinds, and can be any value for locks and valves. Value for `operationTime` is the amount of time in deciseconds that the blind or garage door takes to open/close, that the lock stays unlocked for or the valve opens for. `sensorId` is optional and can only be used with a garage door setup.
 
 Example:
 ```json
