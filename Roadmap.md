@@ -3,9 +3,7 @@ Here is a list of features I would like to add to this project. Please feel free
 
 🔴 Eachen Garage Door Opener GD-DC5
 
-🔴 Eachen Switch Module ST-DC2 [Issue #99](https://github.com/bwp91/homebridge-ewelink/issues/99)
-
-🟠 Window blind configuration using two channels of a multi-channel Sonoff device
+🟢 Window blind configuration using two channels of a multi-channel Sonoff device added in 3.1.*
 
 🟢 Ability to hide SW0 (master switches) of multi channel devices added in 3.0.*
 
