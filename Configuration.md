@@ -169,15 +169,17 @@ The following entries are **not** available to configure through the `homebridge
 You can override the default name that accessories are given when added to Homebridge. Example:
 ```json
 {
-   "10009553c8": "Bedroom Lamp"
+   "10009553c8SW0": "Bedroom Lamp"
 }
 ```
 Another example with multiple devices:
 ```json
 {
-   "10009553c8": "Bedroom Lamp",
-   "10009553c7": "Bathroom Light",
-   "10009553b6": "Kitchen RF Bridge"
+   "10009553c8SWX": "Bedroom Lamp",
+   "10009553c7SW0": "Bathroom Lights",
+   "10009553c7SW1": "Bathroom Light 1",
+   "10009553c7SW2": "Bathroom Light 2",
+   "10009553b6SWX": "Kitchen RF Bridge"
 }
 ```
 </td>
