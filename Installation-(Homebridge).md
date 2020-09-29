@@ -1,4 +1,4 @@
-> Please note you will need to uninstall any previous homebridge-ewelink plugins before installing this version. I would also recommend clearing the accessory cache if you had a previous homebridge-ewelink plugin installed.
+> Please note you will need to uninstall any previous homebridge-ewelink-* plugins before installing this version. I would also recommend clearing the accessory cache if you had a previous homebridge-ewelink-* plugin installed.
 ### 1. Install
 #### - Using Homebridge Config UI X
 Simply go to the "Plugins" page, search `homebridge-ewelink` and click "Install".
