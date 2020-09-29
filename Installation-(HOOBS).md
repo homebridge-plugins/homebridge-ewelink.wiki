@@ -1,3 +1,5 @@
+> Please note you will need to uninstall any previous homebridge-ewelink-* plugins before installing this version. I would also recommend clearing the accessory cache if you had a previous homebridge-ewelink-* plugin installed.
+
 ### 1. Install
 #### - Using HOOBS
 * From the "Plugins" tab, click on "Search" and search for `homebridge-ewelink`.
