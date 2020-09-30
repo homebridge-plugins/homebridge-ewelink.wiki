@@ -17,7 +17,7 @@ The plugin **should** work with the sensors listed below. Sensors connected to a
 The plugin **should** work with the Sonoff RF Bridge, exposing buttons and sensors to Homebridge. Different types of sensors can be set up with instructions detailed in [[this article|How-to-set-up-RF-Bridge-sensors]].
 ### 🟢 Zigbee Bridge
 The plugin **should** work with the Sonoff Zigbee Bridge with the subdevices listed below.
-- **Supported:** ZB Door/Window Sensor, ZB Switch, ZB Temp Sensor, ZB Motion Sensor
+- **Supported:** Zb Door/Window Sensor, Zb Switch, Zb Temp Sensor, Zb Motion Sensor
 ### 🟢 Thermostats
 The plugin **should** work with eWeLink Thermostat devices, exposing a temperature sensor, a humidity sensor (if the device supports it) and a switch in Homebridge for the connected device. Historical data can be viewed through the Eve app.
 - **Supported:** Sonoff TH10/TH16
