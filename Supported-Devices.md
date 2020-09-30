@@ -25,7 +25,7 @@ The plugin **should** work with Sonoff Thermostat devices, exposing a temperatur
 The plugin **should** work with Sonoff Fan devices, giving you control of the fan light and four speed states for the fan (off, low, medium and high).
 - **Supported:** iFan02, iFan03
 ### 🟢 Sprinklers
-The plugin **should** work with the following devices, exposing valve accessories in Homebridge.
+> Extra configuration is needed to set up the following sprinkler/irrigation systems. Please refer to [[the configuration|Configuration]].
 - **Supported:** [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
 ### 🟢 Garage Doors
 > Extra configuration is needed to set up the following garage door setups. Please refer to [[the configuration|Configuration]].
