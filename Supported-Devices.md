@@ -29,9 +29,9 @@ The plugin **should** work with Sonoff Fan devices, giving you control of the fa
 - **Supported:** [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
 ### 🟢 Garage Doors
 > Extra configuration is needed to set up the following garage door setups. Please refer to [[the configuration|Configuration]].
+- **Supported:** GD-DC5 garage door device
 - **Supported:** Garage doors with a Sonoff one-channel device and optional Sonoff DW2 sensor
 - **Supported:** Garage doors with a Sonoff multi-channel device (channel 0 for up motor and channel 1 for down motor) and optional Sonoff DW2 sensor
-- **Coming Soon:** GD-DC5 garage door device
 ### 🟢 Blinds
 - **Supported:** KING-Q4 
 > Extra configuration is needed to set up the following blind setups. Please refer to [[the configuration|Configuration]].
