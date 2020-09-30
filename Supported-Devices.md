@@ -6,7 +6,7 @@ The plugin **should** work with eWeLink compatible bulbs and LED strips, giving 
 - **Supported:** Sonoff B1, Sonoff L1
 ### 🟢 Light Switches
 The plugin **should** work with eWeLink compatible light and dimmer switches, and will be exposed as lights in Homebridge.
-- **Supported:** Sonoff T1-1C/T1-2C/T1-3C/TX-1C/TX-2C/TX-3C, Sonoff Slampher, Sonoff D1 KING-M4
+- **Supported:** Sonoff T1-1C/T1-2C/T1-3C/TX-1C/TX-2C/TX-3C, Sonoff Slampher, Sonoff D1, KingArt KING-M4
 ### 🟢 Outlets
 The plugin **should** work with eWeLink compatible outlets. Power usage data and history can be viewed through the Eve app (Apple Home app does not support this).
 - **Supported:** Sonoff POW, Sonoff S26
@@ -33,7 +33,7 @@ The plugin **should** work with eWeLink compatible Fan devices, giving you contr
 - **Supported:** Garage doors with a generic eWeLink compatible one-channel device and optional Sonoff DW2 sensor
 - **Supported:** Garage doors with a generic eWeLink compatible multi-channel device (channel 0 for up motor and channel 1 for down motor) and optional Sonoff DW2 sensor
 ### 🟢 Blinds
-- **Supported:** KING-Q4 
+- **Supported:** KingArt KING-Q4 
 > Extra configuration is needed to set up the following blind setups. Please refer to [[the configuration|Configuration]].
 - **Supported:** Blinds with a generic eWeLink compatible multi-channel device (channel 0 for up motor and channel 1 for down motor)
 ### 🟢 Locks
