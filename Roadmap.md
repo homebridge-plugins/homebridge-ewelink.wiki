@@ -1,7 +1,7 @@
 Here is a list of features I would like to add to this project. Please feel free to submit an issue on here if you have any further suggestions!
 ### Features
 
-🔴 Eachen Garage Door Opener GD-DC5
+🟠 Eachen Garage Door Opener GD-DC5
 
 🟢 Window blind configuration using two channels of a multi-channel Sonoff device added in 3.1.*
 
