@@ -6,7 +6,7 @@
 
 **Features**
 * [[Supported Devices]]
-* [[Custom Accessory Simulations]]
+* [[Accessory Simulations]]
 * [[Connection Methods]]
 
 **About**
