@@ -24,8 +24,6 @@ The plugin **should** work with eWeLink Thermostat devices, exposing a temperatu
 ### 🟢 Fans
 The plugin **should** work with eWeLink compatible Fan devices, giving you control of the fan light and four speed states for the fan (off, low, medium and high).
 - **Supported:** Sonoff iFan02/iFan03
-### 🟢 Sprinklers
-Please refer to [[Accessory Simulations]] for information on how to set up a sprinkler accessory.
 ### 🟢 Garage Doors
 Please refer to [[Accessory Simulations]] for information on how to set up a garage door accessory.
 ### 🟢 Blinds
@@ -34,6 +32,8 @@ Please refer to [[Accessory Simulations]] for information on how to set up a gar
 Please refer to [[Accessory Simulations]] for information on how to set up a different blind accessory.
 ### 🟢 Locks
 Please refer to [[Accessory Simulations]] for information on how to set up a lock accessory.
+### 🟢 Sprinklers
+Please refer to [[Accessory Simulations]] for information on how to set up a sprinkler accessory.
 ### 🟢 Cameras
 The Sonoff camera is not natively supported with this plugin but can be added to Homebridge using the homebridge-camera-ffmpeg plugin. Please see [[this article|How-to-set-up-Sonoff-Camera]] for more details.
 - **Available:** GK-200MP2-B
