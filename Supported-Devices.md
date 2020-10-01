@@ -25,19 +25,19 @@ The plugin **should** work with eWeLink Thermostat devices, exposing a temperatu
 The plugin **should** work with eWeLink compatible Fan devices, giving you control of the fan light and four speed states for the fan (off, low, medium and high).
 - **Supported:** Sonoff iFan02/iFan03
 ### 🟢 Sprinklers
-> Extra configuration is needed to set up the following sprinkler/irrigation systems. Please refer to [[the configuration|Configuration]].
+> The following sprinkler/irrigation systems require extra configuration. Please refer to [[Accessory Simulations].
 - **Supported:** [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
 ### 🟢 Garage Doors
-> Extra configuration is needed to set up the following garage door setups. Please refer to [[the configuration|Configuration]].
+> The following garage door setups require extra configuration. Please refer to [[Accessory Simulations].
 - **Supported:** GD-DC5 garage door device
 - **Supported:** Garage doors with a generic eWeLink compatible one-channel device and optional Sonoff DW2 sensor
 - **Supported:** Garage doors with a generic eWeLink compatible multi-channel device (channel 0 for up motor and channel 1 for down motor) and optional Sonoff DW2 sensor
 ### 🟢 Blinds
 - **Supported:** KingArt KING-Q4 
-> Extra configuration is needed to set up the following blind setups. Please refer to [[the configuration|Configuration]].
+> The following blind setups require extra configuration. Please refer to [[Accessory Simulations].
 - **Supported:** Blinds with a generic eWeLink compatible multi-channel device (channel 0 for up motor and channel 1 for down motor)
 ### 🟢 Locks
-> Extra configuration is needed to set up the following lock setups. Please refer to [[the configuration|Configuration]].
+> The following lock setups require extra configuration. Please refer to [[Accessory Simulations].
 - **Supported:** Single lock with a eWeLink compatible generic one-channel device to mimic a "door-unlock" button
 ### 🟢 Cameras
 The Sonoff camera is not natively supported with this plugin but can be added to Homebridge using the homebridge-camera-ffmpeg plugin. Please see [[this article|How-to-set-up-Sonoff-Camera]] for more details.
