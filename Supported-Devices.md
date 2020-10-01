@@ -1,6 +1,6 @@
 ### 🟢 Switches
 The plugin **should** work with eWeLink compatible switches (single and multi-channel).
-- **Supported:** Sonoff BASIC, Sonoff MINI, Sonoff 4CH
+- **Supported:** Sonoff BASIC, Sonoff DUAL, Sonoff MINI, Sonoff 4CH
 ### 🟢 Light Bulbs
 The plugin **should** work with eWeLink compatible bulbs and LED strips, giving you control of the brightness and colour of your device.
 - **Supported:** Sonoff B1, Sonoff L1
