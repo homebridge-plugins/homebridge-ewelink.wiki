@@ -29,7 +29,8 @@ Please refer to [[Accessory Simulations]] for information on how to set up a spr
 ### 🟢 Garage Doors
 Please refer to [[Accessory Simulations]] for information on how to set up a garage door accessory.
 ### 🟢 Blinds
-- **Supported:** KingArt KING-Q4 
+- **Supported:** KingArt KING-Q4
+
 Please refer to [[Accessory Simulations]] for information on how to set up a different blind accessory.
 ### 🟢 Locks
 Please refer to [[Accessory Simulations]] for information on how to set up a lock accessory.
