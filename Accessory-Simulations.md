@@ -5,7 +5,7 @@ Please do take note as these accessory simulations require specific setup and co
 
 ⚠️ This page is incomplete and will contain more information very soon!
 
-### 🟢 Garage Door
+### 🟢 Garage Doors
 - **Supported:** GD-DC5 garage door device
 - **Supported:** Garage doors with a generic eWeLink compatible one-channel device and optional Sonoff DW2 sensor
 - **Supported:** Garage doors with a generic eWeLink compatible multi-channel device (channel 0 for up motor and channel 1 for down motor) and optional Sonoff DW2 sensor
