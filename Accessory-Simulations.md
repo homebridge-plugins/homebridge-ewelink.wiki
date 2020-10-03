@@ -8,14 +8,18 @@ Please do take note as these accessory simulations require specific setup and co
 ***
 
 ### 🟢 Garage Doors - Using Eachen GD-DC5
-This device can be exposed to HomeKit as a garage door opener. It is important to have the sensor mounted as the HomeKit OPEN/CLOSED status is based off this. The following configuration is needed:
-
-![Configuration Example](https://user-images.githubusercontent.com/43026681/94925929-e86e4880-04b7-11eb-97dc-a163dae738d6.png)
+This device can be exposed to HomeKit as a garage door opener. It is important to have the sensor mounted as the HomeKit OPEN/CLOSED status is based off this.
 
 ***
 
 ### 🟢 Garage Doors - Using a generic one-channel device
-Optional Sonoff DW2 sensor
+> It is important to have the device "inched" via the eWeLink app (I would recommend 0.5 seconds).
+
+Your garage door must be able to respond to this "pulse" by starting to move up/down and then stopping with another "pulse". The plugin will send an initial request to turn the switch ON (and then be turned off by the eWeLink "inching" setting) and the garage door will start moving. The plugin will then send another request to turn the switch ON (and then be turned off by the eWeLink "inching" setting) after the `operationTime` configuration setting to stop the garage door moving after the appropriate time.
+
+Since it is impossible for the switch to report the correct position of the garage door to Homebridge, the plugin relies on a cached state which changes each time the garage door is opened/closed. There may be times when this becomes out of sync. If this happens, please make sure the garage door is fully closed, then remove the accessory from the Homebridge cache using [[this guide|How-to-remove-an-accessory-from-the-cache]]. The accessory will be added again with a CLOSED status which will match the garage door.
+
+It is possible to use a Sonoff DW2 sensor to determine the correct position of the garage door.
 
 ***
 
