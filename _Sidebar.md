@@ -10,6 +10,7 @@
 * [[Connection Methods]]
 
 **About**
+* [About Me](https://github.com/sponsors/bwp91)
 * [Support Request](https://github.com/bwp91/homebridge-ewelink/issues/new/choose)
 * [[Roadmap]]
 * [[Credits]]
