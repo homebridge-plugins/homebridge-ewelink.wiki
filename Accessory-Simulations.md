@@ -24,8 +24,14 @@ It is possible to use a Sonoff DW2 sensor to determine the correct position of t
 ***
 
 ### 🟢 Garage Doors - Using a generic multi-channel device
-(channel 0 for up motor and channel 1 for down motor)
-and optional Sonoff DW2 sensor
+> It is important to have:
+> * channel 0 connected to the "up" motor and channel 1 connected to the "down" motor, and
+> * both channels "inched" via the eWeLink app (I would recommend 0.5 seconds).
+
+Your garage door must be able to respond to this "pulse" by starting to move up/down and then stopping with another "pulse". The plugin will send an initial request to turn the switch ON (and then be turned off by the eWeLink "inching" setting) and the garage door will start moving. The plugin will then send another request to turn the switch ON (and then be turned off by the eWeLink "inching" setting) after the `operationTime` configuration setting to stop the garage door moving after the appropriate time.
+
+It is possible to use a Sonoff DW2 sensor to determine the correct position of the garage door.
+
 
 ***
 
