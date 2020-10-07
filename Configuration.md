@@ -155,6 +155,12 @@ The following entries are **not** available to configure through the `homebridge
 <th>Explanation</th>
 </thead>
 <tr>
+<td><code>disablePlugin</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>Setting this to `true` will disable the plugin from loading when Homebridge (re)starts, also removing any eWeLink accessories.</td>
+</tr>
+<tr>
 <td><code>nameOverride</code></td>
 <td align="center"><code>object</code></td>
 <td align="center"><code>{}</code></td>
