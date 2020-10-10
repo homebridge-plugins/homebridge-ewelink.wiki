@@ -2,8 +2,6 @@ Here is a list of features I would like to add to this project. Please feel free
 ### Features
 🟠 Accessory simulation using a generic four channel device to control two garage doors
 
-🟠 Add the GD-DC5 as an optional sensor for a garage door
-
 🟢 Eachen Garage Door Opener GD-DC5 added in 3.2.*
 
 🟢 Window blind configuration using two channels of a multi-channel Sonoff device added in 3.1.*
