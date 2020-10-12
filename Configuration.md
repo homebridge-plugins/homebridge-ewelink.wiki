@@ -162,47 +162,47 @@ The following entries are **not** available to configure through the `homebridge
 </tr>
 <tr>
 <td><code>nameOverride</code></td>
-<td align="center"><code>object</code></td>
-<td align="center"><code>{}</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
 <td>
 
 You can override the default name that accessories are given when added to Homebridge. Example:
 ```json
-{
-   "10009553c8SWX": "Bedroom Lamp"
-}
+[
+   { "fullDeviceId": "10009553c8SWX", "deviceName": "Bedroom Lamp" }
+]
 ```
 Another example with multiple devices:
 ```json
-{
-   "10009553c8SWX": "Bedroom Lamp",
-   "10009553c7SW0": "Bathroom Lights",
-   "10009553c7SW1": "Bathroom Light 1",
-   "10009553c7SW2": "Bathroom Light 2",
-   "10009553b6SWX": "Kitchen RF Bridge"
-}
+[
+   { "fullDeviceId": "10009553c8SWX", "deviceName": "Bedroom Lamp" },
+   { "fullDeviceId": "10009553c7SW0", "deviceName": "Bathroom Lights" },
+   { "fullDeviceId": "10009553c7SW1", "deviceName": "Bathroom Light 1" },
+   { "fullDeviceId": "10009553c7SW2", "deviceName": "Bathroom Light 2" },
+   { "fullDeviceId": "10009553b6SWX", "deviceName": "Kitchen RF Bridge" }
+]
 ```
 </td>
 </tr>
 <tr>
 <td><code>ipOverride</code></td>
-<td align="center"><code>object</code></td>
-<td align="center"><code>{}</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
 <td>
 
 Devices that support LAN mode will have their IP addresses automatically discovered. You can use this setting to override a device's IP which can be useful for example if you have devices located on a VLAN. Example:
 ```json
-{
-   "10009553c8": "192.168.1.14"
-}
+[
+   { "deviceId": "10009553c8", "deviceIP": "192.168.1.14" }
+]
 ```
 Another example with multiple devices:
 ```json
-{
-   "10009553c8": "192.168.1.14",
-   "10009553c7": "192.168.1.17",
-   "10009553b6": "192.168.1.23"
-}
+[
+   { "deviceId": "10009553c8", "deviceIP": "192.168.1.14" },
+   { "deviceId": "10009553c7", "deviceIP": "192.168.1.17" },
+   { "deviceId": "10009553b6", "deviceIP": "192.168.1.23" }
+]
 ```
 </td>
 </tr>
