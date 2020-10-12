@@ -41,16 +41,10 @@ The following entries are also available to configure through the `homebridge-co
 <td>A list of eWeLink devices to hide from Homebridge. For example <code>"10009553c8"</code> or multiple devices separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
 </tr>
 <tr>
-<td><code>hideMasters</code></td>
+<td><code>hideChanFromHB</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If set to <code>true</code>, the 'SW0' accessory of multi-channel light and switch devices will be hidden from Homebridge.</td>
-</tr>
-<tr>
-<td><code>hideFromHB</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of device channels to hide from Homebridge. For example <code>"10009553c8SW1"</code> or multiple channels separated with a comma <code>"10009553c8SW1,10009553c9SW2"</code>.</td>
+<td>A list of light/switch channels to hide from Homebridge. For example <code>"10009553c8SW0"</code> or multiple channels separated with a comma <code>"10009553c8SW0,10009553c8SW1,10009553c9SW2"</code>.</td>
 </tr>
 <tr>
 <td><code>disableHTTPRefresh</code></td>
