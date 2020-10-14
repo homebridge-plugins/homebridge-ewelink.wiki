@@ -42,8 +42,8 @@ The following entries are also available to configure through the `homebridge-co
 </tr>
 <tr>
 <td><code>hideChanFromHB</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>""</code></td>
 <td>A list of light/switch channels to hide from Homebridge. For example <code>"10009553c8SW0"</code> or multiple channels separated with a comma <code>"10009553c8SW0,10009553c8SW1,10009553c9SW2"</code>.</td>
 </tr>
 <tr>
