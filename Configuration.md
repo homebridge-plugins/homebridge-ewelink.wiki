@@ -62,7 +62,7 @@ The following entries are also available to configure through the `homebridge-co
 <td><code>disableEveLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If set to <code>true</code>, switch, thermostat and power readings will not be logged to the Eve App.</td>
+<td>If set to <code>true</code>, switch, thermostat and power readings will not be logged to the Eve app.</td>
 </tr>
 <tr>
 <td><code>lowBattThreshold</code></td>
