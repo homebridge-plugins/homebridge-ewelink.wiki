@@ -68,13 +68,7 @@ The following entries are also available to configure through the `homebridge-co
 <td><code>lowBattThreshold</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>25</code></td>
-<td>Homebridge will set the low battery status for supported devices when the device battery reaches this pecentage level.</td>
-</tr>
-<tr>
-<td><code>sensorTimeLength</code></td>
-<td align="center"><code>integer</code></td>
-<td align="center"><code>2</code></td>
-<td>The number of seconds which the sensor tile in the Home app will light up for if a sensor detects something.</td>
+<td>Homebridge will set the low battery status for supported devices when the device battery reaches this percentage level.</td>
 </tr>
 <tr>
 <td><code>sensorTimeDifference</code></td>
@@ -129,7 +123,7 @@ Example:
 <td align="center"><code>[]</code></td>
 <td>
 
-Value for `type` must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` and `motion`.
+Value for `type` must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` or `motion`. Value for `sensorTimeLength` must be an integer and is the number of seconds that the sensor will be activated for in HomeKit.
 
 Example:
 ```json
@@ -137,12 +131,14 @@ Example:
    {
       "deviceId": "10009553c8",
       "type": "water",
-      "fullDeviceId": "10009553c8SW1"
+      "fullDeviceId": "10009553c8SW1",
+      "sensorTimeLength": 60
    },
    {
       "deviceId": "10009553c8", 
       "type": "contact",
-      "fullDeviceId": "10009553c8SW2"
+      "fullDeviceId": "10009553c8SW2",
+      "sensorTimeLength": 10
    }
 ]
 ```
