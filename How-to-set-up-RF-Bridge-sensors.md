@@ -36,7 +36,7 @@ Or if you feel confident editing the Homebridge config.json file directly, a con
 <td align="center"><code>[]</code></td>
 <td>
 
-Values for `type` can be `motion`, `water`, `smoke`, `co`, `co2`, `contact`, and `occupancy`.
+Values for `type` must be `motion`, `water`, `smoke`, `co`, `co2`, `contact`, or `occupancy`. Value for `sensorTimeLength` must be an integer and is the number of seconds that the sensor will be activated for in HomeKit.
 
 Example:
 ```json
@@ -44,12 +44,14 @@ Example:
    {
       "deviceId": "10009553c8",
       "type": "water",
-      "fullDeviceId": "10009553c8SW1"
+      "fullDeviceId": "10009553c8SW1",
+      "sensorTimeLength": 60
    },
    {
       "deviceId": "10009553c8", 
       "type": "co2",
-      "fullDeviceId": "10009553c8SW2"
+      "fullDeviceId": "10009553c8SW2",
+      "sensorTimeLength": 10
    }
 ]
 ```
