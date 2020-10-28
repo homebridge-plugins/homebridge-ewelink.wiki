@@ -208,4 +208,10 @@ The following entries are **not** available to configure through the `homebridge
 <td align="center"><code>false</code></td>
 <td>Setting this to <code>true</code> will disable the plugin from loading when Homebridge (re)starts, also removing any eWeLink accessories.</td>
 </tr>
+<tr>
+<td><code>resetRFBridge</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>Setting this to <code>true</code> will remove and re-add all RF Bridges that you have in Homebridge. This can be useful when adding/removing sensors to the RF Bridge and need to 'refresh' the sub-devices in Homebridge.</td>
+</tr>
 </table>
