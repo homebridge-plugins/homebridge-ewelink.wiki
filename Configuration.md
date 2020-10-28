@@ -145,23 +145,6 @@ Example:
 
 </td>
 </tr>
-</table>
-
-The following entries are **not** available to configure through the `homebridge-config-ui-x` plugin settings interface. They can only be added by directly editing the config json file.
-
-<table>
-<thead>
-<th>Entry</th>
-<th>Type</th>
-<th>Default</th>
-<th>Explanation</th>
-</thead>
-<tr>
-<td><code>disablePlugin</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>Setting this to <code>true</code> will disable the plugin from loading when Homebridge (re)starts, also removing any eWeLink accessories.</td>
-</tr>
 <tr>
 <td><code>nameOverride</code></td>
 <td align="center"><code>array</code></td>
@@ -207,5 +190,22 @@ Another example with multiple devices:
 ]
 ```
 </td>
+</tr>
+</table>
+
+The following entries are **not** available to configure through the `homebridge-config-ui-x` plugin settings interface. They can only be added by directly editing the config json file.
+
+<table>
+<thead>
+<th>Entry</th>
+<th>Type</th>
+<th>Default</th>
+<th>Explanation</th>
+</thead>
+<tr>
+<td><code>disablePlugin</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>Setting this to <code>true</code> will disable the plugin from loading when Homebridge (re)starts, also removing any eWeLink accessories.</td>
 </tr>
 </table>
