@@ -35,6 +35,12 @@ The following entries are also available to configure through the `homebridge-co
 <td>If set to <code>true</code>, HTTP, web socket and LAN mode messages will be added to the log. Not recommended for long-term use.</td>
 </tr>
 <tr>
+<td><code>disablePlugin</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>Setting this to <code>true</code> will disable the plugin from loading when Homebridge (re)starts, also removing any eWeLink accessories.</td>
+</tr>
+<tr>
 <td><code>hideDevFromHB</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
@@ -93,6 +99,12 @@ The following entries are also available to configure through the `homebridge-co
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
 <td>If enabled, double and long press options will be hidden for the ZigBee button.</td>
+</tr>
+<tr>
+<td><code>resetRFBridge</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>Setting this to <code>true</code> will remove and re-add all RF Bridges that you have in Homebridge. This can be useful when adding/removing sensors to the RF Bridge and need to 'refresh' the sub-devices in Homebridge.</td>
 </tr>
 <tr>
 <td><code>groups</code></td>
@@ -190,28 +202,5 @@ Another example with multiple devices:
 ]
 ```
 </td>
-</tr>
-</table>
-
-The following entries are **not** available to configure through the `homebridge-config-ui-x` plugin settings interface. They can only be added by directly editing the config json file.
-
-<table>
-<thead>
-<th>Entry</th>
-<th>Type</th>
-<th>Default</th>
-<th>Explanation</th>
-</thead>
-<tr>
-<td><code>disablePlugin</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>Setting this to <code>true</code> will disable the plugin from loading when Homebridge (re)starts, also removing any eWeLink accessories.</td>
-</tr>
-<tr>
-<td><code>resetRFBridge</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>Setting this to <code>true</code> will remove and re-add all RF Bridges that you have in Homebridge. This can be useful when adding/removing sensors to the RF Bridge and need to 'refresh' the sub-devices in Homebridge.</td>
 </tr>
 </table>
