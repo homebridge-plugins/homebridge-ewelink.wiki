@@ -65,12 +65,6 @@ The following entries are also available to configure through the `homebridge-co
 <td>If set to <code>true</code>, devices will not be refreshed with their most recent status from eWeLink when Homebridge starts. This setting can be useful for users who block their devices from accessing the internet.</td>
 </tr>
 <tr>
-<td><code>disableEveLogging</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If set to <code>true</code>, switch, thermostat and power readings will not be logged to the Eve app.</td>
-</tr>
-<tr>
 <td><code>lowBattThreshold</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>25</code></td>
