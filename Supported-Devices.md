@@ -1,82 +1,107 @@
 ### 🟢 Switches
 The plugin **should** work with eWeLink compatible switches (single and multi-channel).
-- **Supported:** Sonoff BASIC, Sonoff DUAL, Sonoff MINI, Sonoff 4CH
+* **Supported:**
+  * Sonoff BASIC
+  * Sonoff DUAL
+  * Sonoff MINI
+  * Sonoff 4CH
 
-***
+---
 
 ### 🟢 Light Bulbs
-
-> The B02-F supports white (colour temperature) mode. The other models **only** support colour (rgb) mode.
-
 The plugin **should** work with eWeLink compatible bulbs and LED strips, giving you control of the brightness and colour of your device.
-- **Supported:** Sonoff B1, Sonoff L1, Sonoff B02-B, Sonoff B05-B
-- **Coming Soon:** Sonoff Filament Bulb B02-F
+* **Supported:**
+  * Sonoff B1 (only colour/rgb mode)
+  * Sonoff L1 (only colour/rgb mode)
+  * Sonoff B02-B (only colour/rgb mode)
+  * Sonoff B05-B (only colour/rgb mode)
+* **Coming Soon:**
+  * Sonoff Filament Bulb B02-F (only white/temperature mode)
 
-***
+---
 
 ### 🟢 Light Switches
 The plugin **should** work with eWeLink compatible light and dimmer switches, and will be exposed as lights in Homebridge.
-- **Supported:** Sonoff T1-1C/T1-2C/T1-3C/TX-1C/TX-2C/TX-3C, Sonoff Slampher, Sonoff D1, KingArt KING-M4
+* **Supported:**
+  * Sonoff T1-1C/T1-2C/T1-3C/TX-1C/TX-2C/TX-3C
+  * Sonoff Slampher
+  * Sonoff D1
+  * KingArt KING-M4
 
-***
+---
 
 ### 🟢 Outlets
 The plugin **should** work with eWeLink compatible outlets. Power usage data and history can be viewed through the Eve app (Apple Home app does not support this).
-- **Supported:** Sonoff POW, Sonoff S26
+* **Supported:**
+  * Sonoff POW/POWR2
+  * Sonoff S26
 
-***
+---
 
 ### 🟢 Sensors
 The plugin **should** work with the sensors listed below. Sensors connected to an RF Bridge can also be exposed (see below).
-- **Supported:** Sonoff DW1 (via RF Bridge), Sonoff DW2
+* **Supported:**
+  * Sonoff DW1 (via RF Bridge)
+  * Sonoff DW2
 
-***
+---
 
 ### 🟢 RF Bridge
 The plugin **should** work with the Sonoff RF Bridge, exposing buttons and sensors to Homebridge. Different types of sensors can be set up with instructions detailed in [[this article|How-to-set-up-RF-Bridge-sensors]].
 
-***
+---
 
 ### 🟢 Zigbee Bridge
 The plugin **should** work with the Sonoff Zigbee Bridge with the subdevices listed below.
-- **Supported:** Zb Door/Window Sensor, Zb Switch, Zb Temp Sensor, Zb Motion Sensor
+* **Supported:**
+  * Zigbee Single Switch
+  * Zigbee SNZB-01 Button
+  * Zigbee SNZB-02 Temp/Humidity Sensor
+  * Zigbee SNZB-03 Motion Sensor
+  * Zigbee SNZB-04 Door/Window Sensor
 
-***
+---
 
 ### 🟢 Thermostats
 The plugin **should** work with eWeLink Thermostat devices, exposing a temperature sensor, a humidity sensor (if the device supports it) and a switch in Homebridge for the connected device. Historical data can be viewed through the Eve app.
-- **Supported:** Sonoff TH10/TH16
+* **Supported:**
+  * Sonoff TH10
+  * Sonoff TH16
 
-***
+---
 
 ### 🟢 Fans
 The plugin **should** work with eWeLink compatible Fan devices, giving you control of the fan light and four speed states for the fan (off, low, medium and high).
-- **Supported:** Sonoff iFan02/iFan03
+* **Supported:**
+  * Sonoff iFan02
+  * Sonoff iFan03
 
-***
+---
 
 ### 🟢 Garage Doors
 Please refer to [[Accessory Simulations]] for information on how to set up a garage door accessory.
 
-***
+---
 
 ### 🟢 Blinds
-- **Supported:** KingArt KING-Q4
+* **Supported:**
+  * KingArt KING-Q4
 
 Please refer to [[Accessory Simulations]] for information on how to set up a different blind accessory.
 
-***
+---
 
 ### 🟢 Locks
 Please refer to [[Accessory Simulations]] for information on how to set up a lock accessory.
 
-***
+---
 
 ### 🟢 Sprinklers
 Please refer to [[Accessory Simulations]] for information on how to set up a sprinkler accessory.
 
-***
+---
 
 ### 🟢 Cameras
 The Sonoff camera is not natively supported with this plugin but can be added to Homebridge using the homebridge-camera-ffmpeg plugin. Please see [[this article|How-to-set-up-Sonoff-Camera]] for more details.
-- **Available:** GK-200MP2-B
+* **Available:**
+  * GK-200MP2-B
