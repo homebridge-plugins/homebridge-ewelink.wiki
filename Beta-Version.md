@@ -1,8 +1,16 @@
 If you're feeling brave, I also have a beta version, often with new features or code changes that needs testing. There are different methods of updating, based on the platform that you are running Homebridge on, or if you are using HOOBS.
 
-### Homebridge Raspberry Pi Image
+There is no need to uninstall your current version of homebridge-ewelink for any of these platforms.
 
-To install the beta, run the following command in your Homebridge terminal. There is no need to uninstall your current version of homebridge-ewelink.
+### Homebridge Config UI
+
+Coming soon.
+
+### Homebridge CLI
+
+> These commands will only work if you are using a platform which installs plugins globally.
+
+To install the beta, run the following command in your Homebridge terminal. 
 
 ```bash
 sudo npm install homebridge-ewelink@beta -g
@@ -13,6 +21,10 @@ To revert back to the stable version, run the following command in your Homebrid
 ```bash
 sudo npm install homebridge-ewelink@latest -g
 ```
+
+### HOOBS
+
+Coming soon.
 
 ### Further Updates
 
