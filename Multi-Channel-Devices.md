@@ -1,0 +1,1 @@
+By default, multi-channel devices will
