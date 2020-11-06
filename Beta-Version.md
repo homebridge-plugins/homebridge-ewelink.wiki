@@ -28,7 +28,19 @@ sudo npm install homebridge-ewelink@latest -g
 
 ### HOOBS
 
-Coming soon.
+Please make sure you have already installed the latest version of the plugin through the HOOBS user interface. Then via the HOOBS terminal, to install the beta run these commands:
+
+```bash
+npm install homebridge-ewelink@beta
+```
+
+To revert back to the stable version, run the following command in your HOOBS terminal.
+
+```bash
+npm install homebridge-ewelink@latest
+```
+
+
 
 ### Further Updates
 
