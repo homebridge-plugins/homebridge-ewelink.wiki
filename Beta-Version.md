@@ -2,9 +2,13 @@ If you're feeling brave, I also have a beta version, often with new features or 
 
 There is no need to uninstall your current version of homebridge-ewelink for any of these platforms.
 
-### Homebridge Config UI
+### Homebridge UI (config-ui-x)
 
-Coming soon.
+You can use the `Install Previous Version` feature to install a beta version.
+
+![Feature Icon](https://user-images.githubusercontent.com/43026681/98367572-beb3be80-202d-11eb-8e5b-f4beaba2c42d.png)
+
+This icon can be used to select a version of the plugin to install. The latest beta version is usually at the top of the list.
 
 ### Homebridge CLI
 
