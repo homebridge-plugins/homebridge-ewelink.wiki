@@ -6,6 +6,7 @@
 
 **Features**
 * [[Supported Devices]]
+* [[Multi Channel Devices]]
 * [[Accessory Simulations]]
 * [[Connection Methods]]
 
