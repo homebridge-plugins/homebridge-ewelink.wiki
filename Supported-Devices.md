@@ -11,12 +11,11 @@ The plugin **should** work with eWeLink compatible switches (single and multi-ch
 ### 🟢 Light Bulbs
 The plugin **should** work with eWeLink compatible bulbs and LED strips, giving you control of the brightness and colour of your device.
 * **Supported:**
-  * Sonoff B1 (only colour/rgb mode)
-  * Sonoff L1 (only colour/rgb mode)
-  * Sonoff B02-B (only colour/rgb mode)
-  * Sonoff B05-B (only colour/rgb mode)
-* **Coming Soon:**
-  * Sonoff Filament Bulb B02-F (only white/temperature mode)
+  * Sonoff B1 (colour rgb mode)
+  * Sonoff L1 (colour rgb mode)
+  * Sonoff B02-B (colour rgb mode)
+  * Sonoff B05-B (coluor rgb mode)
+  * Sonoff B02-F (colour temperature mode)
 
 ---
 
