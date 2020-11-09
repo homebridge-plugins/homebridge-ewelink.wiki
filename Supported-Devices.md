@@ -14,7 +14,7 @@ The plugin **should** work with eWeLink compatible bulbs and LED strips, giving 
   * Sonoff B1 (colour rgb mode)
   * Sonoff L1 (colour rgb mode)
   * Sonoff B02-B (colour rgb mode)
-  * Sonoff B05-B (coluor rgb mode)
+  * Sonoff B05-B (colour rgb mode)
   * Sonoff B02-F (colour temperature mode)
 
 ---
