@@ -41,12 +41,6 @@ The following entries are also available to configure through the `homebridge-co
 <td>If set to <code>true</code>, devices will not be refreshed with their most recent status from eWeLink when Homebridge starts. This setting can be useful for users who block their devices from accessing the internet.</td>
 </tr>
 <tr>
-<td><code>enableUpdateDelay</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If set to <code>true</code>, a random delay will occur when updating switch accessories. This is only required if using HomeKit scenes to control multiple devices at the same time.</td>
-</tr>
-<tr>
 <td><code>disablePlugin</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
