@@ -34,6 +34,7 @@ The plugin **should** work with eWeLink compatible outlets. Power usage data and
 * **Supported:**
   * Sonoff POW/POWR2
   * Sonoff S26
+  * Sonoff S55
 
 ---
 
