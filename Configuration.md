@@ -78,9 +78,15 @@ The following entries are also available to configure through the `homebridge-co
 </tr>
 <tr>
 <td><code>hideSwitchFromTH</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>""</code></td>
 <td>A list of TH10/TH16 devices for which the switch will be hidden from Homebridge. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
+</tr>
+<tr>
+<td><code>resetRFBridge</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>""</code></td>
+<td>Setting this to <code>true</code> will remove and re-add these RF Bridges on Homebridge restart. This can be useful when adding/removing sensors to the RF Bridge and need to 'refresh' the sub-devices in Homebridge. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
 </tr>
 <tr>
 <td><code>lowBattThreshold</code></td>
@@ -99,12 +105,6 @@ The following entries are also available to configure through the `homebridge-co
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
 <td>If enabled, double and long press options will be hidden for the ZigBee button.</td>
-</tr>
-<tr>
-<td><code>resetRFBridge</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>Setting this to <code>true</code> will remove and re-add all RF Bridges that you have in Homebridge. This can be useful when adding/removing sensors to the RF Bridge and need to 'refresh' the sub-devices in Homebridge.</td>
 </tr>
 <tr>
 <td><code>groups</code></td>
