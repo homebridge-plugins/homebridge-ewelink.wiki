@@ -74,13 +74,13 @@ The following entries are also available to configure through the `homebridge-co
 <td><code>hideLightFromFan</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of eWeLink iFan devices for which the light will be hidden from Homebridge. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code></td>
+<td>A list of eWeLink iFan devices for which the light will be hidden from Homebridge. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
 </tr>
 <tr>
-<td><code>hideTHSwitch</code></td>
+<td><code>hideSwitchFromTH</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If enabled, the switch for the TH10/TH16 devices will be hidden from Homebridge.</td>
+<td>A list of TH10/TH16 devices for which the switch will be hidden from Homebridge. For example <code>"10009553c8"</code or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
 </tr>
 <tr>
 <td><code>lowBattThreshold</code></td>
