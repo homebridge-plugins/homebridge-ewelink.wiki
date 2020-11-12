@@ -80,7 +80,7 @@ The following entries are also available to configure through the `homebridge-co
 <td><code>hideSwitchFromTH</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>A list of TH10/TH16 devices for which the switch will be hidden from Homebridge. For example <code>"10009553c8"</code or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
+<td>A list of TH10/TH16 devices for which the switch will be hidden from Homebridge. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
 </tr>
 <tr>
 <td><code>lowBattThreshold</code></td>
