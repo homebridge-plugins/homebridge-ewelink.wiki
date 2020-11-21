@@ -62,3 +62,8 @@ Single lock to mimic a "door-unlock" button
 *Available, documentation coming soon*
 
 **Supported:** Using this [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
+
+---
+
+### 🟢 1 Switch + 1 Irrigation Valve - Using a generic multi-channel device
+*Available, documentation coming soon*
