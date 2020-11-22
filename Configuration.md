@@ -1,8 +1,7 @@
 ### Required Configuration
+> ⚠️ It is no longer necessary and not recommended to use a "secondary" eWeLink account with your devices shared to it. Please use your main eWeLink account credentials for this plugin.
+
 Add the following to your Homebridge configuration file in the appropriate place. These following are the basic required fields.
-
-⚠️ It is no longer necessary and not recommended to use a "secondary" eWeLink account with your devices shared to it. Please use your main eWeLink account credentials for this plugin.
-
 ```json
 {
    "platform": "eWeLink",
@@ -13,7 +12,7 @@ Add the following to your Homebridge configuration file in the appropriate place
 }
 ```
 
-⚠️ Please note the `"platform" : "eWeLink",` line **must not** be changed.
+> Please note the `"platform" : "eWeLink",` line **must not** be changed.
 
 ### Additional Configuration
 All of these settings are optional - just pick and choose the ones you require.
