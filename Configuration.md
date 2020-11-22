@@ -16,8 +16,6 @@ Add the following to your Homebridge configuration file in the appropriate place
 
 ### Additional Configuration
 All of these settings are optional - just pick and choose the ones you require.
-
-The following entries are also available to configure through the `homebridge-config-ui-x` plugin settings interface.
 <table>
 <thead>
 <th>Entry</th>
