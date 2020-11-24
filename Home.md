@@ -49,7 +49,13 @@ Homebridge/HOOBS plugin to control eWeLink devices with original firmware.
 * [About Me](https://github.com/sponsors/bwp91)
 * [Changelog](https://github.com/bwp91/homebridge-ewelink/releases)
 * [Support Request](https://github.com/bwp91/homebridge-ewelink/issues/new/choose)
-* [Credits](https://github.com/bwp91/homebridge-ewelink/wiki/Credits)
+
+### Credits
+* To the original plugin maintainer: [@gbro115](https://github.com/gbro115)
+* To successive contributors: [@MrTomAsh](https://github.com/MrTomAsh) and [@howanghk](https://github.com/howanghk) for [homebridge-ewelink-max](https://github.com/howanghk/homebridge-ewelink)</a>
+* To the creators/contributors of [Homebridge](https://homebridge.io) who make this plugin possible
+* To the creators/contributors of [Fakegato](https://github.com/simont77/fakegato-history): [@simont77](https://github.com/simont77) and [@NorthernMan54](https://github.com/NorthernMan54)
+* To all users who have shared their devices to enable functionality
 
 ### Disclaimer
 * I am in no way affiliated with eWeLink nor any of the device brands (like Sonoff) and this plugin is a personal project that I maintain in my free time.
