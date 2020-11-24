@@ -12,5 +12,5 @@
 
 **About**
 * [About Me](https://github.com/sponsors/bwp91)
+* [Changelog](https://github.com/bwp91/homebridge-ewelink/releases)
 * [Support Request](https://github.com/bwp91/homebridge-ewelink/issues/new/choose)
-* [[Credits]]
