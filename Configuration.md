@@ -83,6 +83,11 @@ All of these settings are optional - just pick and choose the ones you require.
 <td align="center"><code>""</code></td>
 <td>A list of TH10/TH16 devices for which the switch will be hidden from Homebridge. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
 </tr>
+<td><code>thAsThermostat</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>""</code></td>
+<td>A list of TH10/TH16 devices to show as thermostats. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
+</tr>
 <tr>
 <td><code>resetRFBridge</code></td>
 <td align="center"><code>string</code></td>
