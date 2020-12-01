@@ -42,6 +42,12 @@ All of these settings are optional - just pick and choose the ones you require.
 <td>If set to <code>true</code>, devices will not be refreshed with their most recent status from eWeLink when Homebridge starts. This setting can be useful for users who block their devices from accessing the internet.</td>
 </tr>
 <tr>
+<td><code>disableLANMode</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If set to <code>true</code>, all device updates will be sent straight to the cloud.</td>
+</tr>
+<tr>
 <td><code>disablePlugin</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
