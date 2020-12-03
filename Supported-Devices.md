@@ -30,11 +30,12 @@ The plugin **should** work with eWeLink compatible light and dimmer switches, an
 ---
 
 ### 🟢 Outlets
-The plugin **should** work with eWeLink compatible outlets. Power usage data and history can be viewed through the Eve app (Apple Home app does not support this).
+The plugin **should** work with eWeLink compatible outlets. Power usage data and history can be viewed through the Eve app (except for the USB Smart Adaptor).
 * **Supported:**
   * Sonoff POW/POWR2
   * Sonoff S26
   * Sonoff S55
+  * Sonoff USB Smart Adaptor
 
 ---
 
