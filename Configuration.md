@@ -95,6 +95,27 @@ All of these settings are optional - just pick and choose the ones you require.
 <td>A list of TH10/TH16 devices to show as thermostats. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
 </tr>
 <tr>
+<td><code>thTempOffset</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+You can offset the temperature that the sensor reads. An offset of `2` means 2 degrees will be added to the recorded temperature. `offset` can be negative/positive and can include a decimal point ".".
+```json
+[
+   { "deviceId": "10009553c8", "offset": 2 }
+]
+```
+Another example with multiple devices:
+```json
+[
+   { "deviceId": "10009553c8", "offset": 1.5 },
+   { "deviceId": "10009553c7", "offset": -3 }
+]
+```
+</td>
+</tr>
+<tr>
 <td><code>resetRFBridge</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
