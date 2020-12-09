@@ -54,19 +54,19 @@ Add the following to your configuration file in the appropriate place. These fol
 <td><code>hideDevFromHB</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of eWeLink devices to hide from Homebridge. For example <code>"10009553c8"</code> or multiple devices separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
+<td>A list of devices to ignore. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
 </tr>
 <tr>
 <td><code>hideChanFromHB</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of light/switch channels to hide from Homebridge. For example <code>"10009553c8SW0"</code> or multiple channels separated with a comma <code>"10009553c8SW0,10009553c8SW1,10009553c9SW2"</code>.</td>
+<td>A list of light/switch channels to hide. For example <code>10009553c8SW0</code> or multiple separated with a comma <code>10009553c8SW0,10009553c9SW2</code>.</td>
 </tr>
 <tr>
 <td><code>outletAsSwitch</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of eWeLink outlet devices to show as switches in Homebridge. For example '10009553c8' or multiple separated with a comma '10009553c8,10009553c9'</td>
+<td>A list of outlet devices to show as switches. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code></td>
 </tr>
 <tr>
 <td><code>inUsePowerThreshold</code></td>
