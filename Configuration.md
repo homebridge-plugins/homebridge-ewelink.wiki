@@ -1,21 +1,20 @@
-### Required Configuration
+### Required Settings
 > ⚠️ It is no longer necessary and not recommended to use a "secondary" eWeLink account with your devices shared to it. Please use your main eWeLink account credentials for this plugin.
 
 Add the following to your Homebridge configuration file in the appropriate place. These following are the basic required fields.
 ```json
 {
-   "platform": "eWeLink",
    "name": "eWeLink",
+   "countryCode": "your-ewelink-country-code (eg 44 for UK, 1 for USA, 55 for Brazil)",
    "username": "your-ewelink-username (either full phone number (eg +8613185260282) or email address)",
    "password": "your-ewelink-password",
-   "countryCode": "your-ewelink-country-code (eg 44 for UK, 1 for USA, 55 for Brazil)"
+   "platform": "eWeLink"
 }
 ```
 
-> Please note the `"platform" : "eWeLink",` line **must not** be changed.
+> Please note the `"platform": "eWeLink",` line **must not** be changed.
 
-### Additional Configuration
-All of these settings are optional - just pick and choose the ones you require.
+### Optional Settings
 <table>
 <thead>
 <th>Entry</th>
