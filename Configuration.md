@@ -66,30 +66,30 @@ Add the following to your configuration file in the appropriate place. These fol
 <td><code>outletAsSwitch</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of outlet devices to show as switches. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code></td>
+<td>A list of outlet devices to show as switches. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
 </tr>
 <tr>
 <td><code>inUsePowerThreshold</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>0</code></td>
-<td>Homebridge will set the 'In Use' status of outlet devices to true when the wattage is above this number.</td>
+<td>HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number.</td>
 </tr>
 <tr>
 <td><code>hideLightFromFan</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of eWeLink iFan devices for which the light will be hidden from Homebridge. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
+<td>A list of iFan devices for which the light will be hidden. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
 </tr>
 <tr>
 <td><code>hideSwitchFromTH</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of TH10/TH16 devices for which the switch will be hidden from Homebridge. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
+<td>A list of TH10/TH16 devices for which the switch will be hidden. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
 </tr>
 <td><code>thAsThermostat</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of TH10/TH16 devices to show as thermostats. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
+<td>A list of TH10/TH16 devices to show as thermostats. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
 </tr>
 <tr>
 <td><code>thTempOffset</code></td>
@@ -116,25 +116,25 @@ Another example with multiple devices:
 <td><code>resetRFBridge</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>Setting this to <code>true</code> will remove and re-add these RF Bridges on Homebridge restart. This can be useful when adding/removing sensors to the RF Bridge and need to 'refresh' the sub-devices in Homebridge. For example <code>"10009553c8"</code> or multiple separated with a comma <code>"10009553c8,10009553c9"</code>.</td>
+<td>A list of RF Bridges to remove and re-add on restart. This is needed when adding/removed sub-devices from the RF Bridge. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code.</td>
 </tr>
 <tr>
 <td><code>lowBattThreshold</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>25</code></td>
-<td>Homebridge will set the low battery status for supported devices when the device battery reaches this percentage level.</td>
+<td>HomeKit will set the low battery status for supported devices when the device battery reaches this percentage level.</td>
 </tr>
 <tr>
 <td><code>sensorTimeDifference</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>120</code></td>
-<td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and Homebridge receiving the notification.</td>
+<td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. This setting applies to sensors connected to RF/Zigbee Bridges.</td>
 </tr>
 <tr>
 <td><code>hideZBLDPress</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If enabled, double and long press options will be hidden for the ZigBee button.</td>
+<td>If <code>true</code>, double and long press options will be hidden for the ZigBee button.</td>
 </tr>
 <tr>
 <td><code>groups</code></td>
