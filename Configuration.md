@@ -21,34 +21,34 @@ Add the following to your configuration file in the appropriate place. These fol
 <th>Explanation</th>
 </thead>
 <tr>
-<td><code>debug</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If set to <code>true</code> then more information will be added to the Homebridge log.</td>
-</tr>
-<tr>
-<td><code>debugReqRes</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If set to <code>true</code>, HTTP, web socket and LAN mode messages will be added to the log. Not recommended for long-term use.</td>
-</tr>
-<tr>
 <td><code>disableHTTPRefresh</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If set to <code>true</code>, devices will not be refreshed with their most recent status from eWeLink when Homebridge starts. This setting can be useful for users who block their devices from accessing the internet.</td>
+<td>If <code>true</code>, devices will not be refreshed with their most recent status from eWeLink on startup. This setting can be useful for users who block their devices from accessing the internet.</td>
 </tr>
 <tr>
 <td><code>disableLANMode</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If set to <code>true</code>, all device updates will be sent straight to the cloud.</td>
+<td>If <code>true</code>, all device updates will be sent straight to the cloud.</td>
+</tr>
+<tr>
+<td><code>debug</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If <code>true</code>, more information will be added to the log.</td>
+</tr>
+<tr>
+<td><code>debugReqRes</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If <code>true</code>, HTTP, web socket and LAN mode messages will be added to the log. Not recommended for long-term use.</td>
 </tr>
 <tr>
 <td><code>disablePlugin</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>Setting this to <code>true</code> will disable the plugin from loading when Homebridge (re)starts, also removing any eWeLink accessories.</td>
+<td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
 </tr>
 <tr>
 <td><code>hideDevFromHB</code></td>
