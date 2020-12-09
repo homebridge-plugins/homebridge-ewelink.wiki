@@ -10,7 +10,7 @@ Add the following to your configuration file in the appropriate place. These fol
 }
 ```
 
-> Please note the `"platform": "eWeLink",` line **must not** be changed.
+> Please note the `"platform": "eWeLink"` line **must not** be changed.
 
 ### Optional Settings
 <table>
