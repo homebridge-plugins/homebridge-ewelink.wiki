@@ -100,14 +100,10 @@ Add the following to your configuration file in the appropriate place. These fol
 You can offset the temperature that the sensor reads. An offset of `2` means 2 degrees will be added to the recorded temperature. `offset` can be negative/positive and can include a decimal point ".".
 ```json
 [
-   { "deviceId": "10009553c8", "offset": 2 }
-]
-```
-Another example with multiple devices:
-```json
-[
-   { "deviceId": "10009553c8", "offset": 1.5 },
-   { "deviceId": "10009553c7", "offset": -3 }
+   {
+      "deviceId": "10009553c8",
+      "offset": -1.5
+   }
 ]
 ```
 </td>
@@ -142,7 +138,7 @@ Another example with multiple devices:
 <td align="center"><code>[]</code></td>
 <td>
 
-Value for `type` must be `garage`, `garage_two`, `garage_eachen`, `blind`, `lock`, `valve`, `valve_two` or `switch_valve`. Value for `setup` must be `"oneSwitch"` or `"twoSwitch"` for `type:garage`, and can be any value for blinds, locks and valves. Value for `operationTime` is the amount of time in deciseconds that the blind or garage door takes to open/close, that the lock stays unlocked for, or for valves an initial time to pass to HomeKit. `sensorId` is optional and can only be used `type:garage` or `type:garage_two`.
+Value for `type` must be `garage`, `garage_two`, `garage_eachen`, `blind`, `lock`, `valve`, `valve_two` or `switch_valve`. `setup` must be `oneSwitch` or `twoSwitch` for `type:garage`, or left blank for blinds, locks and valves. `operationTime` is the time in deciseconds that the blind or garage door takes to open/close, that the lock stays unlocked for, or left blank for valves. `sensorId` is optional and can only be used for `type:garage` or `type:garage_two`.
 
 Example:
 ```json
@@ -171,16 +167,9 @@ Example:
 ```json
 [
    {
-      "deviceId": "10009553c8",
-      "type": "water",
       "fullDeviceId": "10009553c8SW1",
+      "type": "water",
       "sensorTimeLength": 60
-   },
-   {
-      "deviceId": "10009553c8", 
-      "type": "contact",
-      "fullDeviceId": "10009553c8SW2",
-      "sensorTimeLength": 10
    }
 ]
 ```
@@ -196,19 +185,13 @@ Example:
 You can override the default name that accessories are given when added to Homebridge. Example:
 ```json
 [
-   { "fullDeviceId": "10009553c8SWX", "deviceName": "My Lamp" }
+   {
+      "fullDeviceId": "10009553c8SWX",
+      "deviceName": "My Lamp"
+   }
 ]
 ```
-Another example with multiple devices:
-```json
-[
-   { "fullDeviceId": "10009553c8SWX", "deviceName": "My Lamp" },
-   { "fullDeviceId": "10009553c7SW0", "deviceName": "Lights" },
-   { "fullDeviceId": "10009553c7SW1", "deviceName": "Light 1" },
-   { "fullDeviceId": "10009553c7SW2", "deviceName": "Light 2" },
-   { "fullDeviceId": "10009553b6SWX", "deviceName": "RF Bridge" }
-]
-```
+
 </td>
 </tr>
 <tr>
@@ -220,17 +203,13 @@ Another example with multiple devices:
 Devices that support LAN mode will have their IP addresses automatically discovered. You can use this setting to override a device's IP which can be useful for example if you have devices located on a VLAN. Example:
 ```json
 [
-   { "deviceId": "10009553c8", "deviceIP": "192.168.1.14" }
+   {
+      "deviceId": "10009553c8",
+      "deviceIP": "192.168.1.14"
+   }
 ]
 ```
-Another example with multiple devices:
-```json
-[
-   { "deviceId": "10009553c8", "deviceIP": "192.168.1.14" },
-   { "deviceId": "10009553c7", "deviceIP": "192.168.1.17" },
-   { "deviceId": "10009553b6", "deviceIP": "192.168.1.23" }
-]
-```
+
 </td>
 </tr>
 </table>
