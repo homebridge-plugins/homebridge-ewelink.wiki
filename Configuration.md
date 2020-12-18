@@ -36,7 +36,13 @@ Add the following to your configuration file in the appropriate place. These fol
 <td><code>debug</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If <code>true</code>, more information will be added to the log.</td>
+<td>If <code>true</code>, debug information will be added to the log.</td>
+</tr>
+<tr>
+<td><code>debugDevice</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If <code>true</code>, device activity received from eWeLink will be added to the log.</td>
 </tr>
 <tr>
 <td><code>debugReqRes</code></td>
