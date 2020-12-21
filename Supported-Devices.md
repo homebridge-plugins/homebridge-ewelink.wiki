@@ -109,3 +109,6 @@ Please refer to [[Accessory Simulations]] for information on how to set up a spr
 The Sonoff camera is not natively supported with this plugin but can be added to Homebridge using the homebridge-camera-ffmpeg plugin. Please see [[this article|How-to-set-up-Sonoff-Camera]] for more details.
 * **Available:**
   * GK-200MP2-B
+
+* **Not Supported:**
+  * eWeLink Camera App
