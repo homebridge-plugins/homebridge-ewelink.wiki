@@ -13,9 +13,13 @@ The plugin **should** work with eWeLink compatible bulbs and LED strips, giving 
 * **Supported:**
   * Sonoff B1 (RGB mode)
   * Sonoff L1 (RGB mode)
-  * Sonoff B05-B-A60 (RGB mode)
   * Sonoff B02-F-A60 (CCT mode)
+  * Sonoff B05-B-A60 (RGB mode)
 
+* **Coming Soon:**
+  * Sonoff L1 Lite
+  * Sonoff B02-B-A60
+  * CCT mode for devices that support it
 ---
 
 ### 🟢 Light Switches
