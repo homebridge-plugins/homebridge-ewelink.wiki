@@ -112,7 +112,7 @@ You can offset the temperature that the sensor reads. An offset of `2` means 2 d
 <td><code>resetRFBridge</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of RF Bridges to remove and re-add on restart. This is needed when adding/removed sub-devices from the RF Bridge. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code.</td>
+<td>A list of RF Bridges to remove and re-add on restart. This is needed when adding/removed sub-devices from the RF Bridge. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
 </tr>
 <tr>
 <td><code>lowBattThreshold</code></td>
@@ -130,7 +130,13 @@ You can offset the temperature that the sensor reads. An offset of `2` means 2 d
 <td><code>hideZBLDPress</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If <code>true</code>, double and long press options will be hidden for the ZigBee button.</td>
+<td>If <code>true</code>, double and long press options will be hidden for the Zigbee button.</td>
+</tr>
+<tr>
+<td><code>bulbB02FST64</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>""</code></td>
+<td>A list of B02-F-ST64 devices. This is necessary to set the mired range approproately. For example <code>10009553c8</code>.</td>
 </tr>
 <tr>
 <td><code>groups</code></td>
