@@ -4,7 +4,7 @@
 Simply go to the "Plugins" page, search `homebridge-ewelink` and click "Install".
 #### - Manually
 ```bash
-$ sudo npm i homebridge-ewelink -g
+sudo npm i homebridge-ewelink -g
 ```
 ### 2. Configure
 If you use Homebridge Config UI X then a configuration screen will appear after installing the plugin where you can enter your eWeLink credentials.
