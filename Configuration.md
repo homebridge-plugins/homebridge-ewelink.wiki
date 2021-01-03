@@ -27,10 +27,18 @@ Add the following to your configuration file in the appropriate place. These fol
 <td>If <code>true</code>, devices will not be refreshed with their most recent status from eWeLink on startup. This setting can be useful for users who block their devices from accessing the internet.</td>
 </tr>
 <tr>
-<td><code>disableLANMode</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, all device updates will be sent straight to the cloud.</td>
+<td><code>mode</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>"auto"</code></td>
+<td>
+
+This setting defines how the plugin communicates with your devices. Options are:
+
+* <code>auto</code> to use both LAN and Cloud mode
+* <code>wan</code> to just use Cloud mode
+* <code>lan</code> to just use LAN mode
+
+</td>
 </tr>
 <tr>
 <td><code>debug</code></td>
