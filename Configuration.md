@@ -129,6 +129,12 @@ You can offset the temperature that the sensor reads. An offset of `2` means 2 d
 <td>If <code>true</code>, double and long press options will be hidden for the Zigbee button.</td>
 </tr>
 <tr>
+<td><code>bulbB02BA60</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>""</code></td>
+<td>A list of B02-B-A60 devices. This is necessary to set the mired range approproately. For example <code>10009553c8</code>.</td>
+</tr>
+<tr>
 <td><code>bulbB02FST64</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
