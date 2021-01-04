@@ -19,8 +19,6 @@ The plugin **should** work with eWeLink compatible bulbs and LED strips, giving 
   * Sonoff B02-B-A60 (CCT mode) (see config[`bulbB02BA60`](https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings))
   * Sonoff B05-B-A60 (RGB & CCT mode)
 
-* **Coming Soon:**
-
 ---
 
 ### 🟢 Light Switches
