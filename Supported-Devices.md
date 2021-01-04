@@ -24,7 +24,7 @@ The plugin **should** work with eWeLink compatible bulbs and LED strips, giving 
 ### 🟢 Light Switches
 The plugin **should** work with eWeLink compatible light and dimmer switches, and will be exposed as switches in Homebridge.
 * **Supported:**
-  * Sonoff T1-1C/T1-2C/T1-3C/TX-1C/TX-2C/TX-3C
+  * Sonoff T1-#C/TX-#C
   * Sonoff Slampher
   * Sonoff D1
   * KingArt KING-M4
