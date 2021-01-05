@@ -59,16 +59,16 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>A list of light/switch channels to hide. For example <code>10009553c8SW0</code> or multiple separated with a comma <code>10009553c8SW0,10009553c9SW2</code>.</td>
 </tr>
 <tr>
-<td><code>outletAsSwitch</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of outlet devices to show as switches. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
-</tr>
-<tr>
 <td><code>switchAsOutlet</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
 <td>A list of switch devices to show as outlets. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
+</tr>
+<tr>
+<td><code>outletAsSwitch</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>""</code></td>
+<td>A list of outlet devices to show as switches. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
 </tr>
 <tr>
 <td><code>inUsePowerThreshold</code></td>
