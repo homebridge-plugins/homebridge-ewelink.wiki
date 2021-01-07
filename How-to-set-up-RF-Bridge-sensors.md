@@ -15,7 +15,7 @@ To enable different device types, you will need to find the `Sensor Device ID`. 
 ### 2/3 - Update the plugin settings
 Once you have obtained the `Sensor Device ID`, then you can use the plugin settings page to update the device.
 
-![](https://user-images.githubusercontent.com/43026681/90312861-d0d70280-deff-11ea-9661-3839a8361553.png)
+![](https://user-images.githubusercontent.com/43026681/103903333-b04c5680-50f3-11eb-936b-b26cca121333.png)
 
 Or if you feel confident editing the Homebridge config.json file directly, a configuration template can be seen below.
 
