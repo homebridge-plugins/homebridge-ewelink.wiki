@@ -47,28 +47,28 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
 </tr>
 <tr>
-<td><code>hideDevFromHB</code></td>
+<td><code>ignoredDevices</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of devices to ignore. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
+<td>A list of devices to ignore by device id. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
 <td><code>hideChanFromHB</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of light/switch channels to hide. For example <code>10009553c8SW0</code> or multiple separated with a comma <code>10009553c8SW0,10009553c9SW2</code>.</td>
+<td>A list of light/switch channels to hide. For example <code>"10009553c8SW0"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
 <td><code>switchAsOutlet</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of switch devices to show as outlets. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
+<td>A list of switch devices to show as outlets. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
 <td><code>outletAsSwitch</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of outlet devices to show as switches. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
+<td>A list of outlet devices to show as switches. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
 <td><code>inUsePowerThreshold</code></td>
@@ -80,18 +80,18 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td><code>hideLightFromFan</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of iFan devices for which the light will be hidden. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
+<td>A list of iFan devices for which the light will be hidden. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
 <td><code>hideSwitchFromTH</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of TH10/TH16 devices for which the switch will be hidden. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
+<td>A list of TH10/TH16 devices for which the switch will be hidden. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <td><code>thAsThermostat</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of TH10/TH16 devices to show as thermostats. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
+<td>A list of TH10/TH16 devices to show as thermostats. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
 <td><code>thTempOffset</code></td>
@@ -114,7 +114,7 @@ You can offset the temperature that the sensor reads. An offset of `2` means 2 d
 <td><code>resetRFBridge</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of RF Bridges to remove and re-add on restart. This is needed when adding/removed sub-devices from the RF Bridge. For example <code>10009553c8</code> or multiple separated with a comma <code>10009553c8,10009553c9</code>.</td>
+<td>A list of RF Bridges to remove and re-add on restart. This is needed when adding/removed sub-devices from the RF Bridge. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
 <td><code>lowBattThreshold</code></td>
@@ -138,13 +138,13 @@ You can offset the temperature that the sensor reads. An offset of `2` means 2 d
 <td><code>bulbB02BA60</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of B02-B-A60 devices. This is necessary to set the mired range approproately. For example <code>10009553c8</code>.</td>
+<td>A list of B02-B-A60 devices. This is necessary to set the mired range approproately. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
 <td><code>bulbB02FST64</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>A list of B02-F-ST64 devices. This is necessary to set the mired range approproately. For example <code>10009553c8</code>.</td>
+<td>A list of B02-F-ST64 devices. This is necessary to set the mired range approproately. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
 <td><code>groups</code></td>
