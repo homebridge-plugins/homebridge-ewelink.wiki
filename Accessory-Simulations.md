@@ -53,12 +53,24 @@ Single lock to mimic a "door-unlock" button
 
 ---
 
+### 🟢 1 Tap/Faucet - Using a generic one-channel device
+*Available, documentation coming soon*
+
+---
+
 ### 🟢 1 Irrigation Valve - Using a generic one-channel device
 *Available, documentation coming soon*
 
 ---
 
 ### 🟢 2 Irrigation Valves - Using a generic multi-channel device
+*Available, documentation coming soon*
+
+**Supported:** Using this [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
+
+---
+
+### 🟢 4 Irrigation Valves - Using a generic multi-channel device
 *Available, documentation coming soon*
 
 **Supported:** Using this [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
