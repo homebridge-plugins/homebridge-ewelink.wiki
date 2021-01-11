@@ -80,7 +80,7 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td><code>inUsePowerThreshold</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>0</code></td>
-<td>HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be between 0 and 100.</td>
+<td>HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be 0 or more.</td>
 </tr>
 <tr>
 <td><code>hideLightFromFan</code></td>
@@ -126,13 +126,13 @@ You can offset the temperature that the sensor reads. An offset of `2` means 2 d
 <td><code>lowBattThreshold</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>25</code></td>
-<td>HomeKit will set the low battery status for supported devices when the device battery reaches this percentage level. Must be between 5 and 50.</td>
+<td>HomeKit will set the low battery status for supported devices when the device battery reaches this percentage level. Must be 5 or more.</td>
 </tr>
 <tr>
 <td><code>sensorTimeDifference</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>120</code></td>
-<td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. This setting applies to sensors connected to RF/Zigbee Bridges. Must be between 10 and 300.</td>
+<td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. This setting applies to sensors connected to RF/Zigbee Bridges. Must be 10 or more.</td>
 </tr>
 <tr>
 <td><code>hideZBLDPress</code></td>
