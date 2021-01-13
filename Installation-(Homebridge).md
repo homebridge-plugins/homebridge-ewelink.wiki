@@ -14,7 +14,7 @@ sudo npm i homebridge-ewelink -g
 
 ## 2. Configure
 
-If you use Homebridge Config UI X then a configuration screen will appear after installing the plugin where you can enter your eWeLink credentials.
+If you use the Homebridge UI then a configuration screen will appear after installing the plugin where you can enter your eWeLink credentials.
 
 Please see the [[Configuration]] page for JSON configuration templates and other optional settings.
 
