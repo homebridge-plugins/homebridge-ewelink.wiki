@@ -2,12 +2,12 @@ You will need to uninstall any previous homebridge-ewelink-* plugins before inst
 
 ## 1. Install
 
-### - Using HOOBS UI
+### Using HOOBS UI
 
 * From the "Plugins" tab, click on "Search" and search for `homebridge-ewelink`.
 * Find the `homebridge-ewelink` entry and click "Install".
 
-### - Manually
+### Manually
 
 Manually installing plugins within HOOBS is very advanced. For more information please visit [the HOOBS documentation](https://support.hoobs.org/docs/5e763b63e87d1e02b6c19d2b).
 
