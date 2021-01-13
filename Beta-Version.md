@@ -1,6 +1,6 @@
 If you're feeling brave, I also have a beta version, often with new features or code changes that needs testing. There are different methods of updating, based on the platform that you are running Homebridge on, or if you are using HOOBS.
 
-There is no need to uninstall your current version of homebridge-ewelink for any of these platforms.
+There is no need to uninstall your current version of the plugin for any of these platforms.
 
 ## Homebridge UI
 
