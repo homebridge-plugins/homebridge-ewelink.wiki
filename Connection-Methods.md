@@ -5,7 +5,7 @@ LAN mode is available for devices that support this mode and is generally faster
 - Discover eWeLink devices on your local network,
 - Send device updates for supported devices, and
 - Receive real-time updates when devices are controlled outside of Homebridge (e.g. physically or through the eWeLink app).
-### Limitations
+#### Limitations
 - If a device on your network changes IP address then the plugin will be updated upon receiving a status update from the device. If you try to control the device before this, then the request will fail and default to web socket. It is recommended to give your eWeLink devices a static IP from your router. You can also use the configuration to "override" device IPs, please refer to the bottom of [this article](https://github.com/bwp91/homebridge-ewelink/wiki/Configuration).
 - Devices are unable to "alert" Homebridge via LAN mode if they go offline - because they are offline! The only way that Homebridge gets notified of offline devices is through the web socket (see above).
 > For more information about LAN mode, please visit the [eWeLink announcement](https://help.ewelink.cc/hc/en-us/articles/360027586291--eWeLink3-5-10-LAN-feature-updated-).
