@@ -1,4 +1,4 @@
-### Required Settings
+## Required Settings
 Add the following to your configuration file in the appropriate place. These following are the basic required fields.
 ```json
 {
@@ -10,9 +10,10 @@ Add the following to your configuration file in the appropriate place. These fol
 }
 ```
 
-> Please note the `"platform": "eWeLink"` line **must not** be changed.
+⚠️ The `"platform": "eWeLink"` line **must not** be changed.
 
-### Optional Settings
+## Optional Settings
+
 <table>
 <thead>
 <th>Entry</th>
