@@ -2,11 +2,12 @@ You will need to uninstall any previous homebridge-ewelink-* plugins before inst
 
 ## 1. Install
 
-### - Using Homebridge Config UI X
+### Using Homebridge Config UI X
 
 Simply go to the "Plugins" page, search `homebridge-ewelink` and click "Install".
 
-### - Manually
+### Manually
+
 ```bash
 sudo npm i homebridge-ewelink -g
 ```
