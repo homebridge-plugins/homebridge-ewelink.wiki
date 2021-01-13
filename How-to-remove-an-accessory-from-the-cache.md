@@ -8,3 +8,13 @@ You can use the `Remove Single Cached Accessory` option within `Homebridge Setti
 ### Method 2
 
 If the above option isn't available or you use HOOBS you can use the `ignoredDevices` configuration option.
+
+1. Add the device ID to the "Ignored Devices" settings entry
+2. Click "Save Changes"
+3. Restart Homebridge (HOOBS should automatically restart)
+3. If you watch the logs during the restart, you should see a message that says something like:
+`13/01/2021, 06:52:20 [plugin] [Device] has been removed from Homebridge.`
+4. Once it has been removed, you should return to the Configuration and remove the Device ID from the "Ignored Devices"
+5. Click "Save Changes"
+6. Restart Homebridge again (HOOBS should automatically restart)
+7. The device should be re-added by the plugin (you can verify this through the logs)
