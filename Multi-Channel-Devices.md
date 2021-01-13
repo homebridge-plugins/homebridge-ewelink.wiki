@@ -9,7 +9,7 @@ An extra accessory will also be added to Homebridge which acts as an "All On/Off
 * `ON` if **any** of it's channels are on, and turning it off will turn **all** of it's channels off
 * `OFF` if **all** it's channels are off, and turning it on will turn **all** of it's channels on
 
-### Using HomeKit Automations
+## Using HomeKit Automations
 
 Problems can occur when controlling multiple accessories of the same physical device through automations. This is because multiple updates are sent to the device at exactly the same time, which can cause the channels to quickly flicker on and off.
 
@@ -17,7 +17,7 @@ When using automations, please use the "All On/Off" accessory so that only one u
 
 Controlling multiple physical devices through automations is possible, as the plugin will add a small delay between each update.
 
-### Hiding Channels
+## Hiding Channels
 
 It is possible to hide both the "All On/Off" accessory and any other channel accessory from Homebridge. You can do this through the plugin settings, please see [[the configuration|Configuration]] in particular the `hideChanFromHB` option.
 
