@@ -159,21 +159,13 @@ You can offset the temperature that the sensor reads. An offset of `2` means 2 d
 <td align="center"><code>[]</code></td>
 <td>
 
-Value for `type` must be `garage`, `garage_two`, `garage_four`, `garage_eachen`, `blind`, `lock`, `tap`, `valve`, `valve_two`, `valve_four` or `switch_valve`. `setup` must be `oneSwitch` or `twoSwitch` for `type:garage`, or left blank for blinds, locks and valves. `operationTime` is the time in deciseconds that the blind or garage door takes to open/close, that the lock stays unlocked for, or left blank for valves. `sensorId` is optional and can only be used for `type:garage`. `obstructId` is optional and can only be used for `type:garage` and `type:garage_eachen`.
+* `type` must be `garage`, `garage_two`, `garage_four`, `garage_eachen`, `blind`, `lock`, `tap`, `valve`, `valve_two`, `valve_four` or `switch_valve`
+* `setup` must be `oneSwitch` or `twoSwitch` for `type:garage,lock,tap,valve` depending on if you use a single or multi-channel device. Can be left blank for `type:blind`
+* `operationTime` is the time in deciseconds that the blind or garage door takes to open/close, lock stays unlocked for, or left blank for taps and valves
+* `sensorId` is optional and can only be used for `type:garage`
+* `obstructId` is optional and can only be used for `type:garage,garage_eachen`
 
-Example:
-```json
-[
-   {
-      "deviceId": "10009553c8",
-      "type": "garage",
-      "setup": "oneSwitch",
-      "operationTime": 75,
-      "sensorId": "10009553c9",
-      "obstructId": "10009553c0"
-   }
-]
-```
+Please see [[Accessory Simulations]] for further explanations about these options and for configuration examples.
 
 </td>
 </tr>
