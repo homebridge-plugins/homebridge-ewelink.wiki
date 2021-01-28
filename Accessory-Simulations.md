@@ -157,11 +157,34 @@ A configuration example with the switch for `Obstruction Detected`:
 
 ## 1 Window Blind (w/ multi-channel device)
 
-(channel 0 for up motor and channel 1 for down motor)
+> It is important to have:
+> * channel 0 connected to the "up" motor and channel 1 connected to the "down" motor
+
+When fully opening/closing the blind, the plugin will turn the appropriate channel ON for the duration of the specified `operationTime` and then turn the channel OFF. When opening/closing the blinds to a custom position (e.g. 50% open) then the plugin will calculate the time that the channels need to be ON based on the `operationTime`.
+
+The `operationTime` is defined in deciseconds so time how long it takes to open/close the garage and multiply this by ten.
+
+Since it is impossible for the device to report the correct position of the garage door to Homebridge, the plugin relies on a cached state which changes each time the blind is opened/closed. There may be times when this becomes out of sync. If this happens, please make sure the blind is fully closed, then remove the accessory from the Homebridge cache using [[this guide|How-to-remove-an-accessory-from-the-cache]]. The accessory will be added again with a CLOSED status which will match the blind.
+
+A configuration example:
+
+```
+[
+   {
+      "deviceId": "10009553c8",
+      "type": "blind",
+      "operationTime": 80
+   }
+]
+```
+
+## 1 Lock (w/ one-channel device)
+
+Single lock to mimic a "door-unlock" button
 
 *Available, documentation coming soon*
 
-## 1 Lock (w/ one-channel device)
+## 1 Lock (w/ multi-channel device)
 
 Single lock to mimic a "door-unlock" button
 
@@ -171,11 +194,21 @@ Single lock to mimic a "door-unlock" button
 
 *Available, documentation coming soon*
 
+## 1 Tap/Faucet (w/ multi-channel device)
+
+Single lock to mimic a "door-unlock" button
+
+*Available, documentation coming soon*
+
 ## 2 Taps/Faucets (w/ multi-channel device)
 
 *Available, documentation coming soon*
 
 ## 1 Irrigation Valve (w/ one-channel device)
+
+*Available, documentation coming soon*
+
+## 1 Irrigation Valve (w/ multi-channel device)
 
 *Available, documentation coming soon*
 
