@@ -159,7 +159,7 @@ You can offset the temperature that the sensor reads. An offset of `2` means 2 d
 <td align="center"><code>[]</code></td>
 <td>
 
-Value for `type` must be `garage`, `garage_two`, `garage_four`, `garage_eachen`, `blind`, `lock`, `tap`, `valve`, `valve_two`, `valve_four` or `switch_valve`. `setup` must be `oneSwitch` or `twoSwitch` for `type:garage`, or left blank for blinds, locks and valves. `operationTime` is the time in deciseconds that the blind or garage door takes to open/close, that the lock stays unlocked for, or left blank for valves. `sensorId` is optional and can only be used for `type:garage`. `obstructId` is optional and can only be used for `type:garage` and type:garage_eachen`.
+Value for `type` must be `garage`, `garage_two`, `garage_four`, `garage_eachen`, `blind`, `lock`, `tap`, `valve`, `valve_two`, `valve_four` or `switch_valve`. `setup` must be `oneSwitch` or `twoSwitch` for `type:garage`, or left blank for blinds, locks and valves. `operationTime` is the time in deciseconds that the blind or garage door takes to open/close, that the lock stays unlocked for, or left blank for valves. `sensorId` is optional and can only be used for `type:garage`. `obstructId` is optional and can only be used for `type:garage` and `type:garage_eachen`.
 
 Example:
 ```json
