@@ -7,6 +7,21 @@ Please do take note as these accessory simulations require specific setup and co
 
 ---
 
+## 1 Thermostat (w/ TH10/16)
+
+*Available in beta, documentation coming soon*
+
+A simple configuration example:
+
+```
+[
+   {
+      "deviceId": "10009553c8",
+      "type": "thermostat"
+   }
+]
+```
+
 ## 1 Garage Door (w/ one-channel device)
 
 > It is important to have the device "inched" via the eWeLink app (I would recommend 0.5 seconds).
