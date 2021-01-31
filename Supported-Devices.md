@@ -318,6 +318,7 @@ An accessory simulation can be used to create a custom accessory in Homebridge/H
 
 * Garage Doors
 * Blinds
+* Thermostats
 * Locks
 * Taps/Faucets
 * Sprinkler Valves
