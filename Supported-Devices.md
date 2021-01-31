@@ -1,5 +1,3 @@
-## Switches
-
 <table>
 <thead>
 <th>Device</th>
@@ -7,6 +5,13 @@
 <th>LAN Support</th>
 <th>Notes</th>
 </thead>
+<tr>
+<td colspan="4">
+
+## Switches
+
+</td>
+</tr>
 <tr>
 <td>Sonoff BASIC</td>
 <td align="center">🟢</td>
@@ -31,17 +36,13 @@
 <td align="center">🟢</td>
 <td align="center"></td>
 </tr>
-</table>
+<tr>
+<td colspan="4">
 
-## Light Bulbs
+## Light Bulbs/Strips
 
-<table>
-<thead>
-<th>Device</th>
-<th>Cloud Support</th>
-<th>LAN Support</th>
-<th>Notes</th>
-</thead>
+</td>
+</tr>
 <tr>
 <td>Sonoff B1</td>
 <td align="center">🟢</td>
@@ -78,17 +79,13 @@
 <td align="center">🔴</td>
 <td align="center">RGB & CCT mode</td>
 </tr>
-</table>
+<tr>
+<td colspan="4">
 
 ## Light Switches
 
-<table>
-<thead>
-<th>Device</th>
-<th>Cloud Support</th>
-<th>LAN Support</th>
-<th>Notes</th>
-</thead>
+</td>
+</tr>
 <tr>
 <td>Sonoff T1-#C/TX-#C</td>
 <td align="center">🟢</td>
@@ -119,17 +116,13 @@
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
-</table>
+<tr>
+<td colspan="4">
 
 ## Outlets
 
-<table>
-<thead>
-<th>Device</th>
-<th>Cloud Support</th>
-<th>LAN Support</th>
-<th>Notes</th>
-</thead>
+</td>
+</tr>
 <tr>
 <td>Sonoff POW</td>
 <td align="center">🟢</td>
@@ -160,17 +153,13 @@
 <td align="center">🟠</td>
 <td align="center">Unsure if LAN mode is supported?</td>
 </tr>
-</table>
+<tr>
+<td colspan="4">
 
 ## Sensors
 
-<table>
-<thead>
-<th>Device</th>
-<th>Cloud Support</th>
-<th>LAN Support</th>
-<th>Notes</th>
-</thead>
+</td>
+</tr>
 <tr>
 <td>Sonoff DW1</td>
 <td align="center">🟢</td>
@@ -189,34 +178,26 @@
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
-</table>
+<tr>
+<td colspan="4">
 
 ## RF Bridge
 
-<table>
-<thead>
-<th>Device</th>
-<th>Cloud Support</th>
-<th>LAN Support</th>
-<th>Notes</th>
-</thead>
+</td>
+</tr>
 <tr>
 <td>Sonoff RF Bridge</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
-</table>
+<tr>
+<td colspan="4">
 
 ## Zigbee Bridge
 
-<table>
-<thead>
-<th>Device</th>
-<th>Cloud Support</th>
-<th>LAN Support</th>
-<th>Notes</th>
-</thead>
+</td>
+</tr>
 <tr>
 <td>BASICZB</td>
 <td align="center">🟢</td>
@@ -253,51 +234,39 @@
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
-</table>
+<tr>
+<td colspan="4">
 
 ## Fans
 
-<table>
-<thead>
-<th>Device</th>
-<th>Cloud Support</th>
-<th>LAN Support</th>
-<th>Notes</th>
-</thead>
+</td>
+</tr>
 <tr>
 <td>Sonoff iFan02/03</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
-</table>
+<tr>
+<td colspan="4">
 
 ## Blinds
 
-<table>
-<thead>
-<th>Device</th>
-<th>Cloud Support</th>
-<th>LAN Support</th>
-<th>Notes</th>
-</thead>
+</td>
+</tr>
 <tr>
 <td>KingArt KING-Q4</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
-</table>
+<tr>
+<td colspan="4">
 
 ## Cameras
 
-<table>
-<thead>
-<th>Device</th>
-<th>Cloud Support</th>
-<th>LAN Support</th>
-<th>Notes</th>
-</thead>
+</td>
+</tr>
 <tr>
 <td>GK-200MP2-B</td>
 <td align="center">🔴</td>
