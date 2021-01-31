@@ -157,8 +157,8 @@
 <tr>
 <td>Sonoff USB Adaptor</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center"></td>
+<td align="center">🟠</td>
+<td align="center">Unsure if LAN mode is supported?</td>
 </tr>
 </table>
 
