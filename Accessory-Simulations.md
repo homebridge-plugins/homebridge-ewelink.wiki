@@ -8,17 +8,17 @@ Please do take note as these accessory simulations require specific setup and co
 
 * [1 Thermostat (w/ TH10/16)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-thermostat-w-th1016)
 * [1 Garage Door - (w/ Eachen GD-DC5)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door---w-eachen-gd-dc5)
-* [1 Garage Door (w/ one-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door-w-one-channel-device)
+* [1 Garage Door (w/ single-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door-w-single-channel-device)
 * [1 Garage Door (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door-w-multi-channel-device)
 * [2 Garage Doors (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#2-garage-doors-w-multi-channel-device)
 * [4 Garage Doors (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#4-garage-doors-w-multi-channel-device)
 * [1 Window Blind (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-window-blind-w-multi-channel-device)
-* [1 Lock (w/ one-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-lock-w-one-channel-device)
+* [1 Lock (w/ single-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-lock-w-single-channel-device)
 * [1 Lock (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-lock-w-multi-channel-device)
-* [1 Tap/Faucet (w/ one-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-tapfaucet-w-one-channel-device)
+* [1 Tap/Faucet (w/ single-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-tapfaucet-w-single-channel-device)
 * [1 Tap/Faucet (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-tapfaucet-w-multi-channel-device)
 * [2 Taps/Faucets (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#2-tapsfaucets-w-multi-channel-device)
-* [1 Irrigation Valve (w/ one-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-irrigation-valve-w-one-channel-device)
+* [1 Irrigation Valve (w/ single-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-irrigation-valve-w-single-channel-device)
 * [1 Irrigation Valve (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-irrigation-valve-w-multi-channel-device)
 * [2 Irrigation Valves (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#2-irrigation-valves-w-multi-channel-device)
 * [4 Irrigation Valves (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#4-irrigation-valves-w-multi-channel-device)
@@ -66,7 +66,7 @@ A configuration example with the switch for `Obstruction Detected`:
 ]
 ```
 
-## 1 Garage Door (w/ one-channel device)
+## 1 Garage Door (w/ single-channel device)
 
 > It is important to have the device "inched" via the eWeLink app (I would recommend 0.5 seconds).
 
@@ -218,7 +218,7 @@ A configuration example:
 ]
 ```
 
-## 1 Lock (w/ one-channel device)
+## 1 Lock (w/ single-channel device)
 
 Single lock to mimic a "door-unlock" button
 
@@ -230,7 +230,7 @@ Single lock to mimic a "door-unlock" button
 
 *Available, documentation coming soon*
 
-## 1 Tap/Faucet (w/ one-channel device)
+## 1 Tap/Faucet (w/ single-channel device)
 
 *Available, documentation coming soon*
 
@@ -244,7 +244,7 @@ Single lock to mimic a "door-unlock" button
 
 *Available, documentation coming soon*
 
-## 1 Irrigation Valve (w/ one-channel device)
+## 1 Irrigation Valve (w/ single-channel device)
 
 *Available, documentation coming soon*
 
