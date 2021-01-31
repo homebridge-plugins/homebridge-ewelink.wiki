@@ -7,11 +7,11 @@ Please do take note as these accessory simulations require specific setup and co
 ### Contents
 
 * 1 Thermostat (w/ TH10/16)
+* 1 Garage Door - (w/ Eachen GD-DC5)
 * 1 Garage Door (w/ one-channel device)
 * 1 Garage Door (w/ multi-channel device)
 * 2 Garage Doors (w/ multi-channel device)
 * 4 Garage Doors (w/ multi-channel device)
-* 1 Garage Door - (w/ Eachen GD-DC5)
 * 1 Window Blind (w/ multi-channel device)
 * 1 Lock (w/ one-channel device)
 * 1 Lock (w/ multi-channel device)
@@ -43,6 +43,25 @@ A simple configuration example:
    {
       "deviceId": "10009553c8",
       "type": "thermostat"
+   }
+]
+```
+
+## 1 Garage Door - (w/ Eachen GD-DC5)
+
+This device can be exposed to HomeKit as a garage door opener. It is important to have the sensor mounted as the HomeKit OPEN/CLOSED status is based off this.
+
+It is also possible to use an existing Sonoff single-channel device (BASIC, MINI, etc) as a DIY method to set the `Obstruction Detected` property of the garage. If the switch is ON then `Obstruction Detected` will be set to `Yes`. This can be configured using the `obstructId` option.
+
+A configuration example with the switch for `Obstruction Detected`:
+
+```
+[
+   {
+      "deviceId": "10009553c8",
+      "type": "garage_eachen",
+      "operationTime": 100,
+      "obstructId": "10009553c0"
    }
 ]
 ```
@@ -172,25 +191,6 @@ An simple configuration example:
       "deviceId": "10009553c8",
       "type": "garage_four",
       "operationTime": 105
-   }
-]
-```
-
-## 1 Garage Door - (w/ Eachen GD-DC5)
-
-This device can be exposed to HomeKit as a garage door opener. It is important to have the sensor mounted as the HomeKit OPEN/CLOSED status is based off this.
-
-It is also possible to use an existing Sonoff single-channel device (BASIC, MINI, etc) as a DIY method to set the `Obstruction Detected` property of the garage. If the switch is ON then `Obstruction Detected` will be set to `Yes`. This can be configured using the `obstructId` option.
-
-A configuration example with the switch for `Obstruction Detected`:
-
-```
-[
-   {
-      "deviceId": "10009553c8",
-      "type": "garage_eachen",
-      "operationTime": 100,
-      "obstructId": "10009553c0"
    }
 ]
 ```
