@@ -3,7 +3,25 @@ An accessory simulation can be used to create a custom accessory in Homebridge/H
 
 Please do take note as these accessory simulations require specific setup and configuration.
 
-⚠️ This page is incomplete and will contain more information very soon!
+### Contents
+
+* 1 Thermostat (w/ TH10/16)
+* 1 Garage Door (w/ one-channel device)
+* 1 Garage Door (w/ multi-channel device)
+* 2 Garage Doors (w/ multi-channel device)
+* 4 Garage Doors (w/ multi-channel device)
+* 1 Garage Door - (w/ Eachen GD-DC5)
+* 1 Window Blind (w/ multi-channel device)
+* 1 Lock (w/ one-channel device)
+* 1 Lock (w/ multi-channel device)
+* 1 Tap/Faucet (w/ one-channel device)
+* 1 Tap/Faucet (w/ multi-channel device)
+* 2 Taps/Faucets (w/ multi-channel device)
+* 1 Irrigation Valve (w/ one-channel device)
+* 1 Irrigation Valve (w/ multi-channel device)
+* 2 Irrigation Valves (w/ multi-channel device)
+* 4 Irrigation Valves (w/ multi-channel device)
+* 1 Switch + 1 Irrigation Valve (w/ multi-channel device)
 
 ---
 
