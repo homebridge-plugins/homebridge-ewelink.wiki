@@ -65,13 +65,13 @@
 <td>Sonoff B02-F-ST64</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">CCT mode - see config <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">bulbB02FST64</a></td>
+<td align="center">CCT mode<br>see config <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">bulbB02FST64</a></td>
 </tr>
 <tr>
 <td>Sonoff B02-B-A60</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">CCT mode - see config <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">bulbB02BA60</a></td>
+<td align="center">CCT mode<br>see config <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">bulbB02BA60</a></td>
 </tr>
 <tr>
 <td>Sonoff B05-B-A60</td>
@@ -271,7 +271,7 @@
 <td>GK-200MP2-B</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">Using homebridge-camera-ffmpeg plugin - [[see details|How-to-set-up-Sonoff-Camera]]</td>
+<td align="center">Using homebridge-camera-ffmpeg<br>[[see details|How-to-set-up-Sonoff-Camera]]</td>
 </tr>
 <tr>
 <td>eWeLink Camera App</td>
