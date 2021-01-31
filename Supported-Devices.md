@@ -1,43 +1,195 @@
 ## Switches
 The plugin **should** work with eWeLink compatible switches (single and multi-channel).
-* **Supported:**
-  * Sonoff BASIC
-  * Sonoff DUAL
-  * Sonoff MINI
-  * Sonoff 4CH
+
+<table>
+<thead>
+<th>Device</th>
+<th>Cloud Support</th>
+<th>LAN Support</th>
+<th>Notes</th>
+</thead>
+<tr>
+<td>Sonoff BASIC</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff DUAL</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff MINI</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff 4CH</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+</table>
 
 ## Light Bulbs
 The plugin **should** work with eWeLink compatible bulbs and LED strips, giving you control of the brightness and colour of your device.
-* **Supported:**
-  * Sonoff B1 (RGB mode)
-  * Sonoff L1 (RGB & CCT mode)
-  * Sonoff L1 Lite (RGB & CCT mode)
-  * Sonoff B02-F-A60 (CCT mode)
-  * Sonoff B02-F-ST64 (CCT mode) (see config[`bulbB02FST64`](https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings))
-  * Sonoff B02-B-A60 (CCT mode) (see config[`bulbB02BA60`](https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings))
-  * Sonoff B05-B-A60 (RGB & CCT mode)
+
+<table>
+<thead>
+<th>Device</th>
+<th>Cloud Support</th>
+<th>LAN Support</th>
+<th>Notes</th>
+</thead>
+<tr>
+<td>Sonoff B1</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">RGB Mode</td>
+</tr>
+<tr>
+<td>Sonoff L1/L1 Lite</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">RGB & CCT mode</td>
+</tr>
+<tr>
+<td>Sonoff B02-F-A60</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">CCT mode</td>
+</tr>
+<tr>
+<td>Sonoff B02-F-ST64</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">CCT mode - see config <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">bulbB02FST64</a></td>
+</tr>
+<tr>
+<td>Sonoff B02-B-A60</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">CCT mode - see config <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">bulbB02BA60</a></td>
+</tr>
+<tr>
+<td>Sonoff B05-B-A60</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">RGB & CCT mode</td>
+</tr>
+</table>
 
 ## Light Switches
 The plugin **should** work with eWeLink compatible light and dimmer switches, and will be exposed as switches in Homebridge.
-* **Supported:**
-  * Sonoff T1-#C/TX-#C
-  * Sonoff Slampher
-  * Sonoff D1
-  * KingArt KING-M4
+
+<table>
+<thead>
+<th>Device</th>
+<th>Cloud Support</th>
+<th>LAN Support</th>
+<th>Notes</th>
+</thead>
+<tr>
+<td>Sonoff T1-#C/TX-#C</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff IW100/IW101</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff Slampher</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff D1</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>KingArt KING-M4</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+</table>
+
 
 ## Outlets
 The plugin **should** work with eWeLink compatible outlets. Power usage data and history can be viewed through the Eve app (except for the USB Smart Adaptor).
-* **Supported:**
-  * Sonoff POW/POWR2
-  * Sonoff S26
-  * Sonoff S55
-  * Sonoff USB Smart Adaptor
+
+<table>
+<thead>
+<th>Device</th>
+<th>Cloud Support</th>
+<th>LAN Support</th>
+<th>Notes</th>
+</thead>
+<tr>
+<td>Sonoff POW</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff S26</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>S31/S31 Lite</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>S55</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff USB Adaptor</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+</table>
 
 ## Sensors
 The plugin **should** work with the sensors listed below. Sensors connected to an RF Bridge can also be exposed (see below).
-* **Supported:**
-  * Sonoff DW1 (via RF Bridge)
-  * Sonoff DW2
+
+<table>
+<thead>
+<th>Device</th>
+<th>Cloud Support</th>
+<th>LAN Support</th>
+<th>Notes</th>
+</thead>
+<tr>
+<td>Sonoff DW1</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">Via RF Bridge</td>
+</tr>
+<tr>
+<td>Sonoff DW2</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+</table>
 
 ## RF Bridge
 The plugin **should** work with the Sonoff RF Bridge, exposing buttons and sensors to Homebridge. Different types of sensors can be set up with instructions detailed in [[this article|How-to-set-up-RF-Bridge-sensors]].
