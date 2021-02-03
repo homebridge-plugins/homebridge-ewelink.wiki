@@ -1,9 +1,9 @@
 **Setup**
 * [[Installation (Homebridge)]]
 * [[Installation (HOOBS)]]
-* [[Configuration]]
 
 **Features**
+* [[Configuration]]
 * [[Supported Devices]]
 * [[Multi Channel Devices]]
 * [[Accessory Simulations]]
