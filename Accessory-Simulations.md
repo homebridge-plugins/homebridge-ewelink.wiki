@@ -4,6 +4,8 @@ For example, a Sonoff Dual would, by default, appear in Homebridge as two switch
 
 Please do take note as these accessory simulations require specific setup and configuration.
 
+⚠️ After setting up any Accessory Simulation in the configuration, you will need to remove the existing accessory from the cache so that it removes any existing switch services (otherwise the accessory will appear duplicated in HomeKit)
+
 ### Contents
 
 * [1 Thermostat (w/ TH10/16)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-thermostat-w-th1016)
