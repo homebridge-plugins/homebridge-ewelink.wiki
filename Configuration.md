@@ -96,23 +96,6 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>A list of TH10/TH16 devices for which the switch will be hidden. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
-<td><code>thTempOffset</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
-
-You can offset the temperature that the sensor reads. An offset of `2` means 2 degrees will be added to the recorded temperature. `offset` can be negative/positive and can include a decimal point ".".
-```json
-[
-   {
-      "deviceId": "10009553c8",
-      "offset": -1.5
-   }
-]
-```
-</td>
-</tr>
-<tr>
 <td><code>resetRFBridge</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
@@ -214,6 +197,23 @@ The following entries are not available to configure through the Homebridge UI i
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
 <td>If <code>true</code>, the included Fakegato library will debug to the log.</td>
+</tr>
+<tr>
+<td><code>thTempOffset</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+You can offset the temperature that the sensor reads. An offset of `2` means 2 degrees will be added to the recorded temperature. `offset` can be negative/positive and can include a decimal point ".".
+```json
+[
+   {
+      "deviceId": "10009553c8",
+      "offset": -1.5
+   }
+]
+```
+</td>
 </tr>
 <tr>
 <td><code>hideZBLDPress</code></td>
