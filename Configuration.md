@@ -131,12 +131,6 @@ You can offset the temperature that the sensor reads. An offset of `2` means 2 d
 <td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. This setting applies to sensors connected to RF/Zigbee Bridges. Must be 10 or more.</td>
 </tr>
 <tr>
-<td><code>hideZBLDPress</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, double and long press options will be hidden for the Zigbee button.</td>
-</tr>
-<tr>
 <td><code>bulbB02BA60</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
@@ -220,6 +214,12 @@ The following entries are not available to configure through the Homebridge UI i
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
 <td>If <code>true</code>, the included Fakegato library will debug to the log.</td>
+</tr>
+<tr>
+<td><code>hideZBLDPress</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If <code>true</code>, double and long press options will be hidden for the Zigbee button.</td>
 </tr>
 <tr>
 <td><code>ZBDWBatt</code></td>
