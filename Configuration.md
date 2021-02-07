@@ -114,18 +114,6 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. This setting applies to sensors connected to RF/Zigbee Bridges. Must be 10 or more.</td>
 </tr>
 <tr>
-<td><code>bulbB02BA60</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of B02-B-A60 devices. This is necessary to set the mired range approproately. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
-</tr>
-<tr>
-<td><code>bulbB02FST64</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of B02-F-ST64 devices. This is necessary to set the mired range approproately. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
-</tr>
-<tr>
 <td><code>groups</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
@@ -197,6 +185,18 @@ The following entries are not available to configure through the Homebridge UI i
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
 <td>If <code>true</code>, the included Fakegato library will debug to the log.</td>
+</tr>
+<tr>
+<td><code>bulbB02BA60</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>""</code></td>
+<td>A list of B02-B-A60 devices. This is necessary to set the mired range approproately. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
+</tr>
+<tr>
+<td><code>bulbB02FST64</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>""</code></td>
+<td>A list of B02-F-ST64 devices. This is necessary to set the mired range approproately. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
 <td><code>thTempOffset</code></td>
