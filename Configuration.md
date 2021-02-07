@@ -186,24 +186,6 @@ Example:
 </td>
 </tr>
 <tr>
-<td><code>nameOverride</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
-
-You can override the default name that accessories are given when added to Homebridge. Example:
-```json
-[
-   {
-      "fullDeviceId": "10009553c8SWX",
-      "deviceName": "My Lamp"
-   }
-]
-```
-
-</td>
-</tr>
-<tr>
 <td><code>ipOverride</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
