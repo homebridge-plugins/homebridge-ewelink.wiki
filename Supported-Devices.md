@@ -50,7 +50,7 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff B1</td>
+<td>Sonoff B1 <a href="https://www.itead.cc/sonoff-b1.html">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">RGB Mode</td>
