@@ -48,6 +48,12 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>If <code>true</code>, debug information will be added to the log.</td>
 </tr>
 <tr>
+<td><code>debugFakegato</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If <code>true</code>, the included Fakegato library will debug to the log.</td>
+</tr>
+<tr>
 <td><code>disablePlugin</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
@@ -114,6 +120,47 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. This setting applies to sensors connected to RF/Zigbee Bridges. Must be 10 or more.</td>
 </tr>
 <tr>
+<td><code>bulbB02BA60</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>""</code></td>
+<td>A list of B02-B-A60 devices. This is necessary to set the mired range approproately. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
+</tr>
+<tr>
+<td><code>bulbB02FST64</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>""</code></td>
+<td>A list of B02-F-ST64 devices. This is necessary to set the mired range approproately. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
+</tr>
+<tr>
+<td><code>thTempOffset</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+You can offset the temperature that the sensor reads. An offset of `2` means 2 degrees will be added to the recorded temperature. `offset` can be negative/positive and can include a decimal point ".".
+```json
+[
+   {
+      "deviceId": "10009553c8",
+      "offset": -1.5
+   }
+]
+```
+</td>
+</tr>
+<tr>
+<td><code>hideZBLDPress</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If <code>true</code>, double and long press options will be hidden for the Zigbee button.</td>
+</tr>
+<tr>
+<td><code>ZBDWBatt</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If <code>true</code>, the battery reading for the Zigbee Contact Sensor will be multiplied by three.</td>
+</tr>
+<tr>
 <td><code>groups</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
@@ -167,64 +214,5 @@ Devices that support LAN mode will have their IP addresses automatically discove
 ```
 
 </td>
-</tr>
-</table>
-
-## Manual Settings
-The following entries are not available to configure through the Homebridge UI interface. They can only be added by directly editing the config json file.
-
-<table>
-<thead>
-<th>Entry</th>
-<th>Type</th>
-<th>Default</th>
-<th>Explanation</th>
-</thead>
-<tr>
-<td><code>debugFakegato</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, the included Fakegato library will debug to the log.</td>
-</tr>
-<tr>
-<td><code>bulbB02BA60</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of B02-B-A60 devices. This is necessary to set the mired range approproately. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
-</tr>
-<tr>
-<td><code>bulbB02FST64</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of B02-F-ST64 devices. This is necessary to set the mired range approproately. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
-</tr>
-<tr>
-<td><code>thTempOffset</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
-
-You can offset the temperature that the sensor reads. An offset of `2` means 2 degrees will be added to the recorded temperature. `offset` can be negative/positive and can include a decimal point ".".
-```json
-[
-   {
-      "deviceId": "10009553c8",
-      "offset": -1.5
-   }
-]
-```
-</td>
-</tr>
-<tr>
-<td><code>hideZBLDPress</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, double and long press options will be hidden for the Zigbee button.</td>
-</tr>
-<tr>
-<td><code>ZBDWBatt</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, the battery reading for the Zigbee Contact Sensor will be multiplied by three.</td>
 </tr>
 </table>
