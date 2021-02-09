@@ -241,13 +241,13 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff S31 Mini Zb <a href="https://ewelinkcommunity.net/device-lists/plugs/sonoff-s31-lite-zb/">➚</a></td>
+<td>Sonoff ZBMINI <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-zbmini/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff ZBMINI <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-zbmini/">➚</a></td>
+<td>Sonoff S31 Mini Zb <a href="https://ewelinkcommunity.net/device-lists/plugs/sonoff-s31-lite-zb/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
