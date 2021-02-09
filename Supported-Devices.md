@@ -136,7 +136,7 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff POW</td>
+<td>Sonoff POW <a href="https://sonoff.tech/product/wifi-diy-smart-switches/powr2">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
@@ -148,7 +148,7 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff S31/S31 Lite</td>
+<td>Sonoff S31/S31 Lite <a href="https://sonoff.tech/product/wifi-smart-plugs/s31-s31lite">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
@@ -179,7 +179,7 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff DW1</td>
+<td>Sonoff DW1 <a href="https://sonoff.tech/product/accessories/dw1">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">Via RF Bridge</td>
@@ -241,7 +241,7 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff BASICZB</td>
+<td>Sonoff BASICZB <a href="https://sonoff.tech/product/zigbee-diy-smart-switches/basiczbr3">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
