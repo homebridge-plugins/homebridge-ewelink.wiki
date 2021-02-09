@@ -197,6 +197,12 @@
 <td align="center"></td>
 </tr>
 <tr>
+<td>Sonoff PIR3-RF <a href="https://ewelinkcommunity.net/device-lists/alarm/sonoff-pir3-rf/">➚</a></td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">Via RF Bridge</td>
+</tr>
+<tr>
 <td>Sonoff TH10 <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-th10/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
