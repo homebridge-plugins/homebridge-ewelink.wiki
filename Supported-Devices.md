@@ -13,25 +13,31 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff BASIC</td>
+<td>Sonoff BASIC [➚](https://ewelinkcommunity.net/device-lists/switches/sonoff-basicr2/)</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff DUAL</td>
+<td>Sonoff DUAL [➚](https://ewelinkcommunity.net/device-lists/curtains/sonoff-dualr3/)</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff MINI</td>
+<td>Sonoff MINI [➚](https://ewelinkcommunity.net/device-lists/switches/sonoff-minir2/)</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff 4CH</td>
+<td>Sonoff 4CH [➚](https://ewelinkcommunity.net/device-lists/switches/sonoff-4chr3/)</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff 4CHPRO [➚](https://ewelinkcommunity.net/device-lists/switches/sonoff-4chpror3/)</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
@@ -50,31 +56,37 @@
 <td align="center">RGB Mode</td>
 </tr>
 <tr>
-<td>Sonoff L1/L1 Lite</td>
+<td>Sonoff L1 [➚](https://ewelinkcommunity.net/device-lists/lights/sonoff-l1/)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">RGB & CCT mode</td>
 </tr>
 <tr>
-<td>Sonoff B02-F-A60</td>
+<td>Sonoff L1 Lite [➚](https://ewelinkcommunity.net/device-lists/lights/sonoff-l1-lite/)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">RGB & CCT mode</td>
+</tr>
+<tr>
+<td>Sonoff B02-F-A60 [➚](https://ewelinkcommunity.net/device-lists/lights/sonoff-b02-f-a60/)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">CCT mode</td>
 </tr>
 <tr>
-<td>Sonoff B02-F-ST64</td>
+<td>Sonoff B02-F-ST64 [➚](https://ewelinkcommunity.net/device-lists/lights/sonoff-b02-f-st64/)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">CCT mode<br>see config <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">bulbB02FST64</a></td>
 </tr>
 <tr>
-<td>Sonoff B02-B-A60</td>
+<td>Sonoff B02-B-A60 [➚](https://ewelinkcommunity.net/device-lists/lights/sonoff-b02-b-60/)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">CCT mode<br>see config <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">bulbB02BA60</a></td>
 </tr>
 <tr>
-<td>Sonoff B05-B-A60</td>
+<td>Sonoff B05-B-A60 [➚](https://ewelinkcommunity.net/device-lists/lights/sonoff-b05-b-a60/)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">RGB & CCT mode</td>
@@ -93,7 +105,7 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff IW100/IW101</td>
+<td>Sonoff IW101 [➚](https://ewelinkcommunity.net/device-lists/power-consumption-meters/sonoff-iw101/)</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
@@ -130,7 +142,7 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff S26</td>
+<td>Sonoff S26 [➚](https://ewelinkcommunity.net/device-lists/plugs/sonoff-s26/)</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
@@ -142,13 +154,19 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td>S55</td>
+<td>S55 [➚](https://ewelinkcommunity.net/device-lists/plugs/sonoff-s55/)</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff USB Adaptor</td>
+<td>Sonoff IW100 [➚](https://ewelinkcommunity.net/device-lists/power-consumption-meters/sonoff-iw100/)</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff Micro USB [➚](https://ewelinkcommunity.net/device-lists/usb/sonoff-micro/)</td>
 <td align="center">🟢</td>
 <td align="center">🟠</td>
 <td align="center">Unsure if LAN mode is supported?</td>
@@ -167,13 +185,25 @@
 <td align="center">Via RF Bridge</td>
 </tr>
 <tr>
-<td>Sonoff DW2</td>
+<td>Sonoff DW2-RF [➚](https://ewelinkcommunity.net/device-lists/alarm/sonoff-dw2-rf/)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">Via RF Bridge</td>
+</tr>
+<tr>
+<td>Sonoff DW2-WiFi [➚](https://ewelinkcommunity.net/device-lists/alarm/sonoff-dw2/)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff TH10/16</td>
+<td>Sonoff TH10 [➚](https://ewelinkcommunity.net/device-lists/switches/sonoff-th10/)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff TH16 [➚](https://ewelinkcommunity.net/device-lists/switches/sonoff-th16/)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
@@ -186,7 +216,7 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff RF Bridge</td>
+<td>Sonoff RF Bridge [➚](https://ewelinkcommunity.net/device-lists/rf/sonoff-rf-bridge/)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
@@ -199,19 +229,25 @@
 </td>
 </tr>
 <tr>
-<td>BASICZB</td>
+<td>Sonoff Zigbee Bridge [➚](https://ewelinkcommunity.net/device-lists/zigbee/sonoff-zigbee-bridge/)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>ZBMINI</td>
+<td>Sonoff BASICZB</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>SNZB-01 Button</td>
+<td>Sonoff ZBMINI [➚](https://ewelinkcommunity.net/device-lists/switches/sonoff-zbmini/)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff SNZB-01 Button [➚](https://ewelinkcommunity.net/device-lists/switches/sonoff-snzb-01-wireless-switch/)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
