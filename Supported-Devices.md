@@ -148,13 +148,13 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td>S31/S31 Lite</td>
+<td>Sonoff S31/S31 Lite</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>S55 <a href="https://ewelinkcommunity.net/device-lists/plugs/sonoff-s55/">➚</a></td>
+<td>Sonoff S55 <a href="https://ewelinkcommunity.net/device-lists/plugs/sonoff-s55/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
