@@ -99,7 +99,7 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff T1-#C/TX-#C</td>
+<td>Sonoff T1-#C/TX-#C <a href="https://sonoff.tech/product/wifi-smart-wall-swithes/tx-series">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
