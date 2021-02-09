@@ -290,7 +290,7 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff iFan02/03</td>
+<td>Sonoff iFan <a href="hhttps://sonoff.tech/product/wifi-diy-smart-switches/ifan03">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
