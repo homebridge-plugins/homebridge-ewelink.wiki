@@ -111,13 +111,13 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff Slampher</td>
+<td>Sonoff Slampher <a href="https://sonoff.tech/product/wifi-smart-lighting/slampher-wi-fi-smart-lamp-holder">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff D1</td>
+<td>Sonoff D1 <a href="https://sonoff.tech/product/wifi-diy-smart-switches/d1-smart-dimmer-switch">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
