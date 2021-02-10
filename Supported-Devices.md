@@ -264,7 +264,7 @@
 <td>Eachen GD-DC5 <a href="https://ewelink.eachen.cc/product/eachen-gd-dc5-ewelink/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center"></td>
+<td align="center">Via Accessory Simulation</td>
 </tr>
 <tr>
 <td colspan="4">
