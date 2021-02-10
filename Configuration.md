@@ -60,12 +60,6 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
 </tr>
 <tr>
-<td><code>ignoredDevices</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of devices to ignore by device id. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
-</tr>
-<tr>
 <td><code>hideChanFromHB</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
@@ -210,6 +204,22 @@ Devices that support LAN mode will have their IP addresses automatically discove
       "deviceId": "10009553c8",
       "deviceIP": "192.168.1.14"
    }
+]
+```
+
+</td>
+</tr>
+<tr>
+<td><code>ignoredDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of devices to ignore by eWeLink Device ID. For example:
+
+```json
+[
+   "10009553c8"
 ]
 ```
 
