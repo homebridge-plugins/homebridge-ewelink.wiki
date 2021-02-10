@@ -7,55 +7,58 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
 - `occupancy` for an occupancy sensor, or
 - `motion` for a motion sensor (this is the default option).
 
-### 1/3 - Find `Sensor Device ID`
-To enable different device types, you will need to find the `Sensor Device ID`. This can be found from the "Accessories" page in the Homebridge Config UI. The `Sensor Device ID` can only be found in Homebridge and will normally have thirteen characters. Please see example below:
+1.  **Find `Sensor Device ID`**
 
-![](https://user-images.githubusercontent.com/43026681/90312776-1e06a480-deff-11ea-895e-5c262747a47f.png)
+    To enable different device types, you will need to find the `Sensor Device ID`. This can be found from the "Accessories" page in the Homebridge Config UI. The `Sensor Device ID` can only be found in Homebridge and will normally have thirteen characters. Please see example below:
 
-### 2/3 - Update the plugin settings
-Once you have obtained the `Sensor Device ID`, then you can use the plugin settings page to update the device.
+    ![](https://user-images.githubusercontent.com/43026681/90312776-1e06a480-deff-11ea-895e-5c262747a47f.png)
 
-![](https://user-images.githubusercontent.com/43026681/103903333-b04c5680-50f3-11eb-936b-b26cca121333.png)
+2. **Update the plugin settings**
 
-Or if you feel confident editing the Homebridge config.json file directly, a configuration template can be seen below.
+    Once you have obtained the `Sensor Device ID`, then you can use the plugin settings page to update the device.
 
-<table>
-<thead>
-<th>Entry</th>
-<th>Type</th>
-<th>Default</th>
-<th>Explanation</th>
-</thead>
-<tr>
-<td><code>bridgeSensors</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
+    ![](https://user-images.githubusercontent.com/43026681/103903333-b04c5680-50f3-11eb-936b-b26cca121333.png)
 
-Values for `type` must be `motion`, `water`, `smoke`, `co`, `co2`, `contact`, or `occupancy`. Value for `sensorTimeLength` must be an integer and is the number of seconds that the sensor will be activated for in HomeKit.
+    Or if you feel confident editing the Homebridge config.json file directly, a configuration template can be seen below.
 
-Example:
-```json
-[
-   {
-      "fullDeviceId": "10009553c8SW1",
-      "type": "water",
-      "sensorTimeLength": 60
-   },
-   {
-      "fullDeviceId": "10009553c8SW2",
-      "type": "co2",
-      "sensorTimeLength": 10
-   }
-]
-```
+    <table>
+    <thead>
+    <th>Entry</th>
+    <th>Type</th>
+    <th>Default</th>
+    <th>Explanation</th>
+    </thead>
+    <tr>
+    <td><code>bridgeSensors</code></td>
+    <td align="center"><code>array</code></td>
+    <td align="center"><code>[]</code></td>
+    <td>
+    
+    Values for `type` must be `motion`, `water`, `smoke`, `co`, `co2`, `contact`, or `occupancy`. Value for `sensorTimeLength` must be an integer and is the number of seconds that the sensor will be activated for in HomeKit.
+    
+    Example:
+    ```json
+    [
+       {
+          "fullDeviceId": "10009553c8SW1",
+          "type": "water",
+          "sensorTimeLength": 60
+       },
+       {
+          "fullDeviceId": "10009553c8SW2",
+          "type": "co2",
+          "sensorTimeLength": 10
+       }
+    ]
+    ```
+    
+    </td>
+    </tr>
+    </table>
 
-</td>
-</tr>
-</table>
+3. **Restart Homebridge**
 
-### 3/3 - Restart Homebridge
-You must restart Homebridge for the changes to take effect.
+    You must restart Homebridge for the changes to take effect.
 
 ### Disclaimer
 Please use these at your own risk. I do not guarantee functionality in case of emergency, nor do I take responsibility for any false alarms.
