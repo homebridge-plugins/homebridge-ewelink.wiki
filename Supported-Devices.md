@@ -217,6 +217,32 @@
 <tr>
 <td colspan="4">
 
+## Fans
+
+</td>
+</tr>
+<tr>
+<td>Sonoff iFan <a href="https://sonoff.tech/product/wifi-diy-smart-switches/ifan03">➚</a></td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+
+## Blinds
+
+</td>
+</tr>
+<tr>
+<td>KingArt KING-Q4</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+
 ## RF Bridge
 
 </td>
@@ -278,32 +304,6 @@
 </tr>
 <tr>
 <td>SNZB-04 Door/Window Sensor <a href="https://ewelinkcommunity.net/device-lists/zigbee/sonoff-snzb-04-wireless-door-window-sensor/">➚</a></td>
-<td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center"></td>
-</tr>
-<tr>
-<td colspan="4">
-
-## Fans
-
-</td>
-</tr>
-<tr>
-<td>Sonoff iFan <a href="https://sonoff.tech/product/wifi-diy-smart-switches/ifan03">➚</a></td>
-<td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center"></td>
-</tr>
-<tr>
-<td colspan="4">
-
-## Blinds
-
-</td>
-</tr>
-<tr>
-<td>KingArt KING-Q4</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
