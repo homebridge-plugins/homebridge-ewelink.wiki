@@ -1,4 +1,4 @@
-## Method 1 (Homebridge UI)
+## Homebridge UI
 
 You can use the `Remove Single Cached Accessory` option within `Homebridge Settings` to remove an accessory from the cache.
 
@@ -6,7 +6,7 @@ You can use the `Remove Single Cached Accessory` option within `Homebridge Setti
 
 Once removed, Homebridge will automatically restart and the accessory should be re-added by the plugin (you can verify this through the logs)
 
-## Method 2 (HOOBS)
+## Other Method
 
 If the above option isn't available or you use HOOBS you can use the `ignoredDevices` configuration option.
 
