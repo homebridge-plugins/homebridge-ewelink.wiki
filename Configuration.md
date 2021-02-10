@@ -96,12 +96,6 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>A list of TH10/TH16 devices for which the switch will be hidden. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
 </tr>
 <tr>
-<td><code>resetRFBridge</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of RF Bridges to remove and re-add on restart. This is needed when adding/removed sub-devices from the RF Bridge. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
-</tr>
-<tr>
 <td><code>lowBattThreshold</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>25</code></td>
