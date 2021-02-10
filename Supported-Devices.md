@@ -230,12 +230,38 @@
 <tr>
 <td colspan="4">
 
+## Thermostats
+
+</td>
+</tr>
+<tr>
+<td>KKMOON HC-T010-EWF <a href="https://ewelinkcommunity.net/device-lists/heating/kkmoon-hc-t010-ewf/">➚</a></td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+
+<tr>
+<td colspan="4">
+
 ## Blinds
 
 </td>
 </tr>
 <tr>
 <td>KingArt KING-Q4</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+
+## Garage Doors
+
+</td>
+</tr>
+<tr>
+<td>Eachen GD-DC5 <a href="https://ewelink.eachen.cc/product/eachen-gd-dc5-ewelink/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
