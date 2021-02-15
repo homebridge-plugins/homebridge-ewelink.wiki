@@ -317,19 +317,19 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td>SNZB-02 Temp/Humidity Sensor <a href="https://ewelinkcommunity.net/device-lists/zigbee/sonoff-snzb-02-temperature-humidity-sensor/">➚</a></td>
+<td>Sonoff SNZB-02 Temp/Humidity Sensor <a href="https://ewelinkcommunity.net/device-lists/zigbee/sonoff-snzb-02-temperature-humidity-sensor/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>SNZB-03 Motion Sensor <a href="https://ewelinkcommunity.net/device-lists/zigbee/sonoff-snzb-03-motion-sensor/">➚</a></td>
+<td>Sonoff SNZB-03 Motion Sensor <a href="https://ewelinkcommunity.net/device-lists/zigbee/sonoff-snzb-03-motion-sensor/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
 <tr>
-<td>SNZB-04 Door/Window Sensor <a href="https://ewelinkcommunity.net/device-lists/zigbee/sonoff-snzb-04-wireless-door-window-sensor/">➚</a></td>
+<td>Sonoff SNZB-04 Door/Window Sensor <a href="https://ewelinkcommunity.net/device-lists/zigbee/sonoff-snzb-04-wireless-door-window-sensor/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
