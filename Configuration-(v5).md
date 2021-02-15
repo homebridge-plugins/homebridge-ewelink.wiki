@@ -189,12 +189,68 @@ Example:
 </td>
 </tr>
 <tr>
+<td><code>fanDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of objects to define custom options for your iFan devices.
+* `deviceId` - eWeLink Device ID
+* `hideLight` - If <code>true</code>,  the light switch will be hidden from HomeKit
+
+Example:
+
+```json
+[
+   {
+      "deviceId": "1000ab23cd",
+      "hideLight": true
+   }
+]
+```
+
+</td>
+</tr>
+<tr>
+<td><code>sensorDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of objects to define custom options for your DW2 and Zigbee sensor devices.
+* `deviceId` - eWeLink Device ID
+* `lowBattThreshold` - HomeKit will set the low battery status for this device when the battery (if it has one) reaches this percentage level. Must be `5` or more
+* `hideLongDouble` - If <code>true</code>, double and long press options will be hidden for this Zigbee Button
+* `scaleBattery` - If <code>true</code>, the battery reading for this Zigbee Contact Sensor will be multiplied by 10
+* `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between this Zigbee Motion Sensor detecting something and the plugin receiving the notification. Must be `10` or more
+
+Example:
+
+```json
+[
+   {
+      "deviceId": "1000ab23cd",
+      "lowBattThreshold": 15,
+      "hideLongDouble": true,
+      "scaleBattery": false,
+      "sensorTimeDifference": 120
+   }
+]
+```
+
+</td>
+</tr>
+<tr>
 <td><code>bridgeSensors</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
 <td>
 
-Value for `type` must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` or `motion`. Value for `sensorTimeLength` must be an integer and is the number of seconds that the sensor will be activated for in HomeKit.
+An array of objects to define custom sensor types for your RF Bridge sensors.
+* `fullDeviceId` - Device ID of the sensor (13 digits normally in the format 1000ab23cdSW2)
+* `type` - Must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` or `motion`
+* `sensorTimeLength` - The number of seconds which the sensor tile in the Home app will light up for if this sensor is activated. Must be `1` or more
+* `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. Must be `10` or more
 
 Example:
 ```json
@@ -202,7 +258,8 @@ Example:
    {
       "fullDeviceId": "10009553c8SW1",
       "type": "water",
-      "sensorTimeLength": 60
+      "sensorTimeLength": 60,
+      "sensorTimeDifference: 120
    }
 ]
 ```
