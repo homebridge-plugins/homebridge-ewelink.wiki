@@ -164,6 +164,31 @@ Example:
 </td>
 </tr>
 <tr>
+<td><code>thDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of objects to define custom options for your thermostat and TH10/16 devices.
+* `deviceId` - eWeLink Device ID
+* `hideSwitch` - If <code>true</code>, this accessory will hide the TH10/16 switch from HomeKit
+* `offset` - You can offset the temperature that the sensor reads. An offset of 2 means 2 degrees will be added to the recorded temperature. Can be positive or negative and can include a decimal point '.'
+
+Example:
+
+```json
+[
+   {
+      "deviceId": "1000ab23cd",
+      "hideSwitch": false,
+      "offset": -2.5
+   }
+]
+```
+
+</td>
+</tr>
+<tr>
 <td><code>bridgeSensors</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
