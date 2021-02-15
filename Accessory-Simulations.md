@@ -49,7 +49,7 @@ A simple configuration example:
 ]
 ```
 
-## Garage Doors - (w/ Eachen GD-DC5)
+## Garage Door(s) - (w/ Eachen GD-DC5)
 
 This device can be exposed to HomeKit as a garage door opener. It is important to have the sensor mounted as the HomeKit OPEN/CLOSED status is based off this.
 
