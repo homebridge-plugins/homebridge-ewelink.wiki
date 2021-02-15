@@ -51,9 +51,9 @@ A simple configuration example:
 
 ## Garage Door(s) - (w/ Eachen GD-DC5)
 
-This device can be exposed to HomeKit as a garage door opener. It is important to have the Eachen's magnetic sensor mounted, as the HomeKit OPEN/CLOSED status is based off this sensors state.
+This plugin can expose Eachen GD-DC5 devices to HomeKit for garage door functionality. It is important to have the Eachen's magnetic sensor mounted, as the HomeKit OPEN/CLOSED status is based off the true state of this sensor.
 
-It is also possible to use an additional single-channel device (i.e. Sonoff BASIC, MINI, etc) to set the `Obstruction Detected` property of the garage. If this switch is ON then `Obstruction Detected` will be set to `Yes`. This can be configured by assigning the device to the `obstructId` option. This feature has been tested by connecting a photoelectric detector with (NO/NC) switch circuitry, connecting the (NO) circuit to a Sonoff MINI. NOTICE: HomeKit itself does not block activation of a door even if the door is in Obstructed mode. It is therefore advised that the (NC) circuit of the photoelectric detector be used to interrupt the Eachen's activation circuit when the photoelectric beam is broken.
+It is also possible to use an additional single-channel device (i.e. Sonoff BASIC, MINI, etc) to set the HomeKit `Obstruction Detected` property of the garage. If this switch is ON then `Obstruction Detected` will be set to `Yes`. This can be configured by assigning the device under the `obstructId` option. This feature has been tested by connecting an E3JK-R4M1 photoelectric detector with (NO/NC) switch circuitry, connecting the (NO) circuit to a Sonoff MINI. NOTICE: HomeKit itself does not block activations of a door even if the door is in Obstructed mode. It is therefore advised that the (NC) circuit of the photoelectric detector be used to interrupt the Eachen's activation circuit when the photoelectric beam is broken.
 
 A single door configuration example with an additional switch used for `Obstruction Detected`:
 
