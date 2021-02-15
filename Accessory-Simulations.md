@@ -51,9 +51,9 @@ A simple configuration example:
 
 ## Garage Door(s) - (w/ Eachen GD-DC5)
 
-This device can be exposed to HomeKit as a garage door opener. It is important to have the sensor mounted as the HomeKit OPEN/CLOSED status is based off this.
+This device can be exposed to HomeKit as a garage door opener. It is important to have the Eachen's magnetic sensor mounted, as the HomeKit OPEN/CLOSED status is based off this sensors state.
 
-It is also possible to use an additional single-channel device (i.e. Sonoff BASIC, MINI, etc) as a DIY method to set the `Obstruction Detected` property of the garage. If this switch is ON then `Obstruction Detected` will be set to `Yes`. This can be configured using the `obstructId` option.
+It is also possible to use an additional single-channel device (i.e. Sonoff BASIC, MINI, etc) to set the `Obstruction Detected` property of the garage. If this switch is ON then `Obstruction Detected` will be set to `Yes`. This can be configured by assigning the device to the `obstructId` option. This feature has been tested by connecting a photoelectric detector with (NO/NC) switch circuitry, connecting the (NO) circuit to a Sonoff MINI. NOTICE: HomeKit itself does not block activation of a door even if the door is in Obstructed mode. It is therefore advised that the (NC) circuit of the photoelectric detector be used to interrupt the Eachen's activation circuit when the photoelectric beam is broken.
 
 A single door configuration example with an additional switch used for `Obstruction Detected`:
 
