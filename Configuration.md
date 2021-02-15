@@ -60,12 +60,6 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
 </tr>
 <tr>
-<td><code>hideSwitchFromTH</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of TH10/TH16 devices for which the switch will be hidden. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
-</tr>
-<tr>
 <td><code>lowBattThreshold</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>25</code></td>
@@ -76,23 +70,6 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td align="center"><code>integer</code></td>
 <td align="center"><code>120</code></td>
 <td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. This setting applies to sensors connected to RF/Zigbee Bridges. Must be 10 or more.</td>
-</tr>
-<tr>
-<td><code>thTempOffset</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
-
-You can offset the temperature that the sensor reads. An offset of `2` means 2 degrees will be added to the recorded temperature. `offset` can be negative/positive and can include a decimal point ".".
-```json
-[
-   {
-      "deviceId": "10009553c8",
-      "offset": -1.5
-   }
-]
-```
-</td>
 </tr>
 <tr>
 <td><code>hideZBLDPress</code></td>
