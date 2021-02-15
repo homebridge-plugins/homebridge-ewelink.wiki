@@ -19,6 +19,6 @@ Controlling multiple physical devices through automations is possible, as the pl
 
 ## Hiding Channels
 
-It is possible to hide both the "All On/Off" accessory and any other channel accessory from Homebridge. You can do this through the plugin settings, please see [[the configuration|Configuration]] in particular the `hideChanFromHB` option.
+It is possible to hide both the "All On/Off" accessory and any other channel accessory from Homebridge. You can do this through the plugin settings, please see [[the configuration|Configuration]].
 
 ⚠️ If you hide any channel using the above method then it will not be available to be used in any HomeKit automation.
