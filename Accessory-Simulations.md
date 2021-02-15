@@ -53,9 +53,9 @@ A simple configuration example:
 
 This device can be exposed to HomeKit as a garage door opener. It is important to have the sensor mounted as the HomeKit OPEN/CLOSED status is based off this.
 
-It is also possible to use an existing Sonoff single-channel device (BASIC, MINI, etc) as a DIY method to set the `Obstruction Detected` property of the garage. If the switch is ON then `Obstruction Detected` will be set to `Yes`. This can be configured using the `obstructId` option.
+It is also possible to use an additional single-channel device (i.e. Sonoff BASIC, MINI, etc) as a DIY method to set the `Obstruction Detected` property of the garage. If this switch is ON then `Obstruction Detected` will be set to `Yes`. This can be configured using the `obstructId` option.
 
-A configuration example with the switch for `Obstruction Detected`:
+A configuration example with an additional switch used for `Obstruction Detected`:
 
 ```
 [
@@ -64,6 +64,24 @@ A configuration example with the switch for `Obstruction Detected`:
       "type": "garage_eachen",
       "operationTime": 100,
       "obstructId": "10009553c0"
+   }
+]
+```
+A configuration example with 2 doors, each with its own additional switch used for `Obstruction Detected`:
+
+```
+[
+   {
+      "deviceId": "10009553c8",
+      "type": "garage_eachen",
+      "operationTime": 100,
+      "obstructId": "10009553c0"
+   },
+   {
+      "deviceId": "10009553c9",
+      "type": "garage_eachen",
+      "operationTime": 100,
+      "obstructId": "10009553c1"
    }
 ]
 ```
