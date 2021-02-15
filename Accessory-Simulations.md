@@ -49,13 +49,13 @@ A simple configuration example:
 ]
 ```
 
-## 1 Garage Door - (w/ Eachen GD-DC5)
+## Garage Door(s) - (w/ Eachen GD-DC5)
 
 This device can be exposed to HomeKit as a garage door opener. It is important to have the sensor mounted as the HomeKit OPEN/CLOSED status is based off this.
 
 It is also possible to use an additional single-channel device (i.e. Sonoff BASIC, MINI, etc) as a DIY method to set the `Obstruction Detected` property of the garage. If this switch is ON then `Obstruction Detected` will be set to `Yes`. This can be configured using the `obstructId` option.
 
-A configuration example with an additional switch used for `Obstruction Detected`:
+A single door configuration example with an additional switch used for `Obstruction Detected`:
 
 ```
 [
@@ -67,7 +67,7 @@ A configuration example with an additional switch used for `Obstruction Detected
    }
 ]
 ```
-A configuration example with 2 doors, each with its own additional switch used for `Obstruction Detected`:
+A multiple door configuration example, each with its own additional switch used for `Obstruction Detected`:
 
 ```
 [
