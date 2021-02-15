@@ -60,18 +60,6 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
 </tr>
 <tr>
-<td><code>outletAsSwitch</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of outlet devices to show as switches. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
-</tr>
-<tr>
-<td><code>inUsePowerThreshold</code></td>
-<td align="center"><code>integer</code></td>
-<td align="center"><code>0</code></td>
-<td>HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be 0 or more.</td>
-</tr>
-<tr>
 <td><code>hideSwitchFromTH</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
