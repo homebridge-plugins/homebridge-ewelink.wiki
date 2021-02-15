@@ -60,18 +60,6 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
 </tr>
 <tr>
-<td><code>hideChanFromHB</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of light/switch channels to hide. For example <code>"10009553c8SW0"</code> or multiple separated by a comma.</td>
-</tr>
-<tr>
-<td><code>switchAsOutlet</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of switch devices to show as outlets. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
-</tr>
-<tr>
 <td><code>outletAsSwitch</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
