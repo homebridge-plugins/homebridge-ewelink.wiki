@@ -146,7 +146,7 @@ You can offset the temperature that the sensor reads. An offset of `2` means 2 d
 <td><code>ZBDWBatt</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If <code>true</code>, the battery reading for the Zigbee Contact Sensor will be multiplied by three.</td>
+<td>If <code>true</code>, the battery reading for the Zigbee Contact Sensor will be multiplied by ten.</td>
 </tr>
 <tr>
 <td><code>groups</code></td>
