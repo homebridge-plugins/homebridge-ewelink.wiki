@@ -46,13 +46,13 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
           "fullDeviceId": "10009553c8SW1",
           "type": "water",
           "sensorTimeLength": 60,
-          "sensorTimeDifference: 120
+          "sensorTimeDifference": 120
        },
        {
           "fullDeviceId": "10009553c8SW2",
           "type": "co2",
           "sensorTimeLength": 10,
-          "sensorTimeDifference: 240
+          "sensorTimeDifference": 240
        }
     ]
     ```
