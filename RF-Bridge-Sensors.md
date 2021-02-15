@@ -38,6 +38,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     * `type` - Must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` or `motion`
     * `sensorTimeLength` - The number of seconds which the sensor tile in the Home app will light up for if this sensor is activated. Must be `1` or more
     * `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. Must be `10` or more
+    * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
     
     Example:
     ```json
@@ -46,7 +47,8 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
           "fullDeviceId": "10009553c8SW1",
           "type": "water",
           "sensorTimeLength": 60,
-          "sensorTimeDifference": 120
+          "sensorTimeDifference": 120,
+          "overrideDisabledLogging": true
        },
        {
           "fullDeviceId": "10009553c8SW2",
