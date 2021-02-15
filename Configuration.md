@@ -72,18 +72,6 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. This setting applies to sensors connected to RF/Zigbee Bridges. Must be 10 or more.</td>
 </tr>
 <tr>
-<td><code>hideZBLDPress</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, double and long press options will be hidden for the Zigbee button.</td>
-</tr>
-<tr>
-<td><code>ZBDWBatt</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, the battery reading for the Zigbee Contact Sensor will be multiplied by three.</td>
-</tr>
-<tr>
 <td><code>groups</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
