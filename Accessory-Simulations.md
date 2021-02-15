@@ -9,7 +9,7 @@ Please do take note as these accessory simulations require specific setup and co
 ### Contents
 
 * [1 Thermostat (w/ TH10/16)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-thermostat-w-th1016)
-* [1 Garage Door(s) - (w/ Eachen GD-DC5)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door---w-eachen-gd-dc5)
+* [1 Garage Door(s) - (w/ Eachen GD-DC5)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door-w-eachen-gd-dc5)
 * [1 Garage Door (w/ single-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door-w-single-channel-device)
 * [1 Garage Door (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door-w-multi-channel-device)
 * [2 Garage Doors (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#2-garage-doors-w-multi-channel-device)
@@ -49,7 +49,7 @@ A simple configuration example:
 ]
 ```
 
-## 1 Garage Door(s) - (w/ Eachen GD-DC5)
+## Garage Door(s) - (w/ Eachen GD-DC5)
 
 This device can be exposed to HomeKit as a garage door opener. It is important to have the sensor mounted as the HomeKit OPEN/CLOSED status is based off this.
 
