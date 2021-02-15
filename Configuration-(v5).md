@@ -60,6 +60,83 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
 </tr>
 <tr>
+<td><code>singleDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of objects to define custom options for your single-channel switch, light switch and Slampher devices.
+* `deviceId` - eWeLink Device ID
+* `showAsOutlet` - If <code>true</code>,  this accessory will show as an outlet in HomeKit instead of a switch
+* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
+
+Example:
+
+```json
+[
+   {
+      "deviceId": "1000ab23cd",
+      "showAsSwitch": false,
+      "ipAddress": "192.168.4.10"
+   }
+]
+```
+
+</td>
+</tr>
+<tr>
+<td><code>multiDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of objects to define custom options for your multi-channel switch and light switch devices.
+* `deviceId` - eWeLink Device ID
+* `hideChannels` - A comma separated list of channels to hide for this device. For example `0` or `0,1,2`
+* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
+
+Example:
+
+```json
+[
+   {
+      "deviceId": "1000ab23cd",
+      "hideChannels": "2,3",
+      "ipAddress": "192.168.4.10"
+   }
+]
+```
+
+</td>
+</tr>
+<tr>
+<td><code>outletDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of objects to define custom options for your outlet devices.
+* `deviceId` - eWeLink Device ID
+* `showAsSwitch` - If <code>true</code>, this accessory will show as a switch in HomeKit instead of an outlet
+* `inUsePowerThreshold` - HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more.
+* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
+
+Example:
+
+```json
+[
+   {
+      "deviceId": "1000ab23cd",
+      "showAsSwitch": false,
+      "inUsePowerThreshold": 5,
+      "ipAddress": "192.168.4.10"
+   }
+]
+```
+
+</td>
+</tr>
+<tr>
 <td><code>bridgeSensors</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
