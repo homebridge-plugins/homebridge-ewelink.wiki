@@ -92,7 +92,7 @@ Example:
 
 An array of objects to define custom options for your multi-channel switch and light switch devices.
 * `deviceId` - eWeLink Device ID
-* `hideChannels` - A comma separated list of channels to hide for this device. For example `0` or `0,1,2`
+* `hideChannels` - A comma separated list of channels to hide for this device. For example `"0"` or `"0,1,2"`
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
 
 Example:
