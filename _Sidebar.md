@@ -6,8 +6,8 @@
 * [[Configuration]]
 * [[Supported Devices]]
 * [[Multi Channel Devices]]
-* [[Accessory Simulations]]
 * [[RF Bridge Sensors]]
+* [[Accessory Simulations]]
 * [[Connection Methods]]
 * [[Beta Version]]
 
