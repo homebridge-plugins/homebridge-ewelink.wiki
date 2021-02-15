@@ -246,23 +246,12 @@ Example:
 <td align="center"><code>[]</code></td>
 <td>
 
-An array of objects to define custom sensor types for your RF Bridge sensors.
+Please see [[RF Bridge Sensors]] for further explanations about these options and for configuration examples.
+
 * `fullDeviceId` - Device ID of the sensor (13 digits normally in the format 1000ab23cdSW2)
 * `type` - Must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` or `motion`
 * `sensorTimeLength` - The number of seconds which the sensor tile in the Home app will light up for if this sensor is activated. Must be `1` or more
 * `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. Must be `10` or more
-
-Example:
-```json
-[
-   {
-      "fullDeviceId": "10009553c8SW1",
-      "type": "water",
-      "sensorTimeLength": 60,
-      "sensorTimeDifference: 120
-   }
-]
-```
 
 </td>
 </tr>
