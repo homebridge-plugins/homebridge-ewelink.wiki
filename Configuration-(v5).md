@@ -69,7 +69,7 @@ An array of objects to define custom options for your single-channel switch, lig
 * `deviceId` - eWeLink Device ID
 * `showAsOutlet` - If <code>true</code>,  this accessory will show as an outlet in HomeKit instead of a switch
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -96,7 +96,7 @@ An array of objects to define custom options for your multi-channel switch and l
 * `deviceId` - eWeLink Device ID
 * `hideChannels` - A comma separated list of channels to hide for this device. For example `"0"` or `"0,1,2"`
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -124,7 +124,7 @@ An array of objects to define custom options for your outlet devices.
 * `showAsSwitch` - If <code>true</code>, this accessory will show as a switch in HomeKit instead of an outlet
 * `inUsePowerThreshold` - HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -153,7 +153,7 @@ An array of objects to define custom options for your dimmer, bulb and LED strip
 * `bulbModel` - Should be `"bulbB02BA60"`, `"bulbB02FA60"` or `"bulbB02FST64"` if the device is one of these models
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be `1` or more
 * `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value in the range 50-200 should be appropriate. Must be `0` or more
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -181,7 +181,7 @@ An array of objects to define custom options for your thermostat and TH10/16 dev
 * `deviceId` - eWeLink Device ID
 * `hideSwitch` - If <code>true</code>, this accessory will hide the TH10/16 switch from HomeKit
 * `offset` - You can offset the temperature that the sensor reads. An offset of 2 means 2 degrees will be added to the recorded temperature. Can be positive or negative and can include a decimal point '.'
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -207,7 +207,7 @@ Example:
 An array of objects to define custom options for your iFan devices.
 * `deviceId` - eWeLink Device ID
 * `hideLight` - If <code>true</code>,  the light switch will be hidden from HomeKit
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -235,7 +235,7 @@ An array of objects to define custom options for your DW2 and Zigbee sensor devi
 * `hideLongDouble` - If <code>true</code>, double and long press options will be hidden for this Zigbee Button
 * `scaleBattery` - If <code>true</code>, the battery reading for this Zigbee Contact Sensor will be multiplied by 10
 * `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between this Zigbee Motion Sensor detecting something and the plugin receiving the notification. Must be `10` or more
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -266,7 +266,7 @@ Please see [[RF Bridge Sensors]] for further explanations about these options an
 * `type` - Must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` or `motion`
 * `sensorTimeLength` - The number of seconds which the sensor tile in the Home app will light up for if this sensor is activated. Must be `1` or more
 * `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. Must be `10` or more
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 </td>
 </tr>
@@ -285,7 +285,7 @@ Please see [[Accessory Simulations]] for further explanations about these option
 * `sensorId` - A DW2 sensor can be used for `type:garage` to determine the current state of the garage
 * `obstructId` - An optional switch that will trigger the Obstruction Detected feature depending on its value and can only be used for `type:garage,garage_eachen`
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 </td>
 </tr>
