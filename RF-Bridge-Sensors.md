@@ -34,7 +34,10 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     <td align="center"><code>[]</code></td>
     <td>
     
-    Values for `type` must be `motion`, `water`, `smoke`, `co`, `co2`, `contact`, or `occupancy`. Value for `sensorTimeLength` must be an integer and is the number of seconds that the sensor will be activated for in HomeKit.
+    * `fullDeviceId` - Device ID of the sensor (13 digits normally in the format 1000ab23cdSW2)
+    * `type` - Must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` or `motion`
+    * `sensorTimeLength` - The number of seconds which the sensor tile in the Home app will light up for if this sensor is activated. Must be `1` or more
+    * `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. Must be `10` or more
     
     Example:
     ```json
@@ -42,12 +45,14 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
        {
           "fullDeviceId": "10009553c8SW1",
           "type": "water",
-          "sensorTimeLength": 60
+          "sensorTimeLength": 60,
+          "sensorTimeDifference: 120
        },
        {
           "fullDeviceId": "10009553c8SW2",
           "type": "co2",
-          "sensorTimeLength": 10
+          "sensorTimeLength": 10,
+          "sensorTimeDifference: 240
        }
     ]
     ```
