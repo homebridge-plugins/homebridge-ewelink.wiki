@@ -72,12 +72,6 @@ This setting defines how the plugin communicates with your devices. Options are:
 <td>HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be 0 or more.</td>
 </tr>
 <tr>
-<td><code>hideLightFromFan</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>""</code></td>
-<td>A list of iFan devices for which the light will be hidden. For example <code>"10009553c8"</code> or multiple separated by a comma.</td>
-</tr>
-<tr>
 <td><code>hideSwitchFromTH</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
