@@ -118,7 +118,7 @@ Example:
 An array of objects to define custom options for your outlet devices.
 * `deviceId` - eWeLink Device ID
 * `showAsSwitch` - If <code>true</code>, this accessory will show as a switch in HomeKit instead of an outlet
-* `inUsePowerThreshold` - HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more.
+* `inUsePowerThreshold` - HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
 
 Example:
@@ -130,6 +130,33 @@ Example:
       "showAsSwitch": false,
       "inUsePowerThreshold": 5,
       "ipAddress": "192.168.4.10"
+   }
+]
+```
+
+</td>
+</tr>
+<tr>
+<td><code>lightDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of objects to define custom options for your light bulb and LED strip devices.
+* `deviceId` - eWeLink Device ID
+* `bulbModel` - Should be `"bulbB02BA60"`, `"bulbB02FA60"` or `"bulbB02FST64"` if the device is one of these models
+* `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be `1` or more
+* `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value in the range 50-200 should be appropriate. Must be `0` or more
+
+Example:
+
+```json
+[
+   {
+      "deviceId": "1000ab23cd",
+      "bulbModel": "",
+      "brightnessStep": 10,
+      "adaptiveLightingShift": 0
    }
 ]
 ```
