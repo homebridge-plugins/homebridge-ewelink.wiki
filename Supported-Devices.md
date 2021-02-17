@@ -277,7 +277,7 @@
 <td>Sonoff RF Bridge <a href="https://ewelinkcommunity.net/device-lists/rf/sonoff-rf-bridge/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration-%28v5%29#optional-settings">➚</a></td>
+<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration-%28v5%29#optional-settings">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
