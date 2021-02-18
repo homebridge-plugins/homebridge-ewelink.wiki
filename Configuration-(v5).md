@@ -77,7 +77,7 @@ Example:
 [
    {
       "deviceId": "1000ab23cd",
-      "showAsSwitch": false,
+      "showAsOutlet": false,
       "ipAddress": "192.168.4.10",
       "overrideDisabledLogging": true
    }
