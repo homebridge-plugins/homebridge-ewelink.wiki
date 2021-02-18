@@ -1,4 +1,4 @@
-## Version 4.7.5 and below:
+## Version 4.7.6 and below:
 
 Please see [[Configuration (v4)]]
 
