@@ -35,6 +35,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     <td>
     
     * `fullDeviceId` - Device ID of the sensor (13 digits normally in the format 1000ab23cdSW2)
+    * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
     * `type` - Must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` or `motion`
     * `sensorTimeLength` - The number of seconds which the sensor tile in the Home app will light up for if this sensor is activated. Must be `1` or more
     * `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. Must be `10` or more
@@ -45,6 +46,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     [
        {
           "fullDeviceId": "10009553c8SW1",
+          "label": "Kitchen Leak Sensor",
           "type": "water",
           "sensorTimeLength": 60,
           "sensorTimeDifference": 120,
@@ -52,6 +54,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
        },
        {
           "fullDeviceId": "10009553c8SW2",
+          "label": "Kitchen CO2 Sensor",
           "type": "co2",
           "sensorTimeLength": 10,
           "sensorTimeDifference": 240
