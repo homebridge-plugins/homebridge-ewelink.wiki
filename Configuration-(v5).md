@@ -33,6 +33,7 @@ This setting defines how the plugin communicates with your devices. Options are:
 * <code>wan</code> to just use Cloud mode
 * <code>lan</code> to just use LAN mode
 
+For more information please refer to [[Connection Methods]]
 </td>
 </tr>
 <tr>
