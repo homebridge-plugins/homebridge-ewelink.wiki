@@ -46,6 +46,8 @@ For a list of devices that support LAN control, please see [[Supported Devices]]
 
 ## Web Socket
 
+> You can disable the web socket connection by setting `mode` to `lan` in the plugin settings.
+
 A web socket connection is used for (1) devices that don't support LAN mode and (2) as a "fallback" if there is an issue with LAN mode. In these cases the web socket is used to:
 
 * Send device updates from Homebridge to eWeLink, and
