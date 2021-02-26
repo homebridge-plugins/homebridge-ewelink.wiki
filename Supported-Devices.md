@@ -221,7 +221,7 @@
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration-%28v5%29#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff SC</td>
+<td>Sonoff SC <a href="https://www.itead.cc/sonoff-sc.html">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration-%28v5%29#optional-settings">➚</a></td>
