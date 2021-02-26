@@ -129,6 +129,12 @@
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration-%28v5%29#optional-settings">➚</a></td>
 </tr>
 <tr>
+<td>Konesky Mosquito Killer <a href="https://ewelinkcommunity.net/device-lists/pest-control/konesky-wifi-smart-mosquito-killer">➚</a></td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration-%28v5%29#optional-settings">➚</a></td>
+</tr>
+<tr>
 <td colspan="4">
 
 ## Outlets
@@ -210,6 +216,12 @@
 </tr>
 <tr>
 <td>Sonoff TH16 <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-th16/">➚</a></td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration-%28v5%29#optional-settings">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff SC</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration-%28v5%29#optional-settings">➚</a></td>
