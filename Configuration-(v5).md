@@ -296,9 +296,9 @@ Please see [[Accessory Simulations]] for further explanations about these option
 
 * `deviceId` - eWeLink Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `type` - Must be `garage`, `garage_two`, `garage_four`, `garage_eachen`, `blind`, `lock`, `tap`, `valve`, `valve_two`, `valve_four` or `switch_valve`
+* `type` - Must be `garage`, `garage_two`, `garage_four`, `garage_eachen`, `blind`, `door`, `window`, `lock`, `tap`, `valve`, `valve_two`, `valve_four` or `switch_valve`
 * `setup` - Must be `oneSwitch` or `twoSwitch` for `type:garage,lock,tap,valve` depending on if you use a single or multi-channel device. Can be left blank for other `type`s
-* `operationTime` - is the time in deciseconds that the blind or garage door takes to open/close, lock stays unlocked for, or left blank for taps and valves. Must be `20` or more
+* `operationTime` - is the time in deciseconds that the garage/blind/door/window takes to open/close, lock stays unlocked for, or left blank for taps and valves. Must be `20` or more
 * `sensorId` - A DW2 sensor can be used for `type:garage` to determine the current state of the garage
 * `obstructId` - An optional switch that will trigger the Obstruction Detected feature depending on its value and can only be used for `type:garage,garage_eachen`
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
