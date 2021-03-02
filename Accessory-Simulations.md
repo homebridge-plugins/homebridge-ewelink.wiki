@@ -2,7 +2,7 @@ An accessory simulation can be used to create a custom accessory in Homebridge/H
 
 For example, a Sonoff Dual would, by default, appear in Homebridge as two switches. If this device were wired to a garage door then you could use an accessory simulation to make the device appear as a garage door accessory in Homebridge rather than two switches.
 
-⚠️ After setting up any Accessory Simulation in the configuration, you will need to remove the existing accessory from the cache so that it removes any existing switch services (otherwise the accessory will appear duplicated in HomeKit)
+⚠️ After setting up any Accessory Simulation in the configuration, you may need to remove the existing accessory from the cache so that it removes any existing switch services (otherwise the accessory will appear duplicated in HomeKit)
 
 Please do take note as these accessory simulations require specific setup and configuration.
 
