@@ -14,7 +14,7 @@ Please do take note as these accessory simulations require specific setup and co
 
 ## Available Simulations
 
-* [1 Thermostat (w/ TH10/16)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-thermostat-w-th1016)
+* [[1 Thermostat (with TH10 or TH16)]]
 * [Garage Door(s) - (w/ Eachen GD-DC5)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#garage-doors---w-eachen-gd-dc5)
 * [1 Garage Door (w/ single-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door-w-single-channel-device)
 * [1 Garage Door (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door-w-multi-channel-device)
@@ -35,27 +35,6 @@ Please do take note as these accessory simulations require specific setup and co
 * [1 Switch + 1 Irrigation Valve (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-switch--1-irrigation-valve-w-multi-channel-device)
 
 ---
-
-## 1 Thermostat (w/ TH10/16)
-
-A fully working implementation of using a TH10/16 device as a thermostat is now available.
-
-You can use the home app to choose a target temperature and the plugin will automatically turn ON the switch if the current temperature falls below this target temperature. The plugin will turn OFF the switch once the current temperature reaches the target temperature.
-
-The plugin will use and setup the 'Auto' mode of the eWeLink app to do the above.
-
-This can be useful if you have a heater connected to the TH device.
-
-A simple configuration example:
-
-```
-[
-   {
-      "deviceId": "10009553c8",
-      "type": "thermostat"
-   }
-]
-```
 
 ## Garage Door(s) - (w/ Eachen GD-DC5)
 
