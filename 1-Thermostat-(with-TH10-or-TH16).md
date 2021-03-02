@@ -17,6 +17,8 @@ A simple configuration example:
 ]
 ```
 
+## Available Options
+
 <table>
 <thead>
 <th>Entry</th>
