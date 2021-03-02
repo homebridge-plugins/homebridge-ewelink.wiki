@@ -19,7 +19,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
 
     ![](https://user-images.githubusercontent.com/43026681/103903333-b04c5680-50f3-11eb-936b-b26cca121333.png)
 
-    Or if you feel confident editing the Homebridge config.json file directly, a configuration template can be seen below.
+    Or if you feel confident editing the Homebridge config.json file directly, the available can be seen below.
 
     <table>
     <thead>
@@ -29,17 +29,34 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     <th>Explanation</th>
     </thead>
     <tr>
-    <td><code>bridgeSensors</code></td>
-    <td align="center"><code>array</code></td>
-    <td align="center"><code>[]</code></td>
-    <td>
-    
-    * `fullDeviceId` - Device ID of the sensor (13 digits normally in the format 1000ab23cdSW2)
-    * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-    * `type` - Must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` or `motion`
-    * `sensorTimeLength` - The number of seconds which the sensor tile in the Home app will light up for if this sensor is activated. Must be `1` or more
+    <td><code>fullDeviceId</code></td>
+    <td align="center"><code>string</code></td>
+    <td align="center"><code>""</code></td>
+    <td>Device ID of the sensor (13/14 digits normally in the format 1000ab23cdSW2).</td>
+    </tr>
+    <tr>
+    <td><code>label</code></td>
+    <td align="center"><code>string</code></td>
+    <td align="center"><code>""</code></td>
+    <td>This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration.</td>
+    </tr>
+    <tr>
+    <td><code>type</code></td>
+    <td align="center"><code>string</code></td>
+    <td align="center"><code>""</code></td>
+    <td>Must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` or `motion`.</td>
+    </tr>
+    <tr>
+    <td><code>sensorTimeLength</code></td>
+    <td align="center"><code>integer</code></td>
+    <td align="center"><code>60</code></td>
+    <td>The number of seconds which the sensor tile in the Home app will light up for if this sensor is activated. Must be `1` or more.</td>
+    </tr>
+    </table>
     * `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. Must be `10` or more
     * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
+    </td>
+    </tr>
     
     Example:
     ```json
@@ -61,10 +78,6 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
        }
     ]
     ```
-    
-    </td>
-    </tr>
-    </table>
 
 3. **Restart Homebridge**
 
