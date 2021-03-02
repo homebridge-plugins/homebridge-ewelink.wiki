@@ -12,7 +12,7 @@ Please do take note as these accessory simulations require specific setup and co
 
 * For any of these setups which use a LAN mode compatible device (for example Sonoff BASIC, MINI) you can use the `ipAddress` option within the json config block to manually set the IP for this device if the plugin cannot obtain the IP automatically.
 
-### Contents
+## Available Simulations
 
 * [1 Thermostat (w/ TH10/16)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-thermostat-w-th1016)
 * [Garage Door(s) - (w/ Eachen GD-DC5)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#garage-doors---w-eachen-gd-dc5)
