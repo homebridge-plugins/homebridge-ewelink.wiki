@@ -67,7 +67,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     <tr>
     <td><code>overrideDisabledLogging</code></td>
     <td align="center"><code>bool</code></td>
-    <td align="center">Bo</td>
+    <td align="center">No</td>
     <td align="center"><code>false</code></td>
     <td>If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.</td>
     </tr>
