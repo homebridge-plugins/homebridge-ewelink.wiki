@@ -161,6 +161,7 @@ An array of objects to define custom options for your dimmer, bulb and LED strip
 * `bulbModel` - Should be `"bulbB02BA60"`, `"bulbB02FA60"` or `"bulbB02FST64"` if the device is one of these models
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be `1` or more
 * `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value in the range 50-200 should be appropriate. Must be `0` or more
+* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin. Only applicable to the Sonoff D1
 * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
