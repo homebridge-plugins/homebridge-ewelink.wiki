@@ -1,6 +1,6 @@
 This plugin can expose Eachen GD-DC5 devices to HomeKit for garage door functionality. It is important to have the Eachen's magnetic sensor mounted, as HomeKit's Door OPEN/CLOSED status is based off the true state of this sensor.
 
-### A basic single door configuration example:
+A basic single door configuration example:
 
 ```
 [
