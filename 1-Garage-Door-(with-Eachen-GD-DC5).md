@@ -81,6 +81,7 @@ It is also possible to use an additional single-channel device (i.e. Sonoff BASI
 **NOTICE**: HomeKit itself does not block activation of a door even if `Obstruction Detected` is set to `Yes`. Therefore, to prevent door activation when an object is in the door's path, it is strongly advised that the (NC) circuit of the photoelectric detector be used as an interrupt for the Eachen's activation circuit when the photoelectric beam is broken.
 
 ![Wiring Diagram](https://user-images.githubusercontent.com/43026681/109797481-74280480-7c11-11eb-98d2-c21a9830abda.png)
+![Wiring Diagram](https://upload.wikimedia.org/wikipedia/commons/a/ab/Garage_Safe_Wiring.jpg)
 
 A single door configuration example with an additional switch used for `Obstruction Detected`:
 
