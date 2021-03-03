@@ -95,6 +95,13 @@ It is also possible to use an additional single-channel device (i.e. Sonoff BASI
 <td>If the garage door has a different operation time for up and down, use this setting to specify the operation time DOWN (in deciseconds) and the other setting to specify the operation time UP. Must be `20` or more.</td>
 </tr>
 <tr>
+<td><code>obstructId</code></td>
+<td align="center"><code>string</code></td>
+<td align="center">No</td>
+<td align="center"><code>""</code></td>
+<td>eWeLink Device ID of the single-channel device used for the obstruction detection (see above).</td>
+</tr>
+<tr>
 <td><code>overrideDisabledLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center">No</td>
