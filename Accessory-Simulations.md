@@ -14,8 +14,11 @@ Please do take note as these accessory simulations require specific setup and co
 
 ## Available Simulations
 
+### Separate Wiki Articles
 * [[1 Thermostat (with TH10 or TH16)]]
 * [[1 Garage Door (with Eachen GD DC5)]]
+
+### On This Page
 * [1 Garage Door (w/ single-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door-w-single-channel-device)
 * [1 Garage Door (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door-w-multi-channel-device)
 * [2 Garage Doors (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#2-garage-doors-w-multi-channel-device)
