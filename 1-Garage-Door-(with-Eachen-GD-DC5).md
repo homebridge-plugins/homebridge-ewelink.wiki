@@ -12,6 +12,9 @@ A basic single door configuration example:
 ]
 ```
 
+* If using the Homebridge UI, it's easier to use the plugin settings screen to configure the simulation
+* If using the HOOBS UI, copy and paste the example above into the 'Groups' box on the plugin settings screen
+* If manually editing the config JSON, don't forget to change the first line to `"groups": [`
 
 ## Available Options
 
