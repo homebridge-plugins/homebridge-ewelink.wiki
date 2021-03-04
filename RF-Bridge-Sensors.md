@@ -7,17 +7,15 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
 - `occupancy` for an occupancy sensor, or
 - `motion` for a motion sensor (this is the default option).
 
-1.  **Find `Sensor Device ID`**
+1.  **Find 'Sensor Device ID'**
 
-    To enable different device types, you will need to find the `Sensor Device ID`. This can be found from the "Accessories" page in the Homebridge Config UI. The `Sensor Device ID` can only be found in Homebridge and will normally have thirteen characters. Please see example below:
-
-    ![](https://user-images.githubusercontent.com/43026681/90312776-1e06a480-deff-11ea-895e-5c262747a47f.png)
+    To enable a different device type, you will need to find the 'Sensor Device ID' of the accessory. This can be found from the accessory information in the Home app under 'Serial Number'. It is the eWeLink Device ID of the RF Bridge followed by 'SW' followed by a number, for example `1000abcdeSW3`.
 
 2. **Update the plugin settings**
 
-    Once you have obtained the `Sensor Device ID`, then you can use the plugin settings page to update the device.
+    Once you have obtained the 'Sensor Device ID', then you can use the Homebridge UI plugin settings page to update the device. Don't forget to click 'Save' (at the bottom of the screen) when finished.
 
-    ![](https://user-images.githubusercontent.com/43026681/103903333-b04c5680-50f3-11eb-936b-b26cca121333.png)
+    ![Homebridge UI Example](https://user-images.githubusercontent.com/43026681/109936925-54064d00-7cc6-11eb-8a8d-666ef6b1e2fa.png)
 
     Or if you feel confident editing the Homebridge config.json file directly, the available can be seen below.
 
