@@ -26,16 +26,18 @@ Please do take note as these accessory simulations require specific setup and co
 * [1 Window Blind (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-window-blind-w-multi-channel-device)
 * [1 Door (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-door-w-multi-channel-device)
 * [1 Window (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-window-w-multi-channel-device)
-* [1 Lock (w/ single-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-lock-w-single-channel-device)
-* [1 Lock (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-lock-w-multi-channel-device)
-* [1 Tap/Faucet (w/ single-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-tapfaucet-w-single-channel-device)
-* [1 Tap/Faucet (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-tapfaucet-w-multi-channel-device)
-* [2 Taps/Faucets (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#2-tapsfaucets-w-multi-channel-device)
-* [1 Irrigation Valve (w/ single-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-irrigation-valve-w-single-channel-device)
-* [1 Irrigation Valve (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-irrigation-valve-w-multi-channel-device)
-* [2 Irrigation Valves (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#2-irrigation-valves-w-multi-channel-device)
-* [4 Irrigation Valves (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#4-irrigation-valves-w-multi-channel-device)
-* [1 Switch + 1 Irrigation Valve (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-switch--1-irrigation-valve-w-multi-channel-device)
+
+### Available (Documentation Pending)
+* 1 Lock (with single channel device)
+* 1 Lock (with multi channel device)
+* 1 Tap/Faucet (with single channel device)
+* 1 Tap/Faucet (with multi channel device)
+* 2 Taps/Faucets (with multi channel device)
+* 1 Irrigation Valve (with single channel device)
+* 1 Irrigation Valve (with multi channel device)
+* 2 Irrigation Valves (with multi channel device)
+* 4 Irrigation Valves (with multi channel device)
+* 1 Switch + 1 Irrigation Valve (with multi channel device)
 
 ---
 
@@ -152,51 +154,3 @@ A configuration example:
    }
 ]
 ```
-
-## 1 Lock (w/ single-channel device)
-
-Single lock to mimic a "door-unlock" button
-
-*Available, documentation coming soon*
-
-## 1 Lock (w/ multi-channel device)
-
-Single lock to mimic a "door-unlock" button
-
-*Available, documentation coming soon*
-
-## 1 Tap/Faucet (w/ single-channel device)
-
-*Available, documentation coming soon*
-
-## 1 Tap/Faucet (w/ multi-channel device)
-
-Single lock to mimic a "door-unlock" button
-
-*Available, documentation coming soon*
-
-## 2 Taps/Faucets (w/ multi-channel device)
-
-*Available, documentation coming soon*
-
-## 1 Irrigation Valve (w/ single-channel device)
-
-*Available, documentation coming soon*
-
-## 1 Irrigation Valve (w/ multi-channel device)
-
-*Available, documentation coming soon*
-
-## 2 Irrigation Valves (w/ multi-channel device)
-
-*Available, documentation coming soon*
-
-**Supported:** Using this [YUGE Device](https://www.aliexpress.com/item/4000529595817.html)
-
-## 4 Irrigation Valves (w/ multi-channel device)
-
-*Available, documentation coming soon*
-
-## 1 Switch + 1 Irrigation Valve (w/ multi-channel device)
-
-*Available, documentation coming soon*
