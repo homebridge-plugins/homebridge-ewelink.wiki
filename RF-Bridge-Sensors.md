@@ -92,9 +92,9 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     ]
     ```
 
-3. **Restart Homebridge**
+3. **Restart Homebridge/HOOBS**
 
-    You must restart Homebridge for the changes to take effect.
+    You must restart Homebridge/HOOBS for the changes to take effect.
 
 ### Disclaimer
 Please use these at your own risk. I do not guarantee functionality in case of emergency, nor do I take responsibility for any false alarms.
