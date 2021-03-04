@@ -16,7 +16,7 @@ If the above option isn't available or you use HOOBS you can use the `ignoredDev
 4. Restart Homebridge (HOOBS should automatically restart)
 5. If you watch the logs during the restart, you should see a message that says something like:
 
-```bash
+```
 13/01/2021, 06:52:20 [plugin] [Device] has been removed from Homebridge.
 ```
 
