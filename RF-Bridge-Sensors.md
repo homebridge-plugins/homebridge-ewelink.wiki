@@ -71,7 +71,10 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     </tr>
     </table>
     
-    Example:
+    The example below shows two sensors set up.
+    * If using the HOOBS UI, copy and paste this example into the 'Bridge Sensors' settings box and amend as needed
+    * If manually editing the config JSON, don't forget to change the first line to `"bridgeSensors": [`
+    
     ```json
     [
        {
