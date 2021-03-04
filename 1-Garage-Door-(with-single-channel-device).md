@@ -95,6 +95,13 @@ A more complex example with both a sensor and a switch for 'Obstruction Detected
 <td>If the garage door has a different operation time for up and down, use this setting to specify the operation time DOWN (in deciseconds) and the other setting to specify the operation time UP. Must be <code>20</code> or more.</td>
 </tr>
 <tr>
+<td><code>exposeContactSensor</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td>If <code>true</code>, a contact sensor will be exposed which can be useful to view history in the Eve app.</td>
+</tr>
+<tr>
 <td><code>sensorId</code></td>
 <td align="center"><code>string</code></td>
 <td align="center">No</td>
