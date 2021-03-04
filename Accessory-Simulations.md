@@ -18,9 +18,9 @@ Please do take note as these accessory simulations require specific setup and co
 * [[1 Thermostat (with TH10 or TH16)]]
 * [[1 Garage Door (with Eachen GD DC5)]]
 * [[1 Garage Door (with single channel device)]]
+* [[1 Garage Door (with multi channel device)]]
 
 ### On This Page
-* [1 Garage Door (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-garage-door-w-multi-channel-device)
 * [2 Garage Doors (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#2-garage-doors-w-multi-channel-device)
 * [4 Garage Doors (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#4-garage-doors-w-multi-channel-device)
 * [1 Window Blind (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-window-blind-w-multi-channel-device)
@@ -38,48 +38,6 @@ Please do take note as these accessory simulations require specific setup and co
 * [1 Switch + 1 Irrigation Valve (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-switch--1-irrigation-valve-w-multi-channel-device)
 
 ---
-
-## 1 Garage Door (w/ multi-channel device)
-
-> It is important to have:
-> * channel 0 connected to the "up" motor and channel 1 connected to the "down" motor, and
-> * both channels "inched" via the eWeLink app (I would recommend 0.5 seconds).
-
-Your garage door must be able to respond to this "pulse" by starting to move up/down and then stopping with another "pulse". The plugin will send an initial request to turn the switch ON (and then be turned off by the eWeLink "inching" setting) and the garage door will start moving. The plugin will then send another request to turn the switch ON (and then be turned off by the eWeLink "inching" setting) after the `operationTime` configuration setting to stop the garage door moving after the appropriate time.
-
-The `operationTime` is defined in deciseconds so time how long it takes to open/close the garage and multiply this by ten.
-
-It is possible to use a Sonoff DW2 sensor to determine the correct position of the garage door, using the `sensorId` option.
-
-It is also possible to use an existing Sonoff single-channel device (BASIC, MINI, etc) as a DIY method to set the `Obstruction Detected` property of the garage. If the switch is ON then `Obstruction Detected` will be set to `Yes`. This can be configured using the `obstructId` option.
-
-An simple configuration example without a sensor or switch for `Obstruction Detected`:
-
-```
-[
-   {
-      "deviceId": "10009553c8",
-      "type": "garage",
-      "setup": "twoSwitch",
-      "operationTime": 50
-   }
-]
-```
-
-A more complex example with both a sensor and a switch for `Obstruction Detected`:
-
-```
-[
-   {
-      "deviceId": "10009553c8",
-      "type": "garage",
-      "setup": "twoSwitch",
-      "operationTime": 120,
-      "sensorId": "10009553c9",
-      "obstructId": "10009553c0"
-   }
-]
-```
 
 ## 2 Garage Doors (w/ multi-channel device)
 
