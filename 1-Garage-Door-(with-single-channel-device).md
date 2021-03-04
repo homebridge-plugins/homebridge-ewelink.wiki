@@ -1,4 +1,4 @@
-> It is important to have the device 'inched' via the eWeLink app (I would recommend 0.5 seconds).
+⚠️ It is important to have the device 'inched' via the eWeLink app (I would recommend 0.5 seconds).
 
 Your garage door must be able to respond to this "pulse" by starting to move up/down and then stopping with another 'pulse'. The plugin will send an initial request to turn the switch ON (and then be turned off by the eWeLink 'inching' setting) and the garage door will start moving. The plugin will then send another request to turn the switch ON (and then be turned off by the eWeLink 'inching' setting) after the `operationTime` configuration setting to stop the garage door moving after the appropriate time.
 
