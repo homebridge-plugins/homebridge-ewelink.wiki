@@ -109,6 +109,13 @@ A more complex example with both a sensor and a switch for 'Obstruction Detected
 <td>eWeLink Device ID of a single-channel device used for the obstruction detection.</td>
 </tr>
 <tr>
+<td><code>ipAddress</code></td>
+<td align="center"><code>string</code></td>
+<td align="center">No</td>
+<td align="center"><code>""</code></td>
+<td>You can manually set the IP address for this device if it cannot be discovered by the plugin.</td>
+</tr>
+<tr>
 <td><code>overrideDisabledLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center">No</td>
