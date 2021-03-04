@@ -19,9 +19,9 @@ Please do take note as these accessory simulations require specific setup and co
 * [[1 Garage Door (with Eachen GD DC5)]]
 * [[1 Garage Door (with single channel device)]]
 * [[1 Garage Door (with multi channel device)]]
+* [[2 Garage Doors (with multi channel device)]]
 
 ### On This Page
-* [2 Garage Doors (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#2-garage-doors-w-multi-channel-device)
 * [4 Garage Doors (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#4-garage-doors-w-multi-channel-device)
 * [1 Window Blind (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-window-blind-w-multi-channel-device)
 * [1 Door (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-door-w-multi-channel-device)
@@ -40,29 +40,6 @@ Please do take note as these accessory simulations require specific setup and co
 * 1 Switch + 1 Irrigation Valve (with multi channel device)
 
 ---
-
-## 2 Garage Doors (w/ multi-channel device)
-
-> It is important to have:
-> * channel 0 connected to the "up" motor and channel 1 connected to the "down" motor for the first garage
-> * channel 2 connected to the "up" motor and channel 3 connected to the "down" motor for the second garage, and
-> * all channels "inched" via the eWeLink app (I would recommend 0.5 seconds).
-
-Your garage doors must be able to respond to this "pulse" by starting to move up/down and then stopping with another "pulse". The plugin will send an initial request to turn the switch ON (and then be turned off by the eWeLink "inching" setting) and the garage door will start moving. The plugin will then send another request to turn the switch ON (and then be turned off by the eWeLink "inching" setting) after the `operationTime` configuration setting to stop the garage door moving after the appropriate time.
-
-The `operationTime` is defined in deciseconds so time how long it takes to open/close the garage and multiply this by ten.
-
-An simple configuration example:
-
-```
-[
-   {
-      "deviceId": "10009553c8",
-      "type": "garage_two",
-      "operationTime": 95
-   }
-]
-```
 
 ## 4 Garage Doors (w/ multi-channel device)
 
