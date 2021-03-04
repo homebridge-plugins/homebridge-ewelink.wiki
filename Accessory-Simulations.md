@@ -16,7 +16,7 @@ Please do take note as these accessory simulations require specific setup and co
 
 ### Separate Wiki Articles
 * [[1 Thermostat (with TH10 or TH16)]]
-* [[1 Garage Door (with Eachen GD DC5)]]
+* [[1 Garage Door (with Eachen GDDC5)]]
 * [[1 Garage Door (with single channel device)]]
 * [[1 Garage Door (with multi channel device)]]
 * [[2 Garage Doors (with multi channel device)]]
