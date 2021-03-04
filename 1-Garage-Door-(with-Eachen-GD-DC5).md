@@ -79,13 +79,13 @@ A basic single door configuration example:
 
 ## Obstruction Detection
 
-It is also possible to use an additional single-channel device (i.e. Sonoff BASIC, MINI, etc.) to set the HomeKit `Obstruction Detected` property of the garage. If this switch is ON then `Obstruction Detected` will be set to `Yes`. This can be configured by assigning the device under the `obstructId` option. This feature has been tested by connecting an E3JK-R4M1 photoelectric detector with (NO/NC) switch circuitry, connecting the (NO) circuit to a Sonoff MINI to turn it ON if the beam is broken.
+It is also possible to use an additional single-channel device (i.e. Sonoff BASIC, MINI, etc.) to set the HomeKit 'Obstruction Detected' property of the garage. If this switch is ON then 'Obstruction Detected' will be set to 'Yes'. This can be configured by assigning the device under the `obstructId` option. This feature has been tested by connecting an E3JK-R4M1 photoelectric detector with (NO/NC) switch circuitry, connecting the (NO) circuit to a Sonoff MINI to turn it ON if the beam is broken.
 
-**NOTICE**: HomeKit itself does not block activation of a door even if `Obstruction Detected` is set to `Yes`. Therefore, to prevent door activation when an object is in the door's path, it is strongly advised that the (NC) circuit of the photoelectric detector be used as an interrupt for the Eachen's activation circuit when the photoelectric beam is broken.
+**NOTICE**: HomeKit itself does not block activation of a door even if 'Obstruction Detected' is set to 'Yes'. Therefore, to prevent door activation when an object is in the door's path, it is strongly advised that the (NC) circuit of the photoelectric detector be used as an interrupt for the Eachen's activation circuit when the photoelectric beam is broken.
 
 ![Wiring Diagram](https://upload.wikimedia.org/wikipedia/commons/a/ab/Garage_Safe_Wiring.jpg)
 
-A single door configuration example with an additional switch used for `Obstruction Detected`:
+A single door configuration example with an additional switch used for 'Obstruction Detected':
 
 ```
 [
@@ -98,7 +98,7 @@ A single door configuration example with an additional switch used for `Obstruct
 ]
 ```
 
-A multiple door configuration example, each with its own additional switch used for `Obstruction Detected`:
+A multiple door configuration example, each with its own additional switch used for 'Obstruction Detected':
 
 ```
 [
