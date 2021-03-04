@@ -278,14 +278,7 @@ Example:
 <td align="center"><code>[]</code></td>
 <td>
 
-Please see [[RF Bridge Sensors]] for further explanations about these options and for configuration examples.
-
-* `fullDeviceId` - Device ID of the sensor (13 digits normally in the format 1000ab23cdSW2)
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `type` - Must be `water`, `smoke`, `co`, `co2`, `contact`, `occupancy` or `motion`
-* `sensorTimeLength` - The number of seconds which the sensor tile in the Home app will light up for if this sensor is activated. Must be `1` or more
-* `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. Must be `10` or more
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
+Please see [[RF Bridge Sensors]] for a further explanation about this option and configuration examples.
 
 </td>
 </tr>
@@ -295,17 +288,7 @@ Please see [[RF Bridge Sensors]] for further explanations about these options an
 <td align="center"><code>[]</code></td>
 <td>
 
-Please see [[Accessory Simulations]] for further explanations about these options and for configuration examples.
-
-* `deviceId` - eWeLink Device ID
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `type` - Must be `garage`, `garage_two`, `garage_four`, `garage_eachen`, `blind`, `door`, `window`, `lock`, `tap`, `valve`, `valve_two`, `valve_four` or `switch_valve`
-* `setup` - Must be `oneSwitch` or `twoSwitch` for `type:garage,lock,tap,valve` depending on if you use a single or multi-channel device. Can be left blank for other `type`s
-* `operationTime` - is the time in deciseconds that the garage/blind/door/window takes to open/close, lock stays unlocked for, or left blank for taps and valves. Must be `20` or more
-* `sensorId` - A DW2 sensor can be used for `type:garage` to determine the current state of the garage
-* `obstructId` - An optional switch that will trigger the Obstruction Detected feature depending on its value and can only be used for `type:garage,garage_eachen`
-* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
+Please see [[Accessory Simulations]] for a further explanation about this option and configuration examples.
 
 </td>
 </tr>
