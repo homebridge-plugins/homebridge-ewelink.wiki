@@ -276,21 +276,13 @@ Example:
 <td><code>bridgeSensors</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>
-
-Please see [[RF Bridge Sensors]] for a further explanation about this option and configuration examples.
-
-</td>
+<td>Please see [[RF Bridge Sensors]] for a further explanation about this option and configuration examples.</td>
 </tr>
 <tr>
 <td><code>groups</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>
-
-Please see [[Accessory Simulations]] for a further explanation about this option and configuration examples.
-
-</td>
+<td>Please see [[Accessory Simulations]] for a further explanation about this option and configuration examples.</td>
 </tr>
 <tr>
 <td><code>ignoredDevices</code></td>
