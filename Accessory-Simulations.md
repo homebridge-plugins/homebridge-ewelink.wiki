@@ -14,7 +14,6 @@ Please do take note as these accessory simulations require specific setup and co
 
 ## Available Simulations
 
-### Separate Wiki Articles
 * [[1 Thermostat (with Sonoff TH10 or TH16)]]
 * [[1 Garage Door (with Eachen GDDC5)]]
 * [[1 Garage Door (with single channel device)]]
@@ -23,11 +22,10 @@ Please do take note as these accessory simulations require specific setup and co
 * [[4 Garage Doors (with multi channel device)]]
 * [[1 Window Blind (with multi channel device)]]
 * [[1 Door (with multi channel device)]]
+* [[1 Window (with multi channel device)]]
 
-### On This Page
-* [1 Window (w/ multi-channel device)](https://github.com/bwp91/homebridge-ewelink/wiki/Accessory-Simulations#1-window-w-multi-channel-device)
+#### Documentation Pending
 
-### Available (Documentation Pending)
 * 1 Lock (with single channel device)
 * 1 Lock (with multi channel device)
 * 1 Tap/Faucet (with single channel device)
@@ -39,28 +37,3 @@ Please do take note as these accessory simulations require specific setup and co
 * 4 Irrigation Valves (with multi channel device)
 * 1 Switch + 1 Irrigation Valve (with multi channel device)
 * 1 Leak Sensor (with Sonoff DW2)
-
----
-
-## 1 Window (w/ multi-channel device)
-
-> It is important to have:
-> * channel 0 connected to the "open" motor and channel 1 connected to the "close" motor
-
-When fully opening/closing the window, the plugin will turn the appropriate channel ON for the duration of the specified `operationTime` and then turn the channel OFF. When opening/closing the window to a custom position (e.g. 50% open) then the plugin will calculate the time that the channels need to be ON based on the `operationTime`.
-
-The `operationTime` is defined in deciseconds so time how long it takes to open/close the window and multiply this by ten.
-
-Since it is impossible for the device to report the correct position of the window to Homebridge, the plugin relies on a cached state which changes each time the window is opened/closed. There may be times when this becomes out of sync. If this happens, please make sure the window is fully closed, then remove the accessory from the Homebridge cache using [[this guide|How-to-remove-an-accessory-from-the-cache]]. The accessory will be added again with a CLOSED status which will match the window.
-
-A configuration example:
-
-```
-[
-   {
-      "deviceId": "10009553c8",
-      "type": "window",
-      "operationTime": 100
-   }
-]
-```
