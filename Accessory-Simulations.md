@@ -2,8 +2,6 @@ An accessory simulation can be used to create a custom accessory in Homebridge/H
 
 For example, a Sonoff Dual would, by default, appear in Homebridge as two switches. If this device were wired to a garage door then you could use an accessory simulation to make the device appear as a garage door accessory in Homebridge rather than two switches.
 
-⚠️ After setting up any Accessory Simulation in the configuration, you may need to remove the existing accessory from the cache so that it removes any existing switch services (otherwise the accessory will appear duplicated in HomeKit)
-
 Please do take note as these accessory simulations require specific setup and configuration.
 
 * For any of these setups, you can use the `label` option within the json config block which has no effect except to be a helpful label for identifying which device this is when editing the configuration.
@@ -11,6 +9,8 @@ Please do take note as these accessory simulations require specific setup and co
 * For any of these setups, you can use the `overrideDisabledLogging` option within the json config block to enable logging for your accessory if you have the general `disableDeviceLogging` set to `true`.
 
 * For any of these setups which use a LAN mode compatible device (for example Sonoff BASIC, MINI) you can use the `ipAddress` option within the json config block to manually set the IP for this device if the plugin cannot obtain the IP automatically.
+
+⚠️ After setting up any Accessory Simulation in the configuration, you may need to remove the existing accessory from the cache so that it removes any existing switch services (otherwise the accessory will appear duplicated in HomeKit)
 
 ## Available Simulations
 
