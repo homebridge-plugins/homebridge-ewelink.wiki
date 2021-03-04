@@ -10,8 +10,8 @@ Once removed, Homebridge will automatically restart and the accessory should be 
 
 If the above option isn't available or you use HOOBS you can use the `ignoredDevices` configuration option.
 
-1. Open the plugin "Configuration" (HOOBS) or "Settings" (Homebridge UI) screen
-2. Add the Device ID to the "Ignored Devices" settings entry
+1. Open the plugin 'Configuration' (HOOBS) or 'Settings' (Homebridge UI) screen
+2. Add the Device ID to the 'Ignored Devices' settings entry
 3. Click "Save Changes"
 4. Restart Homebridge (HOOBS should automatically restart)
 5. If you watch the logs during the restart, you should see a message that says something like:
