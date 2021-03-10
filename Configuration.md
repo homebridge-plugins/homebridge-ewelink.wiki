@@ -131,6 +131,7 @@ An array of objects to define custom options for your outlet devices.
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `showAsSwitch` - If <code>true</code>, this accessory will show as a switch in HomeKit instead of an outlet
 * `inUsePowerThreshold` - HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more
+* `pollingInterval` - If your outlet doesn't regularly send power usage to the plugin you can use this to set up a polling interval. Set to 0 to disable
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
 * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
@@ -143,6 +144,7 @@ Example:
       "label": "Washing Machine Outlet",
       "showAsSwitch": false,
       "inUsePowerThreshold": 5,
+      "pollingInterval": 60,
       "ipAddress": "192.168.4.10",
       "overrideDisabledLogging": true
    }
