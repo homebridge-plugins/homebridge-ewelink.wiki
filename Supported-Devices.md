@@ -157,7 +157,7 @@
 <td>Sonoff S31/S31 Lite <a href="https://sonoff.tech/product/wifi-smart-plugs/s31-s31lite">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration-%28v5%29#optional-settings">➚</a></td>
+<td align="center">configure with <code>outletDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration-%28v5%29#optional-settings">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff S55 <a href="https://ewelinkcommunity.net/device-lists/plugs/sonoff-s55/">➚</a></td>
