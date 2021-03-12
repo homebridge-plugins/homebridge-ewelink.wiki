@@ -1,5 +1,6 @@
 ⚠️ It is important to have:
-* channel 0 connected to the 'up' motor and channel 1 connected to the 'down' motor
+* channel 0 connected to the 'up' motor and
+* channel 1 connected to the 'down' motor
 
 When fully opening/closing the blind, the plugin will turn the appropriate channel ON for the duration of the specified `operationTime` and then turn the channel OFF. When opening/closing the blinds to a custom position (e.g. 50% open) then the plugin will calculate the time that the channels need to be ON based on the `operationTime`.
 
