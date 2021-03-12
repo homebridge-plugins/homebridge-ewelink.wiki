@@ -1,3 +1,11 @@
+### Key
+
+* 🟢 - Incoming and outgoing updates supported
+* 🟠 - Only incoming updates supported
+* 🔴 - Not supported
+
+### Supported Devices
+
 <table>
 <thead>
 <th>Device</th>
