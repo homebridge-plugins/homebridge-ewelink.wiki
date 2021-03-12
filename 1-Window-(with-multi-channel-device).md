@@ -1,5 +1,6 @@
 ⚠️ It is important to have:
-* channel 0 connected to the 'open' motor and channel 1 connected to the "close" motor
+* channel 0 connected to the 'open' motor and
+* channel 1 connected to the "close" motor
 
 When fully opening/closing the window, the plugin will turn the appropriate channel ON for the duration of the specified `operationTime` and then turn the channel OFF. When opening/closing the window to a custom position (e.g. 50% open) then the plugin will calculate the time that the channels need to be ON based on the `operationTime`.
 
