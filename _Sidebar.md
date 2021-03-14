@@ -4,11 +4,11 @@
 
 **Features**
 * [[Configuration]]
+* [[Connection Methods]]
 * [[Supported Devices]]
 * [[Multi Channel Devices]]
 * [[RF Bridge Sensors]]
 * [[Accessory Simulations]]
-* [[Connection Methods]]
 * [[Beta Version]]
 
 **About**
