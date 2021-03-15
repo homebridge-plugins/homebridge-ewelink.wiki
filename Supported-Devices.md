@@ -119,10 +119,16 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff T1-#C/TX-#C <a href="https://sonoff.tech/product/wifi-smart-wall-swithes/tx-series">➚</a></td>
+<td>Sonoff T1-1C/TX-1C <a href="https://sonoff.tech/product/wifi-smart-wall-swithes/tx-series">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> or <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff T1-{2,3,4}C/TX-{2,3,4}C <a href="https://sonoff.tech/product/wifi-smart-wall-swithes/tx-series">➚</a></td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff IW101 <a href="https://ewelinkcommunity.net/device-lists/power-consumption-meters/sonoff-iw101/">➚</a></td>
