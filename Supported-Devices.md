@@ -33,6 +33,12 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff SV <a href="https://www.itead.cc/sonoff-sv.html">➚</a></td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+</tr>
+<tr>
 <td>Sonoff DUAL <a href="https://ewelinkcommunity.net/device-lists/curtains/sonoff-dualr3/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
