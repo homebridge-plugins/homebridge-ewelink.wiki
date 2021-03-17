@@ -197,8 +197,8 @@ An array of objects to define custom options for your thermostat and TH10/16 dev
 * `deviceId` - eWeLink Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `hideSwitch` - If <code>true</code>, this accessory will hide the TH10/16 switch from HomeKit
-* `minTarget` - Minimum target temperature for TH10/16 thermostat simulation to show in HomeKit apps. Must <code>0</code> or more
-* `maxTarget` - Maximum target temperature for TH10/16 thermostat simulation to show in HomeKit apps. Must <code>1</code>, and greater than the minimum value set above
+* `minTarget` - Minimum target temperature for TH10/16 thermostat simulation to show in HomeKit apps. Must be <code>0</code> or more
+* `maxTarget` - Maximum target temperature for TH10/16 thermostat simulation to show in HomeKit apps. Must be<code>1</code> or more, and greater than the minimum value set above
 * `offset` - You can offset the temperature that the sensor reads. An offset of <code>2</code> means 2 degrees will be added to the recorded temperature. Can be positive or negative and can include a decimal point '.'
 * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
