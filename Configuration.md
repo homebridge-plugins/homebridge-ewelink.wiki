@@ -1,4 +1,4 @@
-ℹ️ This configuration assumes the latest version of the plugin. If you are using v4.7.6 or below, please see [[Configuration (v4)]]
+* ℹ️ This configuration assumes the latest version of the plugin. If you are using v4.7.6 or below, please see [[Configuration (v4)]]
 
 ## Required Settings
 Add the following to your configuration file in the appropriate place. The following are the basic required fields.
@@ -11,9 +11,8 @@ Add the following to your configuration file in the appropriate place. The follo
 }
 ```
 
-⚠️ The `"platform": "eWeLink"` line **must not** be changed.
-
-* It is recommended to use your main eWeLink account for the plugin (contrary to the past where a separate account was needed with devices shared to it)
+* ⚠️ The `"platform": "eWeLink"` line **must not** be changed.
+* ℹ️ It is recommended to use your main eWeLink account for the plugin (contrary to the past where a separate account was needed with devices shared to it)
 
 ## Optional Settings
 
