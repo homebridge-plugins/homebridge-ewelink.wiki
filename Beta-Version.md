@@ -32,7 +32,7 @@ sudo npm install homebridge-ewelink@latest -g
 
 You will need to restart Homebridge each time you change the version of the plugin.
 
-## HOOBS UI
+## HOOBS UI v3
 
 ⚠️ Make sure you have already used the HOOBS UI to install the plugin.
 
