@@ -205,25 +205,37 @@
 </td>
 </tr>
 <tr>
+<td>Sonoff RF Bridge <a href="https://ewelinkcommunity.net/device-lists/rf/sonoff-rf-bridge/">➚</a></td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
 <td>Sonoff DW1 <a href="https://sonoff.tech/product/accessories/dw1">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff DW2-RF <a href="https://ewelinkcommunity.net/device-lists/alarm/sonoff-dw2-rf/">➚</a></td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff PIR3-RF <a href="https://ewelinkcommunity.net/device-lists/alarm/sonoff-pir3-rf/">➚</a></td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+</tr>
+<tr>
+<td>SA-026 Doorbell</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff DW2-WiFi <a href="https://ewelinkcommunity.net/device-lists/alarm/sonoff-dw2/">➚</a></td>
-<td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
-</tr>
-<tr>
-<td>Sonoff PIR3-RF <a href="https://ewelinkcommunity.net/device-lists/alarm/sonoff-pir3-rf/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
@@ -297,19 +309,6 @@
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>groups[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
-</tr>
-<tr>
-<td colspan="4">
-
-## RF Bridge
-
-</td>
-</tr>
-<tr>
-<td>Sonoff RF Bridge <a href="https://ewelinkcommunity.net/device-lists/rf/sonoff-rf-bridge/">➚</a></td>
-<td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
