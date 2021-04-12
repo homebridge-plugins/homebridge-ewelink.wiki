@@ -15,6 +15,7 @@ This is an authentication issue which can happen in a number of circumstances, f
 
 To resolve:
 
+* Often simply restarting the plugin can help
 * Make sure you only have one instance of Homebridge running with the eWeLink plugin configured
 * Try logging out of the eWeLink app on all mobile devices, then logging into the app on your main phone and restarting Homebridge
 
