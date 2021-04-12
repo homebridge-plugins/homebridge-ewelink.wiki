@@ -1,6 +1,6 @@
 Here are some of the common errors you may experience with the plugin and how to resolve.
 
-## Web Socket Error 406
+## WS 406 Error 
 
 Entries in the log may be displayed as:
 
