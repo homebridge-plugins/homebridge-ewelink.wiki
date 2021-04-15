@@ -1,5 +1,17 @@
 Here are some of the common errors you may experience with the plugin and how to resolve.
 
+## WS Timeout Error
+
+Entries in the log may be displayed as:
+
+* `[Device] device update failed as WebSocket request was rejected by timeout (10000 ms)`
+
+This error can appear when controlling an accessory through HomeKit and the plugin doesn't receive a 'reply' from eWeLink confirming either success or error. In many cases this is due to using a 'shared' eWeLink account.
+
+To resolve:
+
+* Confirm that you are using your main eWeLink account for **both** the eWeLink app and this plugin
+
 ## WS 406 Error 
 
 Entries in the log may be displayed as:
