@@ -207,7 +207,7 @@
 <tr>
 <td>Sonoff RF Bridge <a href="https://ewelinkcommunity.net/device-lists/rf/sonoff-rf-bridge/">➚</a></td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center"></td>
 </tr>
 <tr>
