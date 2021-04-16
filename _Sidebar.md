@@ -2,6 +2,7 @@
 * [[Installation]]
 * [[Configuration]]
 * [[Beta Version]]
+* [[Updating Node]]
 * [[Uninstallation]]
 
 **Features**
