@@ -1,6 +1,7 @@
 **Setup**
 * [[Installation]]
 * [[Configuration]]
+* [[Uninstallation]]
 
 **Features**
 * [[Connection Methods]]
