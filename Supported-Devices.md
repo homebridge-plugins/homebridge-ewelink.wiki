@@ -376,7 +376,7 @@
 <td>GK-200MP2-B <a href="https://ewelinkcommunity.net/device-lists/cameras/sonoff-gk-200mp2-b/">➚</a></td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">use <code>homebridge-camera-ffmpeg</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/How-to-set-up-Sonoff-Camera">➚</a></td>
+<td align="center">use <code>homebridge-camera-ffmpeg</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sonoff-Camera-Setup">➚</a></td>
 </tr>
 <tr>
 <td>eWeLink Camera App</td>
