@@ -6,11 +6,11 @@
 * [[Uninstallation]]
 
 **Features**
-* [[Connection Methods]]
 * [[Supported Devices]]
 * [[Multi Channel Devices]]
 * [[RF Bridge Sensors]]
 * [[Accessory Simulations]]
+* [[Connection Methods]]
 
 **Help/About**
 * [[Common Errors]]
