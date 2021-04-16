@@ -6,6 +6,7 @@ Entries in the log may be displayed as:
 
 * `[Device] device update failed as WebSocket request was rejected by timeout (10000 ms)`
 * `The write handler for the characteristic '%' on the accessory '%' was slow to respond!`
+* `The write handler for the characteristic '%' on the accessory '%' didn't respond at all!.`
 
 This error can appear when controlling an accessory through HomeKit and the plugin doesn't receive a 'reply' from eWeLink confirming either success or error. In many cases this is due to using a 'shared' eWeLink account.
 
