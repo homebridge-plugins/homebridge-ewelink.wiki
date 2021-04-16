@@ -1,8 +1,8 @@
 **Setup**
 * [[Installation]]
+* [[Configuration]]
 
 **Features**
-* [[Configuration]]
 * [[Connection Methods]]
 * [[Supported Devices]]
 * [[Multi Channel Devices]]
