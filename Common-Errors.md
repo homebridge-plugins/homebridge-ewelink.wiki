@@ -8,7 +8,7 @@ Entries in the log may be displayed as:
 * `The write handler for the characteristic '%' on the accessory '%' was slow to respond!`
 * `The write handler for the characteristic '%' on the accessory '%' didn't respond at all!`
 
-This error can appear when controlling an accessory through HomeKit and the plugin doesn't receive a 'reply' from eWeLink confirming either success or error. In many cases this is due to using a 'shared' eWeLink account.
+This error can appear when controlling an accessory through HomeKit and the plugin doesn't receive a 'reply' from eWeLink confirming neither success nor error. In many cases this is due to using a 'shared' eWeLink account.
 
 To resolve:
 
