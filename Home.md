@@ -33,7 +33,7 @@ Homebridge plugin to control eWeLink devices with original firmware
 * [Installation](https://github.com/bwp91/homebridge-ewelink/wiki/Installation)
 * [Configuration](https://github.com/bwp91/homebridge-ewelink/wiki/Configuration)
 * [Beta Version](https://github.com/bwp91/homebridge-ewelink/wiki/Beta-Version)
-* [Updating Node](https://github.com/bwp91/homebridge-ewelink/wiki/Updating-Node)
+* [Node Version](https://github.com/bwp91/homebridge-ewelink/wiki/Node-Version)
 * [Uninstallation](https://github.com/bwp91/homebridge-ewelink/wiki/Uninstallation)
 
 ### Features
