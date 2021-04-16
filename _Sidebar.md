@@ -1,6 +1,5 @@
 **Setup**
-* [[Installation (Homebridge)]]
-* [[Installation (HOOBS)]]
+* [[Installation]]
 
 **Features**
 * [[Configuration]]
