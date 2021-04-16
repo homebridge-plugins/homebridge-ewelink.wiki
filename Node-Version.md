@@ -4,11 +4,13 @@
 * I recommend using Node v14.16.1 and if you are running an earlier version then you may receive a warning saying the plugin is incompatible (this is not the case as per the point above).
 * The reason for displaying this warning is a helpful reminder that a newer version of Node is available and, for good practice, updating would be a good idea.
 
-## Homebridge
+## Updating Node
+
+### Homebridge
 
 * Please see the [How To Update Node.js](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) article on the Homebridge wiki.
 
-## HOOBS
+### HOOBS
 
 ⚠️ These steps apply to HOOBS v3 (not v4).
 
