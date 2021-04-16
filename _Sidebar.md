@@ -1,6 +1,7 @@
 **Setup**
 * [[Installation]]
 * [[Configuration]]
+* [[Beta Version]]
 * [[Uninstallation]]
 
 **Features**
@@ -9,7 +10,6 @@
 * [[Multi Channel Devices]]
 * [[RF Bridge Sensors]]
 * [[Accessory Simulations]]
-* [[Beta Version]]
 
 **Help/About**
 * [[Common Errors]]
