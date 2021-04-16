@@ -4,7 +4,7 @@ Here are some of the common errors you may experience with the plugin and how to
 
 Entries in the log may be displayed as:
 
-* `[Device] device update failed as WebSocket request was rejected by timeout (10000 ms)`
+* `[Device] device update failed as WebSocket request was rejected by timeout (5000 ms)`
 * `The write handler for the characteristic '%' on the accessory '%' was slow to respond!`
 * `The write handler for the characteristic '%' on the accessory '%' didn't respond at all!`
 
