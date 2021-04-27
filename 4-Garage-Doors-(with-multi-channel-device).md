@@ -4,7 +4,7 @@ Your garage doors must be able to respond to this 'pulse' by starting to move up
 
 The `operationTime` is defined in deciseconds so time how long it takes to open/close the garages and multiply this by ten.
 
-Since it is impossible for the switch to report the correct position of the garage doors to Homebridge, the plugin relies on a cached state which changes each time the garage doors are opened/closed. There may be times when this becomes out of sync. If this happens, please make sure **all** the garage doors are fully closed, then remove the accessory from the Homebridge cache using [[this guide|How-to-remove-an-accessory-from-the-cache]]. The accessory will be added again with a CLOSED status which will match the garage doors.
+Since it is impossible for the switch to report the correct position of the garage doors to Homebridge, the plugin relies on a cached state which changes each time the garage doors are opened/closed. There may be times when this becomes out of sync. If this happens, please make sure **all** the garage doors are fully closed, then remove the accessory from the Homebridge cache. The accessory will be added again with a CLOSED status which will match the garage doors.
 
 An simple configuration example:
 
