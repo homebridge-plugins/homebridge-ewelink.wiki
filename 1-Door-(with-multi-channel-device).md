@@ -6,7 +6,7 @@ When fully opening/closing the door, the plugin will turn the appropriate channe
 
 The `operationTime` is defined in deciseconds so time how long it takes to open/close the door and multiply this by ten.
 
-Since it is impossible for the device to report the correct position of the door to Homebridge, the plugin relies on a cached state which changes each time the door is opened/closed. There may be times when this becomes out of sync. If this happens, please make sure the door is fully closed, then remove the accessory from the Homebridge cache using [[this guide|How-to-remove-an-accessory-from-the-cache]]. The accessory will be added again with a CLOSED status which will match the door.
+Since it is impossible for the device to report the correct position of the door to Homebridge, the plugin relies on a cached state which changes each time the door is opened/closed. There may be times when this becomes out of sync. If this happens, please make sure the door is fully closed, then remove the accessory from the Homebridge cache. The accessory will be added again with a CLOSED status which will match the door.
 
 A configuration example:
 
