@@ -6,7 +6,7 @@ When fully opening/closing the blind, the plugin will turn the appropriate chann
 
 The `operationTime` is defined in deciseconds so time how long it takes to open/close the window blind and multiply this by ten.
 
-Since it is impossible for the device to report the correct position of the window blind to Homebridge, the plugin relies on a cached state which changes each time the blind is opened/closed. There may be times when this becomes out of sync. If this happens, please make sure the blind is fully closed, then remove the accessory from the Homebridge cache using [[this guide|How-to-remove-an-accessory-from-the-cache]]. The accessory will be added again with a CLOSED status which will match the blind.
+Since it is impossible for the device to report the correct position of the window blind to Homebridge, the plugin relies on a cached state which changes each time the blind is opened/closed. There may be times when this becomes out of sync. If this happens, please make sure the blind is fully closed, then remove the accessory from the Homebridge cache. The accessory will be added again with a CLOSED status which will match the blind.
 
 A configuration example:
 
