@@ -14,6 +14,19 @@ To resolve:
 
 * Confirm that you are using your main eWeLink account for **both** the eWeLink app and this plugin
 
+## WS 504 Error
+
+Entries in the log may be displayed as:
+
+* `[Device] device update failed as request timeout [504] at connectionWS.sendUpdate...`
+
+This error can appear when controlling an accessory but the device is unreachable by eWeLink.
+
+To resolve:
+
+* Confirm that the device is powered on and connected to your local network
+* Confirm that the device **doesn't appear as offline** in the eWeLink app
+
 ## WS 406 Error 
 
 Entries in the log may be displayed as:
