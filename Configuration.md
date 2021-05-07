@@ -109,6 +109,7 @@ An array of objects to define custom options for your multi-channel switch and l
 * `deviceId` - eWeLink Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `showAsOutlet` - If <code>true</code>,  this accessory will show as an outlets in HomeKit instead of a switches
+* `inUsePowerThreshold` - Applies to DUALR3 devices. HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more
 * `hideChannels` - A comma separated list of channels to hide for this device. For example `"0"` or `"0,1,2"`
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
 * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
@@ -121,6 +122,7 @@ Example:
       "deviceId": "1000ab23cd",
       "label": "Front Lights",
       "showAsOutlet": false,
+      "inUsePowerThreshold": 0,
       "hideChannels": "2,3",
       "ipAddress": "192.168.4.10",
       "overrideDisabledLogging": true
