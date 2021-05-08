@@ -11,6 +11,7 @@
 * [[RF Bridge Sensors]]
 * [[Accessory Simulations]]
 * [[Connection Methods]]
+* [[Internal API]]
 
 **Help/About**
 * [[Common Errors]]
