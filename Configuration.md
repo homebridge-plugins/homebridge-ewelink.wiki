@@ -49,13 +49,13 @@ For further guidance, please refer to [[Connection Methods]].
 <tr>
 <td><code>httpHost</code></td>
 <td align="center"><code>string</code></td>
-<td align="center"><code>"+44"</code></td>
+<td align="center"><code>""</code></td>
 <td></td>
 </tr>
 <tr>
 <td><code>apiPort</code></td>
-<td align="center"><code>string</code></td>
-<td align="center"><code>"+44"</code></td>
+<td align="center"><code>integer</code></td>
+<td align="center"><code>0</code></td>
 <td></td>
 </tr>
 <tr>
