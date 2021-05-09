@@ -26,12 +26,6 @@ Add the following to your configuration file in the appropriate place. The follo
 <th>Explanation</th>
 </thead>
 <tr>
-<td><code>encodedPassword</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, the plugin will decode your entered password from a base64 encoded string to plain text and use this to log into eWeLink.</td>
-</tr>
-<tr>
 <td><code>mode</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>"auto"</code></td>
@@ -45,6 +39,24 @@ This setting defines how the plugin communicates with your devices. Options are:
 
 For further guidance, please refer to [[Connection Methods]].
 </td>
+</tr>
+<tr>
+<td><code>countryCode</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>"+44"</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>httpHost</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>"+44"</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>apiPort</code></td>
+<td align="center"><code>string</code></td>
+<td align="center"><code>"+44"</code></td>
+<td></td>
 </tr>
 <tr>
 <td><code>disableDeviceLogging</code></td>
