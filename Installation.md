@@ -1,4 +1,4 @@
-⚠️ You will need to uninstall any previous `homebridge-ewelink-*` plugins before installation. I would also recommend clearing the accessory cache if you had a previous homebridge-ewelink-* plugin installed.
+⚠️ You will need to uninstall any previous `homebridge-ewelink-*` plugins before installation. I would also recommend clearing the accessory cache if you had a previous `homebridge-ewelink-*` plugin installed.
 
 ## 1. Install
 
