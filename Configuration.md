@@ -277,6 +277,7 @@ An array of objects to define custom options for your DW2 and Zigbee sensor devi
 * `deviceId` - eWeLink Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `lowBattThreshold` - HomeKit will set the low battery status for this device when the battery (if it has one) reaches this percentage level. Must be `5` or more
+* `offset` - You can offset the temperature that the SNZB-02 sensor reads. An offset of 2 means 2 degrees will be added to the recorded temperature. Can be positive or negative and can include a decimal point '.'
 * `hideLongDouble` - If <code>true</code>, double and long press options will be hidden for this Zigbee Button
 * `scaleBattery` - If <code>true</code>, the battery reading for this Zigbee Contact Sensor will be multiplied by 10
 * `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between this Zigbee Motion Sensor detecting something and the plugin receiving the notification. Must be `10` or more
@@ -290,6 +291,7 @@ Example:
       "deviceId": "1000ab23cd",
       "label": "Bathroom Motion Sensor",
       "lowBattThreshold": 15,
+      "offset": 0,
       "hideLongDouble": true,
       "scaleBattery": false,
       "sensorTimeDifference": 120,
