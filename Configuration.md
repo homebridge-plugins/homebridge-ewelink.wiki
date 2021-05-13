@@ -328,6 +328,16 @@ An array of devices to ignore by eWeLink Device ID. For example:
 ]
 ```
 
+or multiple devices
+
+```json
+[
+   "10009553c7",
+   "10009553c8",
+   "10009553c9"
+]
+```
+
 </td>
 </tr>
 </table>
