@@ -168,6 +168,12 @@
 <td align="center">configure with <code>outletDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff S20 <a href="https://ewelinkcommunity.net/device-lists/plugs/sonoff-s20/">➚</a></td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>outletDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+</tr>
+<tr>
 <td>Sonoff S26 <a href="https://ewelinkcommunity.net/device-lists/plugs/sonoff-s26/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
