@@ -56,7 +56,7 @@ For further guidance, please refer to [[Connection Methods]].
 <td><code>apiPort</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>0</code></td>
-<td>Port to use for the [[Internal API]]. Set to `0` to disable. Set to `1` to choose a randomly available port.</td>
+<td>Port to use for the [[Internal API]]. Set to <code>0</code> to disable. Set to <code>1</code> to choose a randomly available port.</td>
 </tr>
 <tr>
 <td><code>disableDeviceLogging</code></td>
