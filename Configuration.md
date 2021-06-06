@@ -44,19 +44,19 @@ For further guidance, please refer to [[Connection Methods]].
 <td><code>countryCode</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>"+44"</code></td>
-<td></td>
+<td>Override the default country code, may help with login issues for users in other regions.</td>
 </tr>
 <tr>
 <td><code>httpHost</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td></td>
+<td>Override the default API host, may help with login issues for users in other regions.</td>
 </tr>
 <tr>
 <td><code>apiPort</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>0</code></td>
-<td></td>
+<td>Port to use for the [[Internal API]]. Set to `0` to disable. Set to `1` to choose a randomly available port.</td>
 </tr>
 <tr>
 <td><code>disableDeviceLogging</code></td>
