@@ -1,3 +1,5 @@
+⚠️ This assumes the latest firmware is installed on your devices.
+
 ### Key
 
 * 🟢 - Incoming and outgoing updates supported
