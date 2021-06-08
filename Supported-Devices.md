@@ -2,9 +2,9 @@
 
 ### Key
 
-* 🟢 - Incoming and outgoing updates supported
-* 🟠 - Only incoming updates supported
-* 🔴 - Not supported
+* 🟢 Incoming and outgoing updates supported
+* 🟠 Only incoming updates supported
+* 🔴 Not supported
 
 ### Supported Devices
 
