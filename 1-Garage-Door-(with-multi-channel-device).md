@@ -6,7 +6,7 @@ Your garage door must be able to respond to this 'pulse' by starting to move up/
 
 The `operationTime` is defined in deciseconds so time how long it takes to open/close the garage and multiply this by ten.
 
-It is possible to use a Sonoff DW2 sensor to determine the correct position of the garage door, using the `sensorId` option.
+It is possible to use a Sonoff DW2 sensor or Zigbee contact sensor to determine the correct position of the garage door, using the `sensorId` option.
 
 Since it is impossible for the switch to report the correct position of the garage door to Homebridge, the plugin relies on a cached state which changes each time the garage door is opened/closed. There may be times when this becomes out of sync. If this happens, please make sure the garage door is fully closed, then remove the accessory from the Homebridge cache. The accessory will be added again with a CLOSED status which will match the garage door.
 
@@ -100,6 +100,13 @@ A more complex example with both a sensor and a switch for 'Obstruction Detected
 <td align="center">No</td>
 <td align="center"><code>""</code></td>
 <td>eWeLink Device ID of a DW2 sensor that can be used to determine the current state of the garage.</td>
+</tr>
+<tr>
+<td><code>hideSensor</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td>Hide this contact sensor accessory from HomeKit.</td>
 </tr>
 <tr>
 <td><code>obstructId</code></td>
