@@ -17,7 +17,6 @@ A simple configuration example without a sensor:
    {
       "deviceId": "10009553c8",
       "type": "garage",
-      "setup": "oneSwitch",
       "operationTime": 100
    }
 ]
@@ -30,7 +29,6 @@ A more complex example with both a sensor and a switch for 'Obstruction Detected
    {
       "deviceId": "10009553c8",
       "type": "garage",
-      "setup": "oneSwitch",
       "operationTime": 75,
       "sensorId": "10009553c9",
       "obstructId": "10009553c0"
@@ -72,13 +70,6 @@ A more complex example with both a sensor and a switch for 'Obstruction Detected
 <td align="center">Yes</td>
 <td align="center"><code>""</code></td>
 <td>In this case this must be set to <code>"garage"</code>.</td>
-</tr>
-<tr>
-<td><code>setup</code></td>
-<td align="center"><code>string</code></td>
-<td align="center">Yes</td>
-<td align="center"><code>""</code></td>
-<td>In this case this must be set to <code>"oneSwitch"</code>.</td>
 </tr>
 <tr>
 <td><code>operationTime</code></td>
