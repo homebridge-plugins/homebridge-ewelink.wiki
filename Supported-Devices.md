@@ -402,7 +402,7 @@ An accessory simulation can be used to create a custom accessory in Homebridge/H
 * Blinds
 * Windows
 * Doors
-* Thermostats
+* Heaters
 * Locks
 * Taps/Faucets
 * Sprinkler Valves
