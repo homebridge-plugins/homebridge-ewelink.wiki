@@ -1,4 +1,4 @@
-A fully working implementation of using a TH10/16 device as a thermostat is now available.
+A fully working implementation of using a TH10/16 device as a heater is now available.
 
 You can use the home app to choose a target temperature and the plugin will automatically turn ON the switch if the current temperature falls below this target temperature. The plugin will turn OFF the switch once the current temperature reaches the target temperature.
 
