@@ -251,13 +251,13 @@
 <tr>
 <td>Sonoff TH10 <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-th10/">➚</a></td>
 <td align="center">🟢</td>
-<td align="center">🟠</td>
+<td align="center">🟢</td>
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff TH16 <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-th16/">➚</a></td>
 <td align="center">🟢</td>
-<td align="center">🟠</td>
+<td align="center">🟢</td>
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
