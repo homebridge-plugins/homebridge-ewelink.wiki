@@ -14,7 +14,7 @@ Please do take note as these accessory simulations require specific setup and co
 
 ## Available Simulations
 
-* [[1 Thermostat (with Sonoff TH10 or TH16)]]
+* [[1 Heater (with Sonoff TH10 or TH16)]]
 * [[1 Garage Door (with Eachen GDDC5)]]
 * [[1 Garage Door (with single channel device)]]
 * [[1 Garage Door (with multi channel device)]]
