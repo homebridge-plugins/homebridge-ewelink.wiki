@@ -24,6 +24,8 @@ Please do take note as these accessory simulations require specific setup and co
 * [[1 Window (with multi channel device)]]
 * [[1 Heater (with Sonoff TH10 or TH16)]]
 * [[1 Cooler (with Sonoff TH10 or TH16)]]
+* [[1 Humidifier (with Sonoff TH10 or TH16)]]
+* [[1 Dehumidifier (with Sonoff TH10 or TH16)]]
 
 #### Documentation Pending
 
