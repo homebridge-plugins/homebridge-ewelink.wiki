@@ -14,16 +14,16 @@ Please do take note as these accessory simulations require specific setup and co
 
 ## Available Simulations
 
-* [[1 Heater (with Sonoff TH10 or TH16)]]
-* [[1 Cooler (with Sonoff TH10 or TH16)]]
-* [[1 Garage Door (with Eachen GDDC5)]]
 * [[1 Garage Door (with single channel device)]]
 * [[1 Garage Door (with multi channel device)]]
+* [[1 Garage Door (with Eachen GDDC5)]]
 * [[2 Garage Doors (with multi channel device)]]
 * [[4 Garage Doors (with multi channel device)]]
 * [[1 Window Blind (with multi channel device)]]
 * [[1 Door (with multi channel device)]]
 * [[1 Window (with multi channel device)]]
+* [[1 Heater (with Sonoff TH10 or TH16)]]
+* [[1 Cooler (with Sonoff TH10 or TH16)]]
 
 #### Documentation Pending
 
