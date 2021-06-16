@@ -1,4 +1,4 @@
-⚠️ This assumes the latest firmware is installed on your devices.
+⚠️ This assumes the latest device firmware and latest plugin version installed
 
 ### Supported Devices
 
