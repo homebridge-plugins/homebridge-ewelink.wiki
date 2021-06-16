@@ -2,7 +2,7 @@
 
 The plugin connects to the eWeLink HTTPS API on Homebridge startup to authenticate user credentials and request a list of devices and current state. The plugin also uses the HTTPS API to request the full details of a new device that is added to your eWeLink account whilst Homebridge is running.
 
-This initial connection to the eWeLink server is necessary regardless of your plugin `mode` setting.
+This initial connection to the eWeLink server is necessary regardless of your plugin `mode` setting (except when using LAN mode without eWeLink credentials, see last section on this page).
 
 ## Connection Modes
 
