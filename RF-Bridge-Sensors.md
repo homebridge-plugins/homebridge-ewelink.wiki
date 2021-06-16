@@ -59,7 +59,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     <td><code>sensorTimeDifference</code></td>
     <td align="center"><code>integer</code></td>
     <td align="center">No</td>
-    <td align="center"><code>120</code></td>
+    <td align="center"><code>60</code></td>
     <td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. Must be <code>10</code> or more.</td>
     </tr>
     <tr>
@@ -82,7 +82,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
           "label": "Kitchen Leak Sensor",
           "type": "water",
           "sensorTimeLength": 60,
-          "sensorTimeDifference": 120,
+          "sensorTimeDifference": 60,
           "overrideDisabledLogging": true
        },
        {
