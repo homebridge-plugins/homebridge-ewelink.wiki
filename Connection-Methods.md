@@ -28,9 +28,7 @@ You can use the `mode` setting to allow and restrict which connection methods th
 
 The LAN mode monitoring and the web socket are persistent connections that "listen" for device updates whilst Homebridge is running. This means there is no need to "poll" for device updates. If a device goes offline then Homebridge will be notified once eWeLink updates the device status. There can be a small delay. If a devices comes back online then Homebridge will be notified once eWeLink updates the device status. Again, there can be a small delay. Homebridge will refresh a device's current status upon being notified it is online.
 
-## Web Socket
-
-> You can disable the web socket connection by setting `mode` to `lan` in the plugin settings.
+## WAN Mode
 
 A web socket connection is used for (1) devices that don't support LAN mode and (2) as a "fallback" if there is an issue with LAN mode. In these cases the web socket is used to:
 
@@ -38,8 +36,6 @@ A web socket connection is used for (1) devices that don't support LAN mode and 
 * Receive real-time updates from eWeLink when devices are controlled outside of Homebridge (e.g. physically or through the eWeLink app)
 
 ## LAN Mode
-
-> You can disable LAN mode by setting `mode` to `wan` in the plugin settings.
 
 LAN mode is available for devices that support this mode and is generally faster than the web socket (see below). Currently the plugin will:
 
