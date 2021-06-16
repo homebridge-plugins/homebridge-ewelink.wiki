@@ -1,11 +1,5 @@
 ⚠️ This assumes the latest firmware is installed on your devices.
 
-### Key
-
-* 🟢 Incoming and outgoing updates supported
-* 🟠 Only incoming updates supported
-* 🔴 Not supported
-
 ### Supported Devices
 
 <table>
@@ -86,25 +80,25 @@
 <tr>
 <td>Sonoff B02-F-A60 <a href="https://ewelinkcommunity.net/device-lists/lights/sonoff-b02-f-a60/">➚</a></td>
 <td align="center">🟢</td>
-<td align="center">🟠</td>
+<td align="center">🔴</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B02-F-ST64 <a href="https://ewelinkcommunity.net/device-lists/lights/sonoff-b02-f-st64/">➚</a></td>
 <td align="center">🟢</td>
-<td align="center">🟠</td>
+<td align="center">🔴</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B02-B-A60 <a href="https://ewelinkcommunity.net/device-lists/lights/sonoff-b02-b-60/">➚</a></td>
 <td align="center">🟢</td>
-<td align="center">🟠</td>
+<td align="center">🔴</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B05-B-A60 <a href="https://ewelinkcommunity.net/device-lists/lights/sonoff-b05-b-a60/">➚</a></td>
 <td align="center">🟢</td>
-<td align="center">🟠</td>
+<td align="center">🔴</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
@@ -276,7 +270,7 @@
 <tr>
 <td>Sonoff iFan <a href="https://sonoff.tech/product/wifi-diy-smart-switches/ifan03">➚</a></td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">configure with <code>fanDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
