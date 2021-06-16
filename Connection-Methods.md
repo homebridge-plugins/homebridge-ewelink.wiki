@@ -52,3 +52,9 @@ If a device on your network changes IP address then the plugin will be updated u
 Devices are unable to "alert" Homebridge via LAN mode if they go offline - because they are offline! The only way that Homebridge gets notified of offline devices is through the web socket (see above).
 
 For a list of devices that support LAN control, please see [[Supported Devices]].
+
+## LAN Mode (without eWeLink credentials)
+
+> This mode is available from v6.9.0
+
+Docs coming soon
