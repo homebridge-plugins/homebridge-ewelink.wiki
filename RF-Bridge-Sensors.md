@@ -60,7 +60,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     <td align="center"><code>integer</code></td>
     <td align="center">No</td>
     <td align="center"><code>60</code></td>
-    <td>An offset in seconds to ignore any notifications if they is a delay between a sensor detecting something and the plugin receiving the notification. Must be <code>10</code> or more.</td>
+    <td>An offset in seconds to ignore notifications if the delay between this sensor activating and the plugin receiving the notification is greater than this number. Must be <code>5</code> or more.</td>
     </tr>
     <tr>
     <td><code>overrideDisabledLogging</code></td>
