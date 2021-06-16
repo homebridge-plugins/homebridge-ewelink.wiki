@@ -53,4 +53,9 @@ For a list of devices that support LAN control, please see [[Supported Devices]]
 
 > This mode is available from v6.9.0
 
-Docs coming soon
+Full docs coming soon
+
+* Have the plugin setup your accessories with your eWeLink credentials configured
+* Then change the `mode` to `lan` and remove your eWeLink credentials from the configuration
+* Restart Homebridge and your LAN-mode compatible devices should remain controllable
+* Note that any accessories that do not support LAN-mode will be removed from Homebridge
