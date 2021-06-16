@@ -53,7 +53,7 @@ Devices are unable to "alert" Homebridge via LAN mode if they go offline - becau
 
 For a list of devices that support LAN control, please see [[Supported Devices]].
 
-## LAN Mode (without eWeLink credentials)
+## LAN Mode (without eWeLink credentials)
 
 > This mode is available from v6.9.0
 
