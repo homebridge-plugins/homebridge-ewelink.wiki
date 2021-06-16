@@ -283,7 +283,7 @@ An array of objects to define custom options for your DW2 and Zigbee sensor devi
 * `humidityOffset` - You can offset the temperature that the SNZB-02 sensor reads. An offset of <code>2</code> means 2% will be added to the recorded relative humidity. Can be positive or negative
 * `hideLongDouble` - If <code>true</code>, double and long press options will be hidden for this Zigbee Button
 * `scaleBattery` - If <code>true</code>, the battery reading for this Zigbee Contact Sensor will be multiplied by 10
-* `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between this Zigbee Motion Sensor detecting something and the plugin receiving the notification. Must be `10` or more
+* `sensorTimeDifference` - An offset in seconds to ignore any notifications if they is a delay between this Zigbee Motion Sensor detecting something or Zigbee Button press and the plugin receiving the notification. Must be `10` or more
 * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
@@ -298,7 +298,7 @@ Example:
       "humidityOffset": 0,
       "hideLongDouble": true,
       "scaleBattery": false,
-      "sensorTimeDifference": 120,
+      "sensorTimeDifference": 60,
       "overrideDisabledLogging": true
    }
 ]
