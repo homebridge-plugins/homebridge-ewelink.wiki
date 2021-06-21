@@ -6,7 +6,7 @@ Please do take note as these accessory simulations require specific setup and co
 
 * For any of these setups, you can use the `label` option within the json config block which has no effect except to be a helpful label for identifying which device this is when editing the configuration.
 
-* For any of these setups, you can use the `overrideDisabledLogging` option within the json config block to enable logging for your accessory if you have the general `disableDeviceLogging` set to `true`.
+* For any of these setups, you can use the `overrideLogging` option within the json config block to override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging.
 
 * For any of these setups which use a LAN mode compatible device (for example Sonoff BASIC, MINI) you can use the `ipAddress` option within the json config block to manually set the IP for this device if the plugin cannot obtain the IP automatically.
 
