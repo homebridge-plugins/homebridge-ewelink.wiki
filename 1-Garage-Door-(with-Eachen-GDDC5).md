@@ -69,11 +69,11 @@ A basic single door configuration example:
 <td>eWeLink Device ID of the single-channel device used for the obstruction detection (see below).</td>
 </tr>
 <tr>
-<td><code>overrideDisabledLogging</code></td>
+<td><code>overrideLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center">No</td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.</td>
+<td align="center"><code>"default"</code></td>
+<td>Override global logging setting for this device. Can be <code>default</code> (follows global setting), <code>standard</code> for standard logging, <code>debug</code> for debug logging or <code>disable</code> to disable accessory logging.</td>
 </tr>
 </table>
 
