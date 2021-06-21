@@ -63,11 +63,11 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     <td>An offset in seconds to ignore notifications if the delay between this sensor activating and the plugin receiving the notification is greater than this number. Must be <code>5</code> or more.</td>
     </tr>
     <tr>
-    <td><code>overrideDisabledLogging</code></td>
+    <td><code>overrideLogging</code></td>
     <td align="center"><code>bool</code></td>
     <td align="center">No</td>
     <td align="center"><code>false</code></td>
-    <td>If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.</td>
+    <td>Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging</td>
     </tr>
     </table>
     
@@ -83,7 +83,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
           "type": "water",
           "sensorTimeLength": 60,
           "sensorTimeDifference": 60,
-          "overrideDisabledLogging": true
+          "overrideLogging": "standard"
        },
        {
           "fullDeviceId": "10009553c8SW2",
