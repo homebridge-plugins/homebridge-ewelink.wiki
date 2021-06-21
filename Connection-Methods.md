@@ -22,7 +22,7 @@ You can use the `mode` setting to allow and restrict which connection methods th
 * `lan`
 
   * The plugin will only communicate to supported devices via LAN
-  * Devices that don't support LAN control will not be supported
+  * Devices that don't support LAN control will be removed from Homebridge
   * The plugin will not create a web socket connection with eWeLink
   * This mode can be useful if you **only** use LAN-enabled devices and you can block the devices from accessing the internet
 
@@ -51,11 +51,10 @@ For a list of devices that support LAN control, please see [[Supported Devices]]
 
 ## LAN Mode (without eWeLink credentials)
 
-> This mode is available from v6.9.0
+This connection method will be available from v6.9.0 of the plugin. 
 
-Full docs coming soon
+With your eWeLink credentials, the plugin obtains a device list from your account. This includes retrieving a 'device key' per device which is used to encrypt and decrypt LAN messages sent across your local network to and from your LAN devices. For this reason, it is necessary to configure your eWeLink credentials at least once in the plugin. The plugin will store a 'cache' version of your devices in the Homebridge storage directory.
 
-* Have the plugin setup your accessories with your eWeLink credentials configured
-* Then change the `mode` to `lan` and remove your eWeLink credentials from the configuration
-* Restart Homebridge and your LAN-mode compatible devices should remain controllable
-* Note that any accessories that do not support LAN-mode will be removed from Homebridge
+You can then remove your eWeLink credentials from the configuration and the plugin will use this cache to maintain the accessory list in Homebridge. Note that the plugin **must** be in `lan`-mode when you remove your eWeLink credentials. If the plugin is in any other mode and initialises without any eWeLink credentials, then all your accessories will be removed from Homebridge.
+
+Since the plugin is no longer linked to your eWeLink account, any changes to your device list (e.g. adding new devices or removing old ones) will not be reflected in Homebridge. Simply add your eWeLink credentials back to the plugin, restart, and the plugin will re-create the accessory cache with your new devices and removing any you have deleted from your eWeLink account. After this, you can remove your eWeLink credentials from the configuration once again.
