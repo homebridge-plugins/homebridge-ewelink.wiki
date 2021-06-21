@@ -2,8 +2,6 @@ A fully working implementation of using a TH10/16 device as a cooler is now avai
 
 You can use the home app to choose a target temperature and the plugin will automatically turn ON the switch if the current temperature rises above this target temperature. The plugin will turn OFF the switch once the current temperature reaches the target temperature.
 
-The plugin will use and setup the 'Auto' mode of the eWeLink app to do the above.
-
 This can be useful if you have a cooler connected to the TH device.
 
 A simple configuration example:
@@ -53,10 +51,10 @@ A simple configuration example:
 <td>In this case this must be set to <code>"cooler"</code>.</td>
 </tr>
 <tr>
-<td><code>overrideDisabledLogging</code></td>
+<td><code>overrideLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center">No</td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.</td>
+<td align="center"><code>"default"</code></td>
+<td>Override global logging setting for this device. Can be <code>default</code> (follows global setting), <code>standard</code> for standard logging, <code>debug</code> for debug logging or <code>disable</code> to disable accessory logging.</td>
 </tr>
 </table>
