@@ -41,13 +41,7 @@
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff 4CH <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-4chr3/">➚</a></td>
-<td align="center">🟢</td>
-<td align="center">🟢</td>
-<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
-</tr>
-<tr>
-<td>Sonoff 4CHPRO <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-4chpror3/">➚</a></td>
+<td>Sonoff 4CH <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-4chr3/">➚</a> & 4CHPRO <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-4chpror3/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
@@ -66,13 +60,7 @@
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff L1 <a href="https://ewelinkcommunity.net/device-lists/lights/sonoff-l1/">➚</a></td>
-<td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
-</tr>
-<tr>
-<td>Sonoff L1 Lite <a href="https://ewelinkcommunity.net/device-lists/lights/sonoff-l1-lite/">➚</a></td>
+<td>Sonoff L1 <a href="https://ewelinkcommunity.net/device-lists/lights/sonoff-l1/">➚</a> & L1 Lite <a href="https://ewelinkcommunity.net/device-lists/lights/sonoff-l1-lite/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
@@ -176,7 +164,7 @@
 <td align="center">configure with <code>outletDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff S31/S31 Lite <a href="https://sonoff.tech/product/wifi-smart-plugs/s31-s31lite">➚</a></td>
+<td>Sonoff S31 & S31 Lite <a href="https://sonoff.tech/product/wifi-smart-plugs/s31-s31lite">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>outletDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
@@ -243,13 +231,7 @@
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff TH10 <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-th10/">➚</a></td>
-<td align="center">🟢</td>
-<td align="center">🟢</td>
-<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
-</tr>
-<tr>
-<td>Sonoff TH16 <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-th16/">➚</a></td>
+<td>Sonoff TH10 <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-th10/">➚</a> & TH16 <a href="https://ewelinkcommunity.net/device-lists/switches/sonoff-th16/">➚</a></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
