@@ -1,8 +1,6 @@
 A fully working implementation of using a TH10/16 device as a dehumidifier is now available.
 
-You can use the home app to choose a target relative humidity and the plugin will automatically turn ON the switch if the current relative humidity rises above this target relative humidity. The plugin will turn OFF the switch once the current relative humidity reaches the target relative humdity.
-
-The plugin will use and setup the 'Auto' mode of the eWeLink app to do the above.
+You can use the home app to choose a target relative humidity and the plugin will automatically turn ON the switch if the current relative humidity rises above this target relative humidity. The plugin will turn OFF the switch once the current relative humidity reaches the target relative humidity.
 
 This can be useful if you have a dehumidifier connected to the TH device.
 
@@ -53,10 +51,10 @@ A simple configuration example:
 <td>In this case this must be set to <code>"dehumidifier"</code>.</td>
 </tr>
 <tr>
-<td><code>overrideDisabledLogging</code></td>
+<td><code>overrideLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center">No</td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.</td>
+<td align="center"><code>"default"</code></td>
+<td>Override global logging setting for this device. Can be <code>default</code> (follows global setting), <code>standard</code> for standard logging, <code>debug</code> for debug logging or <code>disable</code> to disable accessory logging.</td>
 </tr>
 </table>
