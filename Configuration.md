@@ -201,7 +201,7 @@ Example:
       "bulbModel": "",
       "brightnessStep": 10,
       "adaptiveLightingShift": 0,
-      "overrideDisabledLogging": "disable"
+      "overrideLogging": "disable"
    }
 ]
 ```
