@@ -319,6 +319,7 @@ Example:
 An array of objects to define custom options for your RF Bridge devices.
 * `deviceId` - eWeLink Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
+* `resetOnStartup` - If `true`, the plugin will remove and re-add all subdevices when the plugin initialises. Useful if adding or removing subdevices via the eWeLink app
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
@@ -329,6 +330,7 @@ Example:
    {
       "deviceId": "1000ab23cd",
       "label": "Main RF Bridge",
+      "resetOnStartup": false,
       "ipAddress": "192.168.4.19",
       "overrideLogging": "debug"
    }
