@@ -90,7 +90,7 @@ A more complex example with both a sensor and a switch for 'Obstruction Detected
 <td align="center"><code>string</code></td>
 <td align="center">No</td>
 <td align="center"><code>""</code></td>
-<td>eWeLink Device ID of a DW2 sensor that can be used to determine the current state of the garage.</td>
+<td>eWeLink Device ID of a DW2 or Zigbee contact sensor that can be used to determine the current state of the garage.</td>
 </tr>
 <tr>
 <td><code>hideSensor</code></td>
