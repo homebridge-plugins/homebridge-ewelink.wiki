@@ -188,7 +188,7 @@ An array of objects to define custom options for your dimmer, bulb and LED strip
 * `bulbModel` - Should be `"bulbB02BA60"`, `"bulbB02FA60"` or `"bulbB02FST64"` if the device is one of these models
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be `1` or more
 * `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value in the range 50-200 should be appropriate. Must be `0` or more
-* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin. Only applicable to the Sonoff D1
+* `ipAddress` - You can manually set the IP address for this Sonoff D1 if it cannot be discovered by the plugin
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
 Example:
@@ -222,6 +222,7 @@ An array of objects to define custom options for your thermostat and TH10/16 dev
 * `maxTarget` - Maximum target temperature for TH10/16 thermostat simulation to show in HomeKit apps. Must be<code>1</code> or more, and greater than the minimum value set above
 * `offset` - You can offset the temperature that the sensor reads. An offset of <code>2</code> means 2 degrees will be added to the recorded temperature. Can be positive or negative and can include a decimal point '.'
 * `humidityOffset` - You can offset the humidity that the sensor reads. An offset of <code>2</code> means 2% will be added to the recorded relative humidity. Can be positive or negative
+* `ipAddress` - You can manually set the IP address for this Sonoff TH10/16 if it cannot be discovered by the plugin
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
 Example:
@@ -236,6 +237,7 @@ Example:
       "humidityOffset": 0,
       "minTarget": 5,
       "maxTarget": 40,
+      "ipAddress": "196.168.4.10",
       "overrideLogging": "default"
    }
 ]
