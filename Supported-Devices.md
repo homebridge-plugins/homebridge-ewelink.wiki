@@ -29,6 +29,12 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff RF/R2/R3</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+</tr>
+<tr>
 <td>Sonoff SV</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -41,7 +47,7 @@
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff 4CH/PRO</td>
+<td>Sonoff 4CH/PRO/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
@@ -109,13 +115,13 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff T1-1C/TX-1C</td>
+<td>Sonoff T1/T2/T3/TX-1C</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff T1-{2,3,4}C/TX-{2,3,4}C</td>
+<td>Sonoff T1/T2/T3/TX-2C/3C/4C</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
@@ -127,7 +133,7 @@
 <td align="center">configure with <code>outletDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff Slampher</td>
+<td>Sonoff Slampher/R2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
@@ -320,7 +326,7 @@
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff BASICZB</td>
+<td>Sonoff BASICZB/R3</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
