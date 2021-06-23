@@ -69,7 +69,7 @@
 <td>Sonoff L2</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">not supported</td>
+<td align="center">not supported yet</td>
 </tr>
 <tr>
 <td>Sonoff B02-F-A60</td>
@@ -161,7 +161,7 @@
 <td>Sonoff POWR3</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">not supported</td>
+<td align="center">not supported yet</td>
 </tr>
 <tr>
 <td>Sonoff S20</td>
