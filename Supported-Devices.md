@@ -40,6 +40,13 @@
 <td align="center">🟢</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
+
+<tr>
+<td>Sonoff RE5V1C</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+</tr>
 <tr>
 <td>Sonoff DUAL/R2/R3</td>
 <td align="center">🟢</td>
