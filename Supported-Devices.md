@@ -249,7 +249,7 @@
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff TH10/TH16</td>
+<td>Sonoff TH10/TH16/R2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
