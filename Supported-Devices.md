@@ -339,6 +339,9 @@
 <td align="center"></td>
 </tr>
 <tr>
+<td colspan="4">Any device that can be added to the Sonoff Zigbee Bridge via eWeLink should work with the plugin</td>
+</tr>
+<tr>
 <td>Sonoff BASICZBR3</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
