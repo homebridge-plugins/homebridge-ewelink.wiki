@@ -381,6 +381,12 @@
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
+<td>eWeLink Leak Sensor</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+</tr>
+<tr>
 <td colspan="4">
 
 ## Cameras
