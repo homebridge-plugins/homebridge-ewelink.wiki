@@ -1,4 +1,4 @@
-* This is a non-exhaustive list of devices this plugin supports - the general rule is, if it works with the eWeLink app then it will work (or can be implemented) with this plugin
+* This is a non-exhaustive list of devices this plugin does/doesn't support - the general rule is, if it works with the eWeLink app then it will work (or can be implemented) with this plugin
 * If you have a device to add to this list then please let me know - always appreciated
 * This assumes the latest device firmware and latest plugin version installed
 * Older model revisions may not (fully) support LAN mode - [more info](https://itead.cc/sonoff/what-is-lan-mode/)
