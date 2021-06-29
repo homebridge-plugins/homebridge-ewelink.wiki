@@ -84,7 +84,7 @@
 <td>Sonoff L2</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">not supported yet</td>
+<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B02-F-A60</td>
@@ -176,7 +176,7 @@
 <td>Sonoff POWR3</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">not supported yet</td>
+<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff S20</td>
@@ -277,10 +277,16 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff iFan/iFan03</td>
+<td>Sonoff iFan/02/03</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>fanDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff iFan04-L</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
