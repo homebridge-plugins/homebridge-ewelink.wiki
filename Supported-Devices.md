@@ -1,5 +1,7 @@
 ⚠️ This assumes the latest device firmware and latest plugin version installed
 
+⚠️ Older model revisions may not (fully) support LAN mode
+
 ### Supported Devices
 
 <table>
