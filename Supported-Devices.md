@@ -2,6 +2,7 @@
 * If you have a device to add to this list then please let me know - always appreciated
 * This assumes the latest device firmware and latest plugin version installed
 * Older model revisions may not (fully) support LAN mode - [more info](https://itead.cc/sonoff/what-is-lan-mode/)
+* The plugin does not support devices in DIY mode
 
 ### Supported Devices
 
