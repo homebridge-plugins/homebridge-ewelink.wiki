@@ -70,7 +70,7 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff B1</td>
+<td>Sonoff B1/R2</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
