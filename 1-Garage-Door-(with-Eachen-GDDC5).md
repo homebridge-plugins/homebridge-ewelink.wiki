@@ -55,13 +55,6 @@ A basic single door configuration example:
 <td>The time in deciseconds that the garage door takes to open/close. Must be <code>20</code> or more.</td>
 </tr>
 <tr>
-<td><code>operationTimeDown</code></td>
-<td align="center"><code>int</code></td>
-<td align="center">No</td>
-<td align="center"><code>100</code></td>
-<td>If the garage door has a different operation time for up and down, use this setting to specify the operation time DOWN (in deciseconds) and the other setting to specify the operation time UP. Must be <code>20</code> or more.</td>
-</tr>
-<tr>
 <td><code>obstructId</code></td>
 <td align="center"><code>string</code></td>
 <td align="center">No</td>
