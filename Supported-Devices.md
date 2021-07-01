@@ -394,19 +394,19 @@
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Zigbee (Generic) Single Switch</td>
+<td>Generic Zigbee Single Switch</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Zigbee (Generic) Multi Switch</td>
+<td>Generic Zigbee Multi Switch</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
 </tr>
 <tr>
-<td>Zigbee (Generic) Leak Sensor</td>
+<td>Generic Zigbee Leak Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
