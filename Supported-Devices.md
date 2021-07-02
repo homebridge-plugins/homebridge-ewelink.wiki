@@ -37,7 +37,7 @@
 <td>Sonoff MINIR3</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
+<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
 </tr>
 <tr>
 <td>Sonoff RF/R2/R3</td>
@@ -80,7 +80,7 @@
 <td>Sonoff POWR3</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
+<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -105,7 +105,7 @@
 <td>Sonoff L2</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
+<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
 </tr>
 <tr>
 <td>Sonoff B02-F-A60</td>
@@ -227,7 +227,7 @@
 <td>Sonoff Micro-CFH</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
+<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -301,7 +301,7 @@
 <td>Sonoff iFan04-L</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
+<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -416,7 +416,7 @@
 <td>Zigbee Multi Switch</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
+<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
 </tr>
 <tr>
 <td>Zigbee Light (Dimmer)</td>
