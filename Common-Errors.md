@@ -8,7 +8,9 @@ Entries in the log may be displayed as:
 
     `***** user does not exists [10003]. *****`
 
-This error can appear when entering a username for a eWeLink account that does not exist. In a small number of circumstances, users based in Australia and New Zealand may receive this error even when the username is correct. This error is specific to the username being incorrect - an incorrect password will show a different error.
+This error can appear when entering a username for a eWeLink account that does not exist. This error is specific to the username being incorrect - an incorrect password will show a different error.
+
+In a small number of circumstances, users based in Australia and New Zealand may receive this error even when the username is correct.
 
 To resolve:
 
