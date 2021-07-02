@@ -218,10 +218,16 @@
 <td align="center">configure with <code>outletDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff Micro USB</td>
+<td>Sonoff Micro</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>outletDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff Micro-CFH</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
