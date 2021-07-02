@@ -32,6 +32,13 @@
 <td align="center">🟢</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
+
+<tr>
+<td>Sonoff MINIR3</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
+</tr>
 <tr>
 <td>Sonoff RF/R2/R3</td>
 <td align="center">🟢</td>
