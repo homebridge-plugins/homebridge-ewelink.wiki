@@ -71,6 +71,18 @@
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff POW/R2</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>outletDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff POWR3</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
+</tr>
+<tr>
 <td colspan="4">
 
 ## Light Bulbs/Strips
@@ -174,18 +186,6 @@
 ## Outlets
 
 </td>
-</tr>
-<tr>
-<td>Sonoff POW/R2</td>
-<td align="center">🟢</td>
-<td align="center">🟢</td>
-<td align="center">configure with <code>outletDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
-</tr>
-<tr>
-<td>Sonoff POWR3</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
-<td align="center">no confirmed support <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff S20</td>
