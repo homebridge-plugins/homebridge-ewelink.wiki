@@ -193,7 +193,7 @@ An array of objects to define custom options for your dimmer, bulb and LED strip
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `bulbModel` - Should be `"bulbB02BA60"`, `"bulbB02FA60"` or `"bulbB02FST64"` if the device is one of these models
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be `1` or more
-* `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value in the range 50-200 should be appropriate. Must be `0` or more
+* `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to <code>-1</code> to remove Adaptive Lighting feature. Must be <code>-1</code> or more
 * `ipAddress` - You can manually set the IP address for this Sonoff D1 if it cannot be discovered by the plugin
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
