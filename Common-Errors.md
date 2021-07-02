@@ -1,5 +1,21 @@
 Here are some of the common errors you may experience with the plugin and how to resolve.
 
+## HTTP Login Error
+
+Entries in the log may be displayed as:
+
+* `***** Disabling plugin. *****`
+
+    `***** user does not exists [10003]. *****`
+
+This error can appear when entering a username for a eWeLink account that does not exist. In a small number of circumstances, users based in Australia and New Zealand may receive this error even when the username is correct. This error is specific to the username being incorrect - an incorrect password will show a different error.
+
+To resolve:
+
+* Verify that you are using the correct username (email or phone number) that is associated with your eWeLink account
+* If you are receiving this error and you are based in Australia or New Zealand, please use the optional settings part of the plugin settings to set 'HTTP Host' to `us-apia.coolkit.cc` the 'Country Code' to e.g. `+61` or `+64`
+
+
 ## WS Timeout/Slow Error
 
 Entries in the log may be displayed as:
