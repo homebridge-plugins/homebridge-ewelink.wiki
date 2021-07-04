@@ -5,6 +5,8 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
 - `co2` for a carbon dioxide detector
 - `contact` for a contact sensor (this can be further customised in the Home app as a door/window/garage sensor)
 - `occupancy` for an occupancy sensor, or
+- `p_button` for a stateless programmable switch (to add HomeKit automation on single press)
+- `doorbell` for a doorbell (for doorbell press notifications only - accessory will show as unsupported), or
 - `motion` for a motion sensor (this is the default option).
 
 1.  **Find 'Sensor Device ID'**
@@ -46,7 +48,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     <td align="center"><code>string</code></td>
     <td align="center">Yes</td>
     <td align="center"><code>""</code></td>
-    <td>Must be <code>"water"</code>, <code>"smoke"</code>, <code>"co"</code>, <code>"co2"</code>, <code>"contact"</code>, <code>"occupancy"</code> or <code>"motion"</code>.</td>
+    <td>Must be <code>"water"</code>, <code>"smoke"</code>, <code>"co"</code>, <code>"co2"</code>, <code>"contact"</code>, <code>"occupancy"</code>, <code>p_button</code>, <code>button</code> or <code>"motion"</code>.</td>
     </tr>
     <tr>
     <td><code>sensorTimeLength</code></td>
