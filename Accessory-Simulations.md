@@ -29,13 +29,10 @@ Please do take note as these accessory simulations require specific setup and co
 
 #### Documentation Pending
 
-* 1 Lock (with single channel device)
-* 1 Lock (with multi channel device)
-* 1 Tap/Faucet (with single channel device)
-* 1 Tap/Faucet (with multi channel device)
+* 1 Lock (with single or multi channel device)
+* 1 Tap/Faucet (with single or multi channel device)
 * 2 Taps/Faucets (with multi channel device)
-* 1 Irrigation Valve (with single channel device)
-* 1 Irrigation Valve (with multi channel device)
+* 1 Irrigation Valve (with single or multi channel device)
 * 2 Irrigation Valves (with multi channel device)
 * 4 Irrigation Valves (with multi channel device)
 * 1 Switch + 1 Irrigation Valve (with multi channel device)
