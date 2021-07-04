@@ -46,9 +46,9 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     <tr>
     <td><code>type</code></td>
     <td align="center"><code>string</code></td>
-    <td align="center">Yes</td>
+    <td align="center">No</td>
     <td align="center"><code>""</code></td>
-    <td>Must be <code>"water"</code>, <code>"smoke"</code>, <code>"co"</code>, <code>"co2"</code>, <code>"contact"</code>, <code>"occupancy"</code>, <code>"p_button"</code>, <code>"doorbell"</code> or <code>"motion"</code>.</td>
+    <td>Must be <code>"water"</code>, <code>"smoke"</code>, <code>"co"</code>, <code>"co2"</code>, <code>"contact"</code>, <code>"occupancy"</code>, <code>"p_button"</code>, <code>"doorbell"</code> or <code>"motion"</code> (default).</td>
     </tr>
     <tr>
     <td><code>sensorTimeLength</code></td>
