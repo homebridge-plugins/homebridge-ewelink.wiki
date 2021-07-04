@@ -39,4 +39,7 @@ Please do take note as these accessory simulations require specific setup and co
 * 2 Irrigation Valves (with multi channel device)
 * 4 Irrigation Valves (with multi channel device)
 * 1 Switch + 1 Irrigation Valve (with multi channel device)
+* 1 Sensor (with single or multi channel device)
+* 1 Programmable Button (with single or multi channel device)
+* 1 Doorbell (with single or multi channel device)
 * 1 Leak Sensor (with Sonoff DW2) (see [video](https://www.youtube.com/watch?v=YFu2LZfrrqs))
