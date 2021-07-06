@@ -187,7 +187,7 @@ An array of objects to define custom options for your dimmer, bulb and LED strip
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `bulbModel` - Should be `"bulbB02BA60"`, `"bulbB02FA60"` or `"bulbB02FST64"` if the device is one of these models
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be `1` or more
-* `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to <code>-1</code> to remove Adaptive Lighting feature. Must be <code>-1</code> or more
+* `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Must be <code>0</code> or more
 * `ipAddress` - You can manually set the IP address for this Sonoff D1 if it cannot be discovered by the plugin
 * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
@@ -253,7 +253,6 @@ An array of objects to define custom options for your iFan devices.
 * `deviceId` - eWeLink Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `hideLight` - If <code>true</code>,  the light switch will be hidden from HomeKit
-* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
 * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
