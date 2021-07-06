@@ -221,7 +221,6 @@ An array of objects to define custom options for your thermostat and TH10/16 dev
 * `minTarget` - Minimum target temperature for TH10/16 thermostat simulation to show in HomeKit apps. Must be <code>0</code> or more
 * `maxTarget` - Maximum target temperature for TH10/16 thermostat simulation to show in HomeKit apps. Must be<code>1</code> or more, and greater than the minimum value set above
 * `offset` - You can offset the temperature that the sensor reads. An offset of <code>2</code> means 2 degrees will be added to the recorded temperature. Can be positive or negative and can include a decimal point '.'
-* `humidityOffset` - You can offset the humidity that the sensor reads. An offset of <code>2</code> means 2% will be added to the recorded relative humidity. Can be positive or negative
 * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
@@ -233,7 +232,6 @@ Example:
       "label": "Fish Tank Sensor",
       "hideSwitch": false,
       "offset": -2.5,
-      "humidityOffset": 0,
       "minTarget": 5,
       "maxTarget": 40,
       "overrideDisabledLogging": true
@@ -281,7 +279,6 @@ An array of objects to define custom options for your DW2 and Zigbee sensor devi
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `lowBattThreshold` - HomeKit will set the low battery status for this device when the battery (if it has one) reaches this percentage level. Must be `5` or more
 * `offset` - You can offset the temperature that the SNZB-02 sensor reads. An offset of 2 means 2 degrees will be added to the recorded temperature. Can be positive or negative and can include a decimal point '.'
-* `humidityOffset` - You can offset the temperature that the SNZB-02 sensor reads. An offset of <code>2</code> means 2% will be added to the recorded relative humidity. Can be positive or negative
 * `hideLongDouble` - If <code>true</code>, double and long press options will be hidden for this Zigbee Button
 * `scaleBattery` - If <code>true</code>, the battery reading for this Zigbee Contact Sensor will be multiplied by 10
 * `sensorTimeDifference` - An offset in seconds to ignore notifications if the a delay between this Zigbee Motion activating or Zigbee Button press and the plugin receiving the notification is greater than this number. Must be `5` or more
@@ -296,7 +293,6 @@ Example:
       "label": "Bathroom Motion Sensor",
       "lowBattThreshold": 15,
       "offset": 0,
-      "humidityOffset": 0,
       "hideLongDouble": true,
       "scaleBattery": false,
       "sensorTimeDifference": 60,
