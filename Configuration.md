@@ -99,7 +99,7 @@ For further guidance, please refer to [[Connection Methods]].
 <td align="center"><code>[]</code></td>
 <td>
 
-An array of objects to define custom options for your single-channel switch, light switch and Slampher devices.
+An array of objects to define custom options for your single-channel switch, outlet and light switch devices.
 * `deviceId` - eWeLink Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `showAs`
@@ -114,7 +114,7 @@ Example:
    {
       "deviceId": "1000ab23cd",
       "label": "Some Switch",
-      "showAs": "default,
+      "showAs": "default",
       "inUsePowerThreshold": 5,
       "ipAddress": "192.168.4.10",
       "overrideLogging": "default"
@@ -130,7 +130,7 @@ Example:
 <td align="center"><code>[]</code></td>
 <td>
 
-An array of objects to define custom options for your multi-channel switch and light switch devices.
+An array of objects to define custom options for your multi-channel switch, outlet and light switch devices.
 * `deviceId` - eWeLink Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `showAs`
