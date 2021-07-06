@@ -42,12 +42,6 @@ For further guidance, please refer to [[Connection Methods]].
 </td>
 </tr>
 <tr>
-<td><code>offlineAsNoResponse</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>Whether to mark cloud-offline accessories as 'No Response' in HomeKit. This setting has no effect if the plugin is in LAN mode and does not apply to Zigbee devices nor the DW2 sensor.</td>
-</tr>
-<tr>
 <td><code>countryCode</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>"+44"</code></td>
