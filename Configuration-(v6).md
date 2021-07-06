@@ -100,7 +100,7 @@ An array of objects to define custom options for your single-channel switch, lig
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `showAsOutlet` - If <code>true</code>,  this accessory will show as an outlet in HomeKit instead of a switch
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -111,7 +111,7 @@ Example:
       "label": "Some Switch",
       "showAsOutlet": false,
       "ipAddress": "192.168.4.10",
-      "overrideLogging": "default"
+      "overrideDisabledLogging": true
    }
 ]
 ```
@@ -131,7 +131,7 @@ An array of objects to define custom options for your multi-channel switch and l
 * `inUsePowerThreshold` - Applies to DUALR3 devices. HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more
 * `hideChannels` - A comma separated list of channels to hide for this device. For example `"0"` or `"0,1,2"`
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -144,7 +144,7 @@ Example:
       "inUsePowerThreshold": 0,
       "hideChannels": "2,3",
       "ipAddress": "192.168.4.10",
-      "overrideLogging": "standard"
+      "overrideDisabledLogging": false
    }
 ]
 ```
@@ -163,7 +163,7 @@ An array of objects to define custom options for your outlet devices.
 * `showAsSwitch` - If <code>true</code>, this accessory will show as a switch in HomeKit instead of an outlet
 * `inUsePowerThreshold` - HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -175,7 +175,7 @@ Example:
       "showAsSwitch": false,
       "inUsePowerThreshold": 5,
       "ipAddress": "192.168.4.10",
-      "overrideLogging": "debug"
+      "overrideDisabledLogging": true
    }
 ]
 ```
@@ -195,7 +195,7 @@ An array of objects to define custom options for your dimmer, bulb and LED strip
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be `1` or more
 * `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to <code>-1</code> to remove Adaptive Lighting feature. Must be <code>-1</code> or more
 * `ipAddress` - You can manually set the IP address for this Sonoff D1 if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -207,7 +207,7 @@ Example:
       "bulbModel": "",
       "brightnessStep": 10,
       "adaptiveLightingShift": 0,
-      "overrideLogging": "disable"
+      "overrideLogging": false
    }
 ]
 ```
@@ -228,8 +228,7 @@ An array of objects to define custom options for your thermostat and TH10/16 dev
 * `maxTarget` - Maximum target temperature for TH10/16 thermostat simulation to show in HomeKit apps. Must be<code>1</code> or more, and greater than the minimum value set above
 * `offset` - You can offset the temperature that the sensor reads. An offset of <code>2</code> means 2 degrees will be added to the recorded temperature. Can be positive or negative and can include a decimal point '.'
 * `humidityOffset` - You can offset the humidity that the sensor reads. An offset of <code>2</code> means 2% will be added to the recorded relative humidity. Can be positive or negative
-* `ipAddress` - You can manually set the IP address for this Sonoff TH10/16 if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -243,8 +242,7 @@ Example:
       "humidityOffset": 0,
       "minTarget": 5,
       "maxTarget": 40,
-      "ipAddress": "196.168.4.10",
-      "overrideLogging": "default"
+      "overrideDisabledLogging": true
    }
 ]
 ```
@@ -262,7 +260,7 @@ An array of objects to define custom options for your iFan devices.
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `hideLight` - If <code>true</code>,  the light switch will be hidden from HomeKit
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -272,7 +270,7 @@ Example:
       "deviceId": "1000ab23cd",
       "label": "Kitchen Fan",
       "hideLight": true,
-      "overrideLogging": "standard"
+      "overrideDisabledLogging": true
    }
 ]
 ```
@@ -294,7 +292,7 @@ An array of objects to define custom options for your DW2 and Zigbee sensor devi
 * `hideLongDouble` - If <code>true</code>, double and long press options will be hidden for this Zigbee Button
 * `scaleBattery` - If <code>true</code>, the battery reading for this Zigbee Contact Sensor will be multiplied by 10
 * `sensorTimeDifference` - An offset in seconds to ignore notifications if the a delay between this Zigbee Motion activating or Zigbee Button press and the plugin receiving the notification is greater than this number. Must be `5` or more
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
 
@@ -309,36 +307,7 @@ Example:
       "hideLongDouble": true,
       "scaleBattery": false,
       "sensorTimeDifference": 60,
-      "overrideLogging": "disable"
-   }
-]
-```
-
-</td>
-</tr>
-<tr>
-<td><code>rfDevices</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
-
-An array of objects to define custom options for your RF Bridge devices.
-* `deviceId` - eWeLink Device ID
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `resetOnStartup` - If `true`, the plugin will remove and re-add all subdevices when the plugin initialises. Useful if adding or removing subdevices via the eWeLink app
-* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
-
-Example:
-
-```json
-[
-   {
-      "deviceId": "1000ab23cd",
-      "label": "Main RF Bridge",
-      "resetOnStartup": false,
-      "ipAddress": "192.168.4.19",
-      "overrideLogging": "debug"
+      "overrideDisabledLogging": false
    }
 ]
 ```
