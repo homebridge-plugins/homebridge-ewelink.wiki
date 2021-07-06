@@ -100,7 +100,8 @@ For further guidance, please refer to [[Connection Methods]].
 An array of objects to define custom options for your single-channel switch, light switch and Slampher devices.
 * `deviceId` - eWeLink Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `showAsOutlet` - If <code>true</code>,  this accessory will show as an outlet in HomeKit instead of a switch
+* `showAs`
+* `inUsePowerThreshold` - HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
@@ -111,7 +112,8 @@ Example:
    {
       "deviceId": "1000ab23cd",
       "label": "Some Switch",
-      "showAsOutlet": false,
+      "showAs": "default,
+      "inUsePowerThreshold": 5,
       "ipAddress": "192.168.4.10",
       "overrideLogging": "default"
    }
@@ -129,7 +131,7 @@ Example:
 An array of objects to define custom options for your multi-channel switch and light switch devices.
 * `deviceId` - eWeLink Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `showAsOutlet` - If <code>true</code>,  this accessory will show as an outlets in HomeKit instead of a switches
+* `showAs`
 * `inUsePowerThreshold` - Applies to DUALR3 devices. HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more
 * `hideChannels` - A comma separated list of channels to hide for this device. For example `"0"` or `"0,1,2"`
 * `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
@@ -142,42 +144,11 @@ Example:
    {
       "deviceId": "1000ab23cd",
       "label": "Front Lights",
-      "showAsOutlet": false,
+      "showAs": "default",
       "inUsePowerThreshold": 0,
       "hideChannels": "2,3",
       "ipAddress": "192.168.4.10",
       "overrideLogging": "standard"
-   }
-]
-```
-
-</td>
-</tr>
-<tr>
-<td><code>outletDevices</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
-
-An array of objects to define custom options for your outlet devices.
-* `deviceId` - eWeLink Device ID
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `showAsSwitch` - If <code>true</code>, this accessory will show as a switch in HomeKit instead of an outlet
-* `inUsePowerThreshold` - HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more
-* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
-
-Example:
-
-```json
-[
-   {
-      "deviceId": "1000ab23cd",
-      "label": "Washing Machine Outlet",
-      "showAsSwitch": false,
-      "inUsePowerThreshold": 5,
-      "ipAddress": "192.168.4.10",
-      "overrideLogging": "debug"
    }
 ]
 ```
@@ -196,7 +167,7 @@ An array of objects to define custom options for your dimmer, bulb and LED strip
 * `bulbModel` - Should be `"bulbB02BA60"`, `"bulbB02FA60"` or `"bulbB02FST64"` if the device is one of these models
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be `1` or more
 * `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to <code>-1</code> to remove Adaptive Lighting feature. Must be <code>-1</code> or more
-* `ipAddress` - You can manually set the IP address for this Sonoff D1 if it cannot be discovered by the plugin
+* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
 Example:
@@ -274,6 +245,7 @@ Example:
       "deviceId": "1000ab23cd",
       "label": "Kitchen Fan",
       "hideLight": true,
+      "ipAddress": "192.168.2.34",
       "overrideLogging": "standard"
    }
 ]
