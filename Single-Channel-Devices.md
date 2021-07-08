@@ -1,6 +1,6 @@
 Use the 'Single Channel Devices' (`singleDevices[]`) configuration section to customise how your single-channel switch, outlet and light switch devices are exposed to HomeKit. 
 
-See [[Supported Devices]] to see which devices can be customised using the 'Single Devices' section.
+See [[Supported Devices]] to see which devices can be customised using the 'Single Channel Devices' section.
 
 The easiest way to customise these devices is via the Homebridge/HOOBS UI. However, if you prefer to edit your Homebridge config file manually then here is a list of the options and and an example:
 
