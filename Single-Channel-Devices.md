@@ -1,4 +1,4 @@
-Use the 'Single Devices' (`singleDevices[]`) configuration section to customise how your single-channel switch, outlet and light switch devices are exposed to HomeKit. 
+Use the 'Single Channel Devices' (`singleDevices[]`) configuration section to customise how your single-channel switch, outlet and light switch devices are exposed to HomeKit. 
 
 See [[Supported Devices]] to see which devices can be customised using the 'Single Devices' section.
 
