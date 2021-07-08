@@ -74,13 +74,13 @@
 <td>Sonoff DUAL/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff 4CH/PRO/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -154,7 +154,7 @@
 <td>Sonoff T1/T2/T3/TX-2C/3C/4C</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff IW101</td>
@@ -327,7 +327,7 @@
 <td>Sonoff DUALR3 (Motor Mode)</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>KingArt KING-Q4</td>
