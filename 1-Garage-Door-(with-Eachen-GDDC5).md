@@ -37,7 +37,7 @@ A single door configuration example with an additional switch used for 'Obstruct
 
 A multiple door configuration example, each with its own additional switch used for 'Obstruction Detected':
 
-```
+```json
 "singleDevices": [
    {
       "deviceId": "10009553c8",
