@@ -49,7 +49,7 @@ To resolve:
 
 Entries in the log may be displayed as:
 
-* `WS login failed [406] please see http://bit.ly/hb-ewelink-errors`
+* `WS login failed [406] see http://bit.ly/hb-ewelink-errors`
 * `WS login failed as Unknown WS parameters received { "error": 406... }`
 * `WS unknown command received { "error": 406... }`
 
