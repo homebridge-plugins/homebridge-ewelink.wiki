@@ -40,7 +40,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     </thead>
     <tr>
     <td><code>fullDeviceId</code></td>
-    <td align="center"><code>string</code></td>
+    <td align="center"><code>str</code></td>
     <td align="center">Yes</td>
     <td align="center"><code>""</code></td>
     <td align="center"></td>
@@ -48,7 +48,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     </tr>
     <tr>
     <td><code>label</code></td>
-    <td align="center"><code>string</code></td>
+    <td align="center"><code>str</code></td>
     <td align="center">No</td>
     <td align="center"><code>""</code></td>
     <td align="center"></td>
@@ -56,7 +56,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     </tr>
     <tr>
     <td><code>type</code></td>
-    <td align="center"><code>string</code></td>
+    <td align="center"><code>str</code></td>
     <td align="center">No</td>
     <td align="center"><code>""</code></td>
     <td align="center"></td>
@@ -80,7 +80,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     </tr>
     <tr>
     <td><code>overrideLogging</code></td>
-    <td align="center"><code>string</code></td>
+    <td align="center"><code>str</code></td>
     <td align="center">No</td>
     <td align="center"><code>“default”</code></td>
     <td align="center"></td>
