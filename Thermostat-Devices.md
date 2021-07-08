@@ -168,13 +168,15 @@ Override global logging setting for this device.
 
 ### Examples
 
-An example to set a custom IP and temperature offset of `5.5` for a Sonoff TH16:
+An example to set a custom IP, hide the switch and set a temperature offset of `5.5` for a Sonoff TH16:
 
 ```json
 "multiDevices": [
    {
       "deviceId": "10009553c8",
       "deviceModel": "th",
+      "showAs": "default",
+      "hideSwitch": true,
       "offset": 5.5,
       "ipAddress": "192.168.1.16"
       
