@@ -1,5 +1,5 @@
 * This is a non-exhaustive list of devices this plugin does/doesn't yet/cannot support - the general rule is, if it works with the eWeLink app then it will work (or can be implemented) with this plugin
-* If you have a device to add to this list then please let me know - always appreciated
+* If you have a device to add to this list then let me know - always appreciated
 * This assumes the latest device firmware and latest plugin version installed
 * Older model revisions may not (fully) support LAN mode - [more info](https://itead.cc/sonoff/what-is-lan-mode/)
 * The plugin does not support devices in DIY mode
@@ -459,7 +459,7 @@
 
 ## Accessory Simulations
 
-An accessory simulation can be used to create a custom accessory in Homebridge/HomeKit from a generic single/multi-channel device. Please refer to [[Accessory Simulations]] for information. The following accessories can be setup using Accessory Simulations:
+An accessory simulation can be used to create a custom accessory in Homebridge/HomeKit from a generic single/multi-channel device. See [[Accessory Simulations]] for information. The following accessories can be setup using Accessory Simulations:
 
 * Garage Doors
 * Blinds
