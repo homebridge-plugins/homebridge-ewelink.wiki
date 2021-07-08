@@ -1,4 +1,4 @@
-Use the 'Thermostat' (`thDevices[]`) configuration section to customise how your thermostat devices and the TH10/16 devices are exposed to HomeKit.
+Use the 'Thermostat Devices' (`thDevices[]`) configuration section to customise how your thermostat and TH10/16 devices are exposed to HomeKit.
 
 See [[Supported Devices]] to see which devices can be customised using this section.
 
