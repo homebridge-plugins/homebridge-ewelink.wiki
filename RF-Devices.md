@@ -76,7 +76,7 @@ Override global logging setting for this device.
 
 ### Examples
 
-An example to reset the subdevices of a Snoff RF Bridge:
+An example to reset the subdevices of a Sonoff RF Bridge:
 
 ```json
 "rfDevices": [
