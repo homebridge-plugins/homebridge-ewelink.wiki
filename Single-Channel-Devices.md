@@ -19,7 +19,28 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 <td align="center">Yes</td>
 <td align="center"><code>""</code></td>
 <td align="center"></td>
-<td>eWeLink Device ID (10 characters e.g. <code>"10000abcde"</code>
+<td>eWeLink Device ID (10 characters e.g. <code>"10000abcde"</code></td>
+</tr>
+<tr>
+<td><code>deviceModel</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">See <sup>1</sup></td>
+<td align="center"><code>""</code></td>
+<td align="center"></td>
+<td>
+
+* `"single"` - Sonoff BASIC/MINI/RF/SV/RE5V1C
+* `"t"` - Sonoff T1/T2/T3/TX-1C
+* `"pow"` - Sonoff POW/R2
+* `"iw"` - Sonoff IW100/IW101
+* `"s"` - Sonoff S20/S26/S31/S55
+* `"micro"` - Sonoff Micro
+* `"slampher"` - Sonoff SLAMPHER/R2
+* `"gddc5"` - Eachen GD-DC5
+* `"king"` - KingArt KING-Q4
+* `"zb"` - Zigbee Single Switch (BASICZBR3/ZBMINI/S31ZB)
+
+
 </td>
 </tr>
 <tr>
@@ -31,7 +52,46 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 <td>This setting has no effect except to help identify this device</td>
 </tr>
 <tr>
+<td><code>showAs</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>"default"</code></td>
+<td align="center"></td>
+<td>
+
+Expose this device as a different HomeKit accessory type.
+
+* `"default"` - 1 Switch (Default)
+* `"outlet"` - 1 Outlet
+* `"purifier"` - 1 Air Purifier
+* `"doorbell"` - 1 Doorbell
+* `"garage"` - 1 Garage Door
+* `"valve"` - 1 Irrigation Valve
+* `"lock"` - 1 Lock
+* `"p_button"` - 1 Programmable Button
+* `"sensor"` - 1 Sensor
+* `"tap"` - 1 Tap/Faucet
+
+</td>
+</tr>
+<tr>
+<td><code>inUsePowerThreshold</code></td>
+<td align="center"><code>int</code></td>
+<td align="center">No</td>
+<td align="center"><code>0</code></td>
+<td align="center"><code>0</code></td>
+<td>
+
+Only has effect when `deviceMode` is `"pow"` or `"iw"`.
+
+HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number
+
+</td>
+</tr>
 </table>
+
+* <sup>1</sup> Required with Eachen GD-DC5 - set to `"gddc5"` to show accessory as a garage door
+
 
 ```json
 "singleDevices": [
