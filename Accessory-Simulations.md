@@ -2,15 +2,9 @@ An accessory simulation can be used to create a custom accessory in Homebridge/H
 
 For example, a Sonoff Dual would, by default, appear in Homebridge as two switches. If this device were wired to a garage door then you could use an accessory simulation to make the device appear as a garage door accessory in Homebridge rather than two switches.
 
-Please do take note as these accessory simulations require specific setup and configuration.
+Since v7.0.0 of the plugin, Accessory Simulations no longer have their own configuration section. Instead, use the 'Show As' (`showAs`) option in the relevant configuration section for the device. For example, to setup a simulation for a TH10/16, use the 'TH Devices' (`thDevices`) section of the plugin settings.
 
-* For any of these setups, you can use the `label` option within the json config block which has no effect except to be a helpful label for identifying which device this is when editing the configuration.
-
-* For any of these setups, you can use the `overrideLogging` option within the json config block to override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging.
-
-* For any of these setups which use a LAN mode compatible device (for example Sonoff BASIC, MINI) you can use the `ipAddress` option within the json config block to manually set the IP for this device if the plugin cannot obtain the IP automatically.
-
-⚠️ After setting up any Accessory Simulation in the configuration, you may need to remove the existing accessory from the cache so that it removes any existing switch services (otherwise the accessory will appear duplicated in HomeKit)
+When setting up a new simulation, the plugin should remove any old switch services that originally appeared in the Home app for the device. If you remove the simulation or change from one simulation to another, the plugin will **not** remove the old simulation service, so you will need to remove the accessory from the Homebridge cache so the new simulation is setup properly.
 
 ## Available Simulations
 
