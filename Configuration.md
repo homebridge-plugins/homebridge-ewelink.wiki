@@ -38,9 +38,9 @@ Add the following to your configuration file in the appropriate place. The follo
 
 This setting defines how the plugin communicates with your devices. Options are:
 
-* <code>auto</code> to use both LAN and Cloud mode
-* <code>wan</code> to just use Cloud mode
-* <code>lan</code> to just use LAN mode
+* <code>"auto"</code> to use both LAN and Cloud mode
+* <code>"wan"</code> to just use Cloud mode
+* <code>"lan"</code> to just use LAN mode
 
 For further guidance, please refer to [[Connection Methods]].
 </td>
