@@ -93,13 +93,13 @@
 <td>Sonoff B1/R2</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff L1</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff L2</td>
@@ -111,31 +111,31 @@
 <td>Sonoff B02-F-A60</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B02-F-ST64</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B02-B-A60</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B05-B-A60</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Konesky Mosquito Killer</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -172,13 +172,13 @@
 <td>Sonoff D1</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>KingArt KING-M4</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -422,13 +422,13 @@
 <td>Zigbee Light (Dimmer)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Zigbee Light (Dimmer + CCT)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Zigbee Leak Sensor</td>
