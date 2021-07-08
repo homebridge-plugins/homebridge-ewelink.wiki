@@ -13,7 +13,6 @@ Add the following to your configuration file in the appropriate place. The follo
 
 * ⚠️ The `"platform": "eWeLink"` line **must not** be changed.
 * It is recommended to use your main eWeLink account for the plugin (contrary to the past where a separate account was needed with devices shared to it)
-* See [[Connection Methods]] for the exception when your eWeLink credentials can be removed from the configuration in LAN mode
 
 ## Optional Settings
 
