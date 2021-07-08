@@ -42,87 +42,62 @@ This setting defines how the plugin communicates with your devices. Options are:
 * <code>"wan"</code> to just use Cloud mode
 * <code>"lan"</code> to just use LAN mode
 
-For further guidance, please refer to [[Connection Methods]].
+For further guidance, please refer to [[Connection Methods]]
 </td>
 </tr>
 <tr>
 <td><code>offlineAsNoResponse</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>Whether to mark cloud-offline accessories as 'No Response' in HomeKit. This setting has no effect if the plugin is in LAN mode and does not apply to Zigbee devices nor the DW2 sensor.</td>
+<td>Whether to mark cloud-offline accessories as 'No Response' in HomeKit. This setting has no effect if the plugin is in LAN mode and does not apply to Zigbee devices nor the DW2 sensor</td>
 </tr>
 <tr>
 <td><code>countryCode</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>"+44"</code></td>
-<td>Override the default country code, may help with login issues for users in other regions.</td>
+<td>Override the default country code, may help with login issues for users in other regions</td>
 </tr>
 <tr>
 <td><code>httpHost</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>Override the default API host, may help with login issues for users in other regions.</td>
+<td>Override the default API host, may help with login issues for users in other regions</td>
 </tr>
 <tr>
 <td><code>apiPort</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>0</code></td>
-<td>Port to use for the [[Internal API]]. Set to <code>0</code> to disable. Set to <code>1</code> to choose a randomly available port.</td>
+<td>Port to use for the [[Internal API]]. Set to <code>0</code> to disable. Set to <code>1</code> to choose a randomly available port</td>
 </tr>
 <tr>
 <td><code>disableDeviceLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>Global logging setting for accessory status changes. If <code>true</code> then accessory status changes will not be logged. This can also be set per accessory later in the config.</td>
+<td>Global logging setting for accessory status changes. If <code>true</code> then accessory status changes will not be logged. This can also be set per accessory later in the config</td>
 </tr>
 <tr>
 <td><code>debug</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>Global logging setting for the plugin. If <code>true</code> then debug information will be added to the log. This can also be set per accessory later in the config.</td>
+<td>Global logging setting for the plugin. If <code>true</code> then debug information will be added to the log. This can also be set per accessory later in the config</td>
 </tr>
 <tr>
 <td><code>debugFakegato</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If <code>true</code>, the included Fakegato library will debug to the log.</td>
+<td>If <code>true</code>, the included Fakegato library will debug to the log</td>
 </tr>
 <tr>
 <td><code>disablePlugin</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
+<td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart</td>
 </tr>
 <tr>
 <td><code>singleDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>
-
-An array of objects to define custom options for your single-channel switch, outlet and light switch devices.
-* `deviceId` - eWeLink Device ID
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `showAs`
-* `inUsePowerThreshold` - HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more
-* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
-
-Example:
-
-```json
-[
-   {
-      "deviceId": "1000ab23cd",
-      "label": "Some Switch",
-      "showAs": "default",
-      "inUsePowerThreshold": 5,
-      "ipAddress": "192.168.4.10",
-      "overrideLogging": "default"
-   }
-]
-```
-
-</td>
+<td>See [[Single Devices]] for a further explanation about this option and configuration examples</td>
 </tr>
 <tr>
 <td><code>multiDevices</code></td>
@@ -325,7 +300,7 @@ Example:
 <td><code>bridgeSensors</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>Please see [[RF Bridge Sensors]] for a further explanation about this option and configuration examples.</td>
+<td>See [[RF Bridge Sensors]] for a further explanation about this option and configuration examples</td>
 </tr>
 <tr>
 <td><code>ignoredDevices</code></td>
