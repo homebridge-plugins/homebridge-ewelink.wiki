@@ -16,7 +16,7 @@ sudo npm i homebridge-ewelink -g
 
 ## 2. Configure
 
-If you use the Homebridge UI or HOOBS then a configuration screen will appear after installing the plugin where you can enter your eWeLink credentials. **Use your main eWeLink credentials**, this is different from other plugins where it was advised to use a 'shared' eWeLink account.
+If you use the Homebridge UI or HOOBS then a configuration screen will appear after installing the plugin where you can enter your eWeLink credentials. **Use your main eWeLink account credentials**, this is different from other plugins where it was advised to use a 'shared' eWeLink account.
 
 See the [[Configuration]] page for JSON configuration templates and other optional settings.
 
