@@ -119,30 +119,7 @@ For further guidance, please refer to [[Connection Methods]].
 <td><code>fanDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>
-
-An array of objects to define custom options for your iFan devices.
-* `deviceId` - eWeLink Device ID
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `hideLight` - If <code>true</code>,  the light switch will be hidden from HomeKit
-* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
-
-Example:
-
-```json
-[
-   {
-      "deviceId": "1000ab23cd",
-      "label": "Kitchen Fan",
-      "hideLight": true,
-      "ipAddress": "192.168.2.34",
-      "overrideLogging": "standard"
-   }
-]
-```
-
-</td>
+<td>See [[Fan Devices]] for a further explanation about this option and configuration examples.</td>
 </tr>
 <tr>
 <td><code>sensorDevices</code></td>
