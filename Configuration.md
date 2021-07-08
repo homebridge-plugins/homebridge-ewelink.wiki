@@ -107,33 +107,7 @@ For further guidance, please refer to [[Connection Methods]].
 <td><code>lightDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>
-
-An array of objects to define custom options for your dimmer, bulb and LED strip devices.
-* `deviceId` - eWeLink Device ID
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `bulbModel` - Should be `"bulbB02BA60"`, `"bulbB02FA60"` or `"bulbB02FST64"` if the device is one of these models
-* `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be `1` or more
-* `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to <code>-1</code> to remove Adaptive Lighting feature. Must be <code>-1</code> or more
-* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
-
-Example:
-
-```json
-[
-   {
-      "deviceId": "1000ab23cd",
-      "label": "Bedroom Lamp",
-      "bulbModel": "",
-      "brightnessStep": 10,
-      "adaptiveLightingShift": 0,
-      "overrideLogging": "disable"
-   }
-]
-```
-
-</td>
+<td>See [[Light Devices]] for a further explanation about this option and configuration examples.</td>
 </tr>
 <tr>
 <td><code>thDevices</code></td>
