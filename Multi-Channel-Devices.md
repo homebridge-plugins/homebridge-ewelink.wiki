@@ -76,8 +76,6 @@ Set the model for this device.
 
 Expose this device as a different HomeKit accessory type.
 
-Has no effect if `deviceModel` is `"gddc5"`.
-
 * `"default"` - Switches (Default)
 * `"outlet"` - Outlets
 * `"purifier"` - 1 Air Purifier
