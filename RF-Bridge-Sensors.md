@@ -44,7 +44,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     <td align="center">Yes</td>
     <td align="center"><code>""</code></td>
     <td align="center"></td>
-    <td>Device ID of the sensor (13/14 digits normally in the format <code>"1000ab23cdSW2"</code>).</td>
+    <td>Device ID of the sensor (13/14 digits normally in the format <code>"1000ab23cdSW2"</code>)</td>
     </tr>
     <tr>
     <td><code>label</code></td>
@@ -52,7 +52,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     <td align="center">No</td>
     <td align="center"><code>""</code></td>
     <td align="center"></td>
-    <td>This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration.</td>
+    <td>This setting has no effect except to help identify this device</td>
     </tr>
     <tr>
     <td><code>type</code></td>
@@ -60,7 +60,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     <td align="center">No</td>
     <td align="center"><code>""</code></td>
     <td align="center"></td>
-    <td>Must be <code>"water"</code>, <code>"smoke"</code>, <code>"co"</code>, <code>"co2"</code>, <code>"contact"</code>, <code>"occupancy"</code>, <code>"p_button"</code>, <code>"doorbell"</code> or <code>"motion"</code> (default).</td>
+    <td>Must be <code>"water"</code>, <code>"smoke"</code>, <code>"co"</code>, <code>"co2"</code>, <code>"contact"</code>, <code>"occupancy"</code>, <code>"p_button"</code>, <code>"doorbell"</code> or <code>"motion"</code> (default)</td>
     </tr>
     <tr>
     <td><code>sensorTimeLength</code></td>
