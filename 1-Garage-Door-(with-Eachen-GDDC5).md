@@ -22,7 +22,9 @@ It is also possible to use an additional single-channel device (i.e. Sonoff BASI
 
 ![Wiring Diagram](https://upload.wikimedia.org/wikipedia/commons/a/ab/Garage_Safe_Wiring.jpg)
 
-### Examples
+
+### Examples
+
 
 A single door configuration example with an additional switch used for 'Obstruction Detected':
 
