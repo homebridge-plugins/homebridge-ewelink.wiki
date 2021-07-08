@@ -1,4 +1,4 @@
-The plugin will expose RF bridge subdevices dependant on their eWeLink remote type:
+The plugin will expose RF Bridge subdevices dependant on their eWeLink remote type:
 
 - `1-button` will be exposed as a single accessory with one switch
 - `2-button` will be exposed as a single accessory with two switches
