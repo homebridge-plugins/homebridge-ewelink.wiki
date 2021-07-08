@@ -15,7 +15,7 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
 
 2. **Update the plugin settings**
 
-    Once you have obtained the 'Sensor Device ID', then you can use the Homebridge/HOOBS UI plugin settings page to update the device. Don't forget to click 'Save' (at the bottom of the screen) when finished.
+    Once you have obtained the 'Sensor Device ID', then you can use the Homebridge/HOOBS UI plugin settings page to update the device. You'll need to add an entry under the 'RF Subdevices' section. Don't forget to click 'Save' (at the bottom of the screen) when finished.
 
     If you prefer to edit your Homebridge config file manually then here is a list of the options and and an example:
 
