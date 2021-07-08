@@ -1,4 +1,4 @@
-This simulation can be setup via the Homebridge/HOOBS UI, using the 'Single Channel Devices' section and setting the 'Show As' to '1 Garage Door'.
+This simulation can be setup via the Homebridge/HOOBS UI, adding an entry in the 'Single Channel Devices' section and setting the Device ID and the 'Show As' to '1 Garage Door'.
 
 Or if you prefer to edit the configuration directly, set the `deviceId` and choose the `showAs` option to `"garage"`. For example:
 
