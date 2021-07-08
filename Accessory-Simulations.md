@@ -16,10 +16,10 @@ When setting up a new simulation, the plugin should remove any old switch servic
 * [[1 Window Blind (with multi channel device)]]
 * [[1 Door (with multi channel device)]]
 * [[1 Window (with multi channel device)]]
-* [[1 Heater (with Sonoff TH10 or TH16)]] (needs updating for plugin v7)
-* [[1 Cooler (with Sonoff TH10 or TH16)]] (needs updating for plugin v7)
-* [[1 Humidifier (with Sonoff TH10 or TH16)]] (needs updating for plugin v7)
-* [[1 Dehumidifier (with Sonoff TH10 or TH16)]] (needs updating for plugin v7)
+* [[1 Heater (with Sonoff TH10 or TH16)]]
+* [[1 Cooler (with Sonoff TH10 or TH16)]]
+* [[1 Humidifier (with Sonoff TH10 or TH16)]]
+* [[1 Dehumidifier (with Sonoff TH10 or TH16)]]
 
 #### Documentation Pending
 
