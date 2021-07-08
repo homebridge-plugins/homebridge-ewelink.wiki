@@ -1,4 +1,14 @@
-The RF bridge will expose buttons as switches, and sensors as motion sensors by default. You can use the configuration to change the sensor types. The valid options are:
+The plugin will expose RF bridge subdevices dependant on their eWeLink remote type:
+
+- `1-button` will be exposed as a single accessory with one switch
+- `2-button` will be exposed as a single accessory with two switches
+- `3-button` will be exposed as a single accessory with three switches
+- `4-button` will be exposed as a single accessory with four switches
+- `Curtain` will be exposed as a single accessory with three switches - `ON` (open), `OFF` (close) and `Stop` (pause)
+- `Alarm` will be exposed as a single accessory with one sensor
+
+You can setup the type of sensor that is shown for the `Alarm` type. The instructions are detailed below. The valid options are:
+
 - `water` for a leak sensor
 - `smoke` for a smoke detector
 - `co` for a carbon monoxide detector
