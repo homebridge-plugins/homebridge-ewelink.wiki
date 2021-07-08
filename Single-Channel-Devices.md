@@ -72,6 +72,8 @@ Expose this device as a different HomeKit accessory type.
 * `"sensor"` - 1 Sensor
 * `"tap"` - 1 Tap/Faucet
 
+Has no effect if `deviceModel` is `"gddc5"`.
+
 </td>
 </tr>
 <tr>
@@ -82,9 +84,9 @@ Expose this device as a different HomeKit accessory type.
 <td align="center"><code>0</code></td>
 <td>
 
-Only has effect when `deviceMode` is `"pow"` or `"iw"`.
-
 HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number
+
+Only has effect when `deviceModel` is `"pow"` or `"iw"`.
 
 </td>
 </tr>
