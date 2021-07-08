@@ -33,7 +33,12 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 
 Set the model for this device.
 
-* `"ifan"` - Sonoff iFan/02/03
+* `"dw"` - Sonoff DW2-Wifi
+* `"snzb01"` - Sonoff SNZB-01 Button
+* `"snzb02"` - Sonoff SNZB-02 Temp/Humidity
+* `"snzb03"` - Sonoff SNZB-03 Motion
+* `"snzb04"` - Sonoff SNZB-04 Door/Window
+* `"leak"` - Zigbee Leak Sensor
 
 </td>
 </tr>
@@ -46,30 +51,101 @@ Set the model for this device.
 <td>This setting has no effect except to help identify this device.</td>
 </tr>
 <tr>
-<td><code>hideLight</code></td>
+<td><code>showAs</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>"default"</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `deviceModel` is `"dw"`.
+
+Expose this device as a different HomeKit accessory type.
+
+* `"default"` - 1 Contact Sensor (Default)
+* `"sensor_leak"` - 1 Leak Sensor
+
+</td>
+</tr>
+<tr>
+<td><code>lowBattThreshold</code></td>
+<td align="center"><code>int</code></td>
+<td align="center">No</td>
+<td align="center"><code>25</code></td>
+<td align="center"><code>5</code></td>
+<td>
+
+HomeKit will set the low battery status for this device when the battery (if it has one) reaches this percentage level.
+
+</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td align="center"><code>num</code></td>
+<td align="center">No</td>
+<td align="center"><code>0</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `deviceModel` is `"snzb02"`.
+
+You can offset the temperature that the SNZB-02 sensor reads. An offset of `2` means 2 degrees will be added to the recorded temperature. Can be positive or negative and can include a decimal point '.'.
+
+</td>
+</tr>
+<tr>
+<td><code>humidityOffset</code></td>
+<td align="center"><code>num</code></td>
+<td align="center">No</td>
+<td align="center"><code>0</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `deviceModel` is `"snzb02"`.
+
+You can offset the humidity that the SNZB-02 sensor reads. An offset of `2` means 2% will be added to the recorded relative humidity. Can be positive or negative.
+
+</td>
+</tr>
+<tr>
+<td><code>hideLongDouble</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center">No</td>
 <td align="center"><code>false</code></td>
 <td align="center"></td>
 <td>
 
-Only has effect if `deviceModel` is `"ifan"`.
+Only has effect if `deviceModel` is `"snzb01"`.
 
-If `true`, the light switch will be hidden from HomeKit
+If `true`, double and long press options will be hidden for this Zigbee Button.
 
 </td>
 </tr>
 <tr>
-<td><code>ipAddress</code></td>
-<td align="center"><code>str</code></td>
+<td><code>scaleBattery</code></td>
+<td align="center"><code>bool</code></td>
 <td align="center">No</td>
-<td align="center"><code>""</code></td>
+<td align="center"><code>false</code></td>
 <td align="center"></td>
 <td>
 
-Only has effect if `deviceModel` is `"ifan"`.
+Only has effect if `deviceModel` is `"snzb04"`.
 
-You can manually set the IP address for this device if it cannot be discovered by the plugin.
+If `true`, the battery reading for this Zigbee Contact Sensor will be multiplied by 10.
+
+</td>
+</tr>
+<tr>
+<td><code>sensorTimeDifference</code></td>
+<td align="center"><code>int</code></td>
+<td align="center">No</td>
+<td align="center"><code>60</code></td>
+<td align="center"><code>5</code></td>
+<td>
+
+Only has effect if `deviceModel` is `"snzb01"`, `"snzb03"` or `"leak"`.
+
+An offset in seconds to ignore notifications if the delay between this Zigbee Motion/Leak activating or Zigbee Button press and the plugin receiving the notification is greater than this number.
 
 </td>
 </tr>
@@ -94,14 +170,21 @@ Override global logging setting for this device.
 
 ### Examples
 
-An example to hide the light switch for an iFan03 device:
+An example to add a temperature offset of `6.5` and a humidity offset of `-3` for a Sonoff SNZB-02 Temp/Humidity sensor:
 
 ```json
 "sensorDevices": [
    {
-      "deviceId": "10009553c8",
-      "deviceModel": "ifan",
-      "hideLight": true
+      "deviceId": "a0009553c8",
+      "deviceModel": "snzb02",
+      "offset": 6.5,
+      "humidityOffset: -3
    }
 ]
 ```
+
+### Accessory Simulations
+
+#### Documentation Pending
+
+* 1 Leak Sensor (with Sonoff DW2) (see [video](https://www.youtube.com/watch?v=YFu2LZfrrqs))
