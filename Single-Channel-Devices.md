@@ -248,8 +248,6 @@ Override global logging setting for this device.
 
 ### Accessory Simulations
 
-## Available Simulations
-
 * [[1 Garage Door (with single channel device)]]
 * [[1 Garage Door (with Eachen GDDC5)]]
 
