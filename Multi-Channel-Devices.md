@@ -275,7 +275,7 @@ Override global logging setting for this device.
 
 ### Examples
 
-An example to set a custom IP and no disabling all accessory logging for a Sonoff 4CHPROR3.
+An example to set a custom IP and no disabling all accessory logging for a Sonoff 4CHPROR3:
 
 ```json
 "multiDevices": [
@@ -289,7 +289,7 @@ An example to set a custom IP and no disabling all accessory logging for a Sonof
 ]
 ```
 
-An example for a DUALR3 in switch mode to set the `OutletInUse` state to true only when the when power is over 10W
+An example for a DUALR3 in switch mode to set the `OutletInUse` state to true only when the when power is over 10W:
 
 ```json
 "multiDevices": [
@@ -297,6 +297,18 @@ An example for a DUALR3 in switch mode to set the `OutletInUse` state to true on
       "deviceId": "10009553c8",
       "deviceModel": "dualr3_switch",
       "inUsePowerThreshold": 10
+   }
+]
+```
+
+An example for a DUALR3 in motor mode to show as a window accessory type:
+
+```json
+"multiDevices": [
+   {
+      "deviceId": "10009553c8",
+      "deviceModel": "dualr3_motor",
+      "showAsMotor": "window"
    }
 ]
 ```
