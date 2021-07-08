@@ -26,7 +26,7 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 <tr>
 <td><code>deviceModel</code></td>
 <td align="center"><code>str</code></td>
-<td align="center">See <sup>1</sup></td>
+<td align="center">No</td>
 <td align="center"><code>""</code></td>
 <td align="center"></td>
 <td>
