@@ -121,7 +121,7 @@ Override global logging setting for this device.
 An example to set a custom IP and no disabling all accessory logging for a Sonoff D1.
 
 ```json
-"singleDevices": [
+"lightDevices": [
    {
       "deviceId": "10009553c8",
       "deviceModel": "d1",
@@ -135,7 +135,7 @@ An example to set a custom IP and no disabling all accessory logging for a Sonof
 An example for a generic Zigbee Light (Dimmer + CCT) (connected to Sonoff Zigbee Hub), setting a brightness step to 10% and disabling adaptive lighting feature.
 
 ```json
-"singleDevices": [
+"lightDevices": [
    {
       "deviceId": "10009553c8",
       "deviceModel": "zl_dc",
