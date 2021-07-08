@@ -9,15 +9,15 @@ The plugin will expose RF bridge subdevices dependant on their eWeLink remote ty
 
 You can setup the type of sensor that is shown for the `Alarm` type. The instructions are detailed below. The valid options are:
 
+- `motion` for a motion sensor (default)
 - `water` for a leak sensor
 - `smoke` for a smoke detector
 - `co` for a carbon monoxide detector
 - `co2` for a carbon dioxide detector
 - `contact` for a contact sensor (this can be further customised in the Home app as a door/window/garage sensor)
 - `occupancy` for an occupancy sensor, or
-- `p_button` for a stateless programmable switch (to add HomeKit automation on single press)
-- `doorbell` for a doorbell (for doorbell press notifications only - accessory will show as unsupported), or
-- `motion` for a motion sensor (this is the default option).
+- `p_button` for a stateless programmable switch (to add HomeKit automation on single press), or
+- `doorbell` for a doorbell (for doorbell press notifications only - accessory will show as unsupported)
 
 1.  **Find 'Sensor Device ID'**
 
