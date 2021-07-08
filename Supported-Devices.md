@@ -295,7 +295,7 @@
 <td>Sonoff iFan/02/03</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>fanDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>fanDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Fan-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff iFan04-L</td>
