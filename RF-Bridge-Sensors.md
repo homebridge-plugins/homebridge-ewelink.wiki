@@ -64,7 +64,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     </tr>
     <tr>
     <td><code>sensorTimeLength</code></td>
-    <td align="center"><code>integer</code></td>
+    <td align="center"><code>int</code></td>
     <td align="center">No</td>
     <td align="center"><code>60</code></td>
     <td align="center"><code>1</code></td>
@@ -72,7 +72,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     </tr>
     <tr>
     <td><code>sensorTimeDifference</code></td>
-    <td align="center"><code>integer</code></td>
+    <td align="center"><code>int</code></td>
     <td align="center">No</td>
     <td align="center"><code>60</code></td>
     <td align="center"><code>5</code></td>
