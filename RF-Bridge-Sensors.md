@@ -15,11 +15,9 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
 
 2. **Update the plugin settings**
 
-    Once you have obtained the 'Sensor Device ID', then you can use the Homebridge UI plugin settings page to update the device. Don't forget to click 'Save' (at the bottom of the screen) when finished.
+    Once you have obtained the 'Sensor Device ID', then you can use the Homebridge/HOOBS UI plugin settings page to update the device. Don't forget to click 'Save' (at the bottom of the screen) when finished.
 
-    ![Homebridge UI Example](https://user-images.githubusercontent.com/43026681/109936925-54064d00-7cc6-11eb-8a8d-666ef6b1e2fa.png)
-
-    Or if you feel confident editing the Homebridge config.json file directly, the available can be seen below.
+    If you prefer to edit your Homebridge config file manually then here is a list of the options and and an example:
 
     <table>
     <thead>
@@ -73,12 +71,8 @@ The RF bridge will expose buttons as switches, and sensors as motion sensors by 
     </tr>
     </table>
     
-    The example below shows two sensors set up.
-    * If using the HOOBS UI, copy and paste this example into the 'Bridge Sensors' settings box and amend as needed
-    * If manually editing the config JSON, don't forget to change the first line to `"bridgeSensors": [`
-    
     ```json
-    [
+    "bridgeSensors": [
        {
           "fullDeviceId": "10009553c8SW1",
           "label": "Kitchen Leak Sensor",
