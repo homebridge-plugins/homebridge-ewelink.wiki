@@ -19,7 +19,7 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 <td align="center">Yes</td>
 <td align="center"><code>""</code></td>
 <td align="center"></td>
-<td>eWeLink Device ID (10 characters e.g. <code>"10000abcde"</code></td>
+<td>eWeLink Device ID (10 characters e.g. <code>"10000abcde"</code>.</td>
 </tr>
 <tr>
 <td><code>deviceModel</code></td>
@@ -28,6 +28,8 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 <td align="center"><code>""</code></td>
 <td align="center"></td>
 <td>
+
+Set the model for this device.
 
 * `"single"` - Sonoff BASIC/MINI/RF/SV/RE5V1C
 * `"t"` - Sonoff T1/T2/T3/TX-1C
@@ -40,6 +42,7 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 * `"king"` - KingArt KING-Q4
 * `"zb"` - Zigbee Single Switch (BASICZBR3/ZBMINI/S31ZB)
 
+<sup>1</sup> Required with Eachen GD-DC5 - set to `"gddc5"` to show accessory as a garage door.
 
 </td>
 </tr>
@@ -49,7 +52,7 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 <td align="center">No</td>
 <td align="center"><code>""</code></td>
 <td align="center"></td>
-<td>This setting has no effect except to help identify this device</td>
+<td>This setting has no effect except to help identify this device.</td>
 </tr>
 <tr>
 <td><code>showAs</code></td>
@@ -91,9 +94,6 @@ Only has effect when `deviceModel` is `"pow"` or `"iw"`.
 </td>
 </tr>
 </table>
-
-* <sup>1</sup> Required with Eachen GD-DC5 - set to `"gddc5"` to show accessory as a garage door
-
 
 ```json
 "singleDevices": [
