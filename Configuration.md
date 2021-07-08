@@ -32,7 +32,7 @@ Add the following to your configuration file in the appropriate place. The follo
 </thead>
 <tr>
 <td><code>mode</code></td>
-<td align="center"><code>string</code></td>
+<td align="center"><code>str</code></td>
 <td align="center"><code>"auto"</code></td>
 <td>
 
@@ -53,19 +53,19 @@ For further guidance, please refer to [[Connection Methods]]
 </tr>
 <tr>
 <td><code>countryCode</code></td>
-<td align="center"><code>string</code></td>
+<td align="center"><code>str</code></td>
 <td align="center"><code>"+44"</code></td>
 <td>Override the default country code, may help with login issues for users in other regions</td>
 </tr>
 <tr>
 <td><code>httpHost</code></td>
-<td align="center"><code>string</code></td>
+<td align="center"><code>str</code></td>
 <td align="center"><code>""</code></td>
 <td>Override the default API host, may help with login issues for users in other regions</td>
 </tr>
 <tr>
 <td><code>apiPort</code></td>
-<td align="center"><code>integer</code></td>
+<td align="center"><code>int</code></td>
 <td align="center"><code>0</code></td>
 <td>Port to use for the [[Internal API]]. Set to <code>0</code> to disable. Set to <code>1</code> to choose a randomly available port</td>
 </tr>
