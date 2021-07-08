@@ -222,7 +222,10 @@ Override global logging setting for this device.
 </tr>
 </table>
 
-### Example - Simple Switch (custom IP, no logging)
+### Examples
+
+An example to set a custom IP and no disabling all accessory logging.
+
 ```json
 "singleDevices": [
    {
@@ -235,7 +238,8 @@ Override global logging setting for this device.
 ]
 ```
 
-### Example - Simple Outlet (in-use when power over 5W)
+An example for a POWR2 device to set the `OutletInUse` state to true only when the when power is over 5W
+
 ```json
 "singleDevices": [
    {
