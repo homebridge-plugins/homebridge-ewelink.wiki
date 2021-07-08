@@ -19,7 +19,7 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 <td align="center">Yes</td>
 <td align="center"><code>""</code></td>
 <td align="center"></td>
-<td>eWeLink Device ID (10 characters e.g. <code>"10000abcde"</code>.
+<td>eWeLink Device ID (10 characters e.g. <code>"10000abcde"</code>
 </td>
 </tr>
 <tr>
