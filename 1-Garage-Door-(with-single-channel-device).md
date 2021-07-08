@@ -21,7 +21,7 @@ The `operationTime` is defined in deciseconds so time how long it takes to open/
 
 Since it is impossible for the switch to report the correct position of the garage door to Homebridge, the plugin relies on a cached state which changes each time the garage door is opened/closed. There may be times when this becomes out of sync. If this happens, please make sure the garage door is fully closed, then remove the accessory from the Homebridge cache. The accessory will be added again with a CLOSED status which will match the garage door.
 
-It is possible to use a Sonoff DW2 sensor or Zigbee contact sensor to determine the correct position of the garage door, using the `sensorId` option.
+It is possible to use a Sonoff DW2 sensor or Zigbee contact sensor to determine the correct position of the garage door, using the `sensorId` option. This sensor will show as a contact sensor in HomeKit, but can be hidden by setting `hideSensor` to `true`.
 
 It is also possible to use an existing Sonoff single-channel device (BASIC, MINI, etc) as a DIY method to set the 'Obstruction Detected' property of the garage. If the switch is ON then 'Obstruction Detected' will be set to 'Yes'. This can be configured using the `obstructId` option.
 
@@ -66,7 +66,7 @@ Another example with a sensor which should be hidden in HomeKit:
 ]
 ```
 
-A more complex example with both a sensor and a switch for 'Obstruction Detected':
+A more complex example with a custom IP address for the device, a sensor, and a switch for 'Obstruction Detected':
 
 ```json
 "singleDevices": [
@@ -75,7 +75,8 @@ A more complex example with both a sensor and a switch for 'Obstruction Detected
       "type": "garage",
       "operationTime": 75,
       "sensorId": "10009553c9",
-      "obstructId": "10009553c0"
+      "obstructId": "10009553c0",
+      "ipAddress": "192.168.2.34"
    }
 ]
 ```
