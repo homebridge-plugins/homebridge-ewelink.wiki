@@ -1,6 +1,4 @@
-⚠️ This configuration assumes the latest version of the plugin.
-
-This page is being updated to reflect the configuration for the upcoming v7 of the plugin
+🔄 This page is being updated to reflect the configuration for v7.0.0 of the plugin
 
 > If you are using v6.8.0 or below, please see [[Configuration (v6)]]
 
