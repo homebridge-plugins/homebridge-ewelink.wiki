@@ -64,6 +64,8 @@ Set the model for this device.
 
 Expose this device as a different HomeKit accessory type.
 
+Has no effect if `deviceModel` is `"gddc5"`.
+
 * `"default"` - 1 Switch (Default)
 * `"outlet"` - 1 Outlet
 * `"purifier"` - 1 Air Purifier
@@ -75,8 +77,6 @@ Expose this device as a different HomeKit accessory type.
 * `"sensor"` - 1 Sensor
 * `"tap"` - 1 Tap/Faucet
 
-Has no effect if `deviceModel` is `"gddc5"`.
-
 </td>
 </tr>
 <tr>
@@ -87,21 +87,177 @@ Has no effect if `deviceModel` is `"gddc5"`.
 <td align="center"><code>0</code></td>
 <td>
 
+Only has effect when `deviceModel` is `"pow"` or `"iw"` and `showAs` is `"outlet"`.
+
 HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number
 
-Only has effect when `deviceModel` is `"pow"` or `"iw"` and `showAs` is `"outlet"`.
+
+</td>
+</tr>
+<tr>
+<td><code>sensorType</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>"motion"</code></td>
+<td align="center"></td>
+<td>
+
+The type of sensor to show in HomeKit if `showAs` is `"sensor"`.
+
+* `"motion"` - Motion Sensor (Default)
+* `"smoke"` - Smoke/Fire Sensor
+* `"water"` - Water/Leak Sensor
+* `"co"` - Carbon Monoxide Sensor
+* `"co2"` - Carbon Dioxide Sensor
+* `"occupancy"` - Occupancy Sensor
+* `"contact"` - Contact Sensor
+
+</td>
+</tr>
+<tr>
+<td><code>operationTime</code></td>
+<td align="center"><code>int</code></td>
+<td align="center">See <sup>2</sup></td>
+<td align="center"><code>100</code></td>
+<td align="center"><code>20</code></td>
+<td>
+
+<sup>2</sup> Required if `deviceModel` is `"gddc5"` or `showAs` is `"garage"` or `"lock"`.
+
+* Garage Door - the time to open/close the door
+* Lock - the time to show as unlocked
+
+This setting is in deciseconds - count the time in seconds and multiply by 10, for example `75` for 7.5 seconds.
+
+</td>
+</tr>
+<tr>
+<td><code>operationTimeDown</code></td>
+<td align="center"><code>int</code></td>
+<td align="center">No</td>
+<td align="center"><code>-</code></td>
+<td align="center"><code>20</code></td>
+<td>
+
+Only has effect if `showAs` is `"garage"`.
+
+If your garage door has a different operation time for up and down, use this setting to specify the operation time DOWN (in deciseconds) and the other setting to specify the operation time UP.
+
+This setting is in deciseconds - count the time in seconds and multiply by 10, for example `75` for 7.5 seconds.
+
+</td>
+</tr>
+<tr>
+<td><code>sensorId</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>""</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `showAs` is `"garage"`.
+
+Enter the 10 digit eWeLink Device ID for a DW2 or Zigbee contact sensor that can be used to determine the current state of the garage door.
+
+</td>
+</tr>
+<tr>
+<td><code>hideSensor</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `showAs` is `"garage"`.
+
+Hide the contact sensor (defined above in `sensorId`) from showing in HomeKit.
+
+</td>
+</tr>
+<tr>
+<td><code>obstructId</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>""</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `deviceModel` is `"gddc5"` or `showAs` is `"garage"`.
+
+An optional switch that will trigger the Obstruction Detected feature depending on its value.
+
+</td>
+</tr>
+<tr>
+<td><code>ipAddress</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>""</code></td>
+<td align="center"></td>
+<td>
+
+You can manually set the IP address for this device if it cannot be discovered by the plugin.
+
+Has no effect if `deviceModel` is `"king"` or `"zb"`.
+
+</td>
+</tr>
+<tr>
+<td><code>overrideLogging</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>"default"</code></td>
+<td align="center"></td>
+<td>
+
+Override global logging setting for this device.
+
+* `"default"` - follows global setting
+* `"standard"` for standard logging
+* `"debug"` for debug logging
+* `"disable"` to disable all accessory logging
 
 </td>
 </tr>
 </table>
 
+### Example - Simple Switch (custom IP, no logging)
 ```json
 "singleDevices": [
    {
-      "deviceId": "10009553c8"
-   },
-   {
-      "deviceId": "10009553c9"
+      "deviceId": "10009553c8",
+      "deviceModel": "t",
+      "ipAddress": "192.168.1.13",
+      "overrideLogging": "disable"
+      
    }
 ]
 ```
+
+### Example - Simple Outlet (in-use when power over 5W)
+```json
+"singleDevices": [
+   {
+      "deviceId": "10009553c8",
+      "deviceModel": "pow",
+      "inUsePowerThreshold": 5
+   }
+]
+```
+
+### Accessory Simulations
+
+## Available Simulations
+
+* [[1 Garage Door (with single channel device)]]
+* [[1 Garage Door (with Eachen GDDC5)]]
+
+#### Documentation Pending
+
+* 1 Lock (with single or multi channel device)
+* 1 Tap/Faucet (with single or multi channel device)
+* 1 Irrigation Valve (with single or multi channel device)
+* 1 Sensor (with single or multi channel device)
+* 1 Programmable Button (with single or multi channel device)
+* 1 Doorbell (with single or multi channel device)
