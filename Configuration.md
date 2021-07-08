@@ -1,6 +1,6 @@
-> If you are using v6.8.0 or below, please see [[Configuration (v6)]]
+⚠️ It is recommended (and easier) to use the Homebridge/HOOBS UI plugin settings screen to configure the plugin
 
-> If you are using v4.7.6 or below, please see [[Configuration (v4)]]
+> If you are using v6.8.0 or below, please see [[Configuration (v6)]]
 
 ## Required Settings
 Add the following to your configuration file in the appropriate place. The following are the basic required fields.
