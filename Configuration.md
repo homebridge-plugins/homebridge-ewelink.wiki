@@ -1,5 +1,3 @@
-🔄 This page is being updated to reflect the configuration for v7.0.0 of the plugin
-
 > If you are using v6.8.0 or below, please see [[Configuration (v6)]]
 
 > If you are using v4.7.6 or below, please see [[Configuration (v4)]]
@@ -125,38 +123,7 @@ For further guidance, please refer to [[Connection Methods]].
 <td><code>sensorDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>
-
-An array of objects to define custom options for your DW2 and Zigbee sensor devices.
-* `deviceId` - eWeLink Device ID
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `lowBattThreshold` - HomeKit will set the low battery status for this device when the battery (if it has one) reaches this percentage level. Must be `5` or more
-* `offset` - You can offset the temperature that the SNZB-02 sensor reads. An offset of 2 means 2 degrees will be added to the recorded temperature. Can be positive or negative and can include a decimal point '.'
-* `humidityOffset` - You can offset the temperature that the SNZB-02 sensor reads. An offset of <code>2</code> means 2% will be added to the recorded relative humidity. Can be positive or negative
-* `hideLongDouble` - If <code>true</code>, double and long press options will be hidden for this Zigbee Button
-* `scaleBattery` - If <code>true</code>, the battery reading for this Zigbee Contact Sensor will be multiplied by 10
-* `sensorTimeDifference` - An offset in seconds to ignore notifications if the a delay between this Zigbee Motion activating or Zigbee Button press and the plugin receiving the notification is greater than this number. Must be `5` or more
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
-
-Example:
-
-```json
-[
-   {
-      "deviceId": "1000ab23cd",
-      "label": "Bathroom Motion Sensor",
-      "lowBattThreshold": 15,
-      "offset": 0,
-      "humidityOffset": 0,
-      "hideLongDouble": true,
-      "scaleBattery": false,
-      "sensorTimeDifference": 60,
-      "overrideLogging": "disable"
-   }
-]
-```
-
-</td>
+<td>See [[Sensor Devices]] for a further explanation about this option and configuration examples.</td>
 </tr>
 <tr>
 <td><code>rfDevices</code></td>
