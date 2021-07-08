@@ -66,7 +66,7 @@ Another example with a sensor which should be hidden in HomeKit:
 "singleDevices": [
    {
       "deviceId": "10009553c8",
-      "type": "garage",
+      "showAs": "garage",
       "operationTime": 75,
       "sensorId": "10009553c9",
       "hideSensor": true
@@ -80,7 +80,7 @@ A more complex example with a custom IP address for the device, a sensor, and a 
 "singleDevices": [
    {
       "deviceId": "10009553c8",
-      "type": "garage",
+      "showAs": "garage",
       "operationTime": 75,
       "sensorId": "10009553c9",
       "obstructId": "10009553c0",
