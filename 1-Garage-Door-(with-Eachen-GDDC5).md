@@ -2,7 +2,7 @@ This plugin can expose Eachen GD-DC5 devices to HomeKit for garage door function
 
 This simulation can be setup via the Homebridge/HOOBS UI, using the 'Single Channel Devices' section and setting the device model to Èachen GD-DC5'.
 
-Or if you prefer to edit the configuration directly, set the 'deviceId` and choose the `deviceModel` option to `"gddc5"`. For example:
+Or if you prefer to edit the configuration directly, set the `deviceId` and choose the `deviceModel` option to `"gddc5"`. For example:
 
 ```json
 "singleDevices": [
