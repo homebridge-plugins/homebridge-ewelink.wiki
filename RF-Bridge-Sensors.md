@@ -80,9 +80,9 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     </tr>
     <tr>
     <td><code>overrideLogging</code></td>
-    <td align="center"><code>"default"</code></td>
+    <td align="center"><code>string</code></td>
     <td align="center">No</td>
-    <td align="center"><code>false</code></td>
+    <td align="center"><code>“default”</code></td>
     <td align="center"></td>
     <td>Override global logging setting for this device. Can be <code>"default"</code> (follows global setting), <code>"standard"</code> for standard logging, <code>"debug"</code> for debug logging or <code>"disable"</code> to disable accessory logging</td>
     </tr>
