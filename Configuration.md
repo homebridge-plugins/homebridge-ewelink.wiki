@@ -113,38 +113,7 @@ For further guidance, please refer to [[Connection Methods]].
 <td><code>thDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>
-
-An array of objects to define custom options for your thermostat and TH10/16 devices.
-* `deviceId` - eWeLink Device ID
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `hideSwitch` - If <code>true</code>, this accessory will hide the TH10/16 switch from HomeKit
-* `minTarget` - Minimum target temperature for TH10/16 thermostat simulation to show in HomeKit apps. Must be <code>0</code> or more
-* `maxTarget` - Maximum target temperature for TH10/16 thermostat simulation to show in HomeKit apps. Must be<code>1</code> or more, and greater than the minimum value set above
-* `offset` - You can offset the temperature that the sensor reads. An offset of <code>2</code> means 2 degrees will be added to the recorded temperature. Can be positive or negative and can include a decimal point '.'
-* `humidityOffset` - You can offset the humidity that the sensor reads. An offset of <code>2</code> means 2% will be added to the recorded relative humidity. Can be positive or negative
-* `ipAddress` - You can manually set the IP address for this Sonoff TH10/16 if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
-
-Example:
-
-```json
-[
-   {
-      "deviceId": "1000ab23cd",
-      "label": "Fish Tank Sensor",
-      "hideSwitch": false,
-      "offset": -2.5,
-      "humidityOffset": 0,
-      "minTarget": 5,
-      "maxTarget": 40,
-      "ipAddress": "196.168.4.10",
-      "overrideLogging": "default"
-   }
-]
-```
-
-</td>
+<td>See [[Thermostat Devices]] for a further explanation about this option and configuration examples.</td>
 </tr>
 <tr>
 <td><code>fanDevices</code></td>
