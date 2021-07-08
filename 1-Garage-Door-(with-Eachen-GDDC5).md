@@ -1,6 +1,6 @@
 This plugin can expose Eachen GD-DC5 devices to HomeKit for garage door functionality. It is important to have the Eachen's magnetic sensor mounted, as HomeKit's Door OPEN/CLOSED status is based off the true state of this sensor.
 
-This simulation can be setup via the Homebridge/HOOBS UI, using the 'Single Channel Devices' section and setting the device model to 'Eachen GD-DC5'.
+This simulation can be setup via the Homebridge/HOOBS UI, using the 'Single Channel Devices' section and setting the 'Device Model' to 'Eachen GD-DC5'.
 
 Or if you prefer to edit the configuration directly, set the `deviceId` and choose the `deviceModel` option to `"gddc5"`. For example:
 
