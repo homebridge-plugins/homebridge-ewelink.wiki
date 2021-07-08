@@ -101,34 +101,7 @@ For further guidance, please refer to [[Connection Methods]].
 <td><code>multiDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>
-
-An array of objects to define custom options for your multi-channel switch, outlet and light switch devices.
-* `deviceId` - eWeLink Device ID
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `showAs`
-* `inUsePowerThreshold` - Applies to DUALR3 devices. HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number. Must be `0` or more
-* `hideChannels` - A comma separated list of channels to hide for this device. For example `"0"` or `"0,1,2"`
-* `ipAddress` - You can manually set the IP address for this device if it cannot be discovered by the plugin
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
-
-Example:
-
-```json
-[
-   {
-      "deviceId": "1000ab23cd",
-      "label": "Front Lights",
-      "showAs": "default",
-      "inUsePowerThreshold": 0,
-      "hideChannels": "2,3",
-      "ipAddress": "192.168.4.10",
-      "overrideLogging": "standard"
-   }
-]
-```
-
-</td>
+<td>See [[Multi Channel Devices]] for a further explanation about this option and configuration examples.</td>
 </tr>
 <tr>
 <td><code>lightDevices</code></td>
