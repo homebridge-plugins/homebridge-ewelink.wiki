@@ -7,8 +7,6 @@
 
 **Features**
 * [[Supported Devices]]
-* [[Multi Channel Devices]]
-* [[RF Bridge Sensors]]
 * [[Accessory Simulations]]
 * [[Connection Methods]]
 * [[Internal API]]
