@@ -97,8 +97,7 @@ Has no effect if `deviceModel` is `"gddc5"`.
 
 Only has effect when `deviceModel` is `"pow"` or `"iw"` and `showAs` is `"outlet"`.
 
-HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number
-
+HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number.
 
 </td>
 </tr>
