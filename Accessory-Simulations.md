@@ -11,11 +11,11 @@ When setting up a new simulation, the plugin should remove any old switch servic
 * [[1 Garage Door (with single channel device)]]
 * [[1 Garage Door (with multi channel device)]]
 * [[1 Garage Door (with Eachen GDDC5)]]
-* [[2 Garage Doors (with multi channel device)]] (needs updating for plugin v7)
-* [[4 Garage Doors (with multi channel device)]] (needs updating for plugin v7)
-* [[1 Window Blind (with multi channel device)]] (needs updating for plugin v7)
-* [[1 Door (with multi channel device)]] (needs updating for plugin v7)
-* [[1 Window (with multi channel device)]] (needs updating for plugin v7)
+* [[2 Garage Doors (with multi channel device)]]
+* [[4 Garage Doors (with multi channel device)]]
+* [[1 Window Blind (with multi channel device)]]
+* [[1 Door (with multi channel device)]]
+* [[1 Window (with multi channel device)]]
 * [[1 Heater (with Sonoff TH10 or TH16)]] (needs updating for plugin v7)
 * [[1 Cooler (with Sonoff TH10 or TH16)]] (needs updating for plugin v7)
 * [[1 Humidifier (with Sonoff TH10 or TH16)]] (needs updating for plugin v7)
