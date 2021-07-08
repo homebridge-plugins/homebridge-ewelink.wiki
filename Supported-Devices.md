@@ -270,7 +270,7 @@
 <td>Sonoff DW2-WiFi</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff TH10/TH16/R2</td>
@@ -386,25 +386,25 @@
 <td>Sonoff SNZB-01 Button</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SNZB-02 Temp/Humidity Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SNZB-03 Motion Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SNZB-04 Door/Window Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Zigbee Single Switch</td>
@@ -434,7 +434,7 @@
 <td>Zigbee Leak Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
