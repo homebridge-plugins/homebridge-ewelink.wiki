@@ -43,6 +43,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     <td align="center"><code>string</code></td>
     <td align="center">Yes</td>
     <td align="center"><code>""</code></td>
+    <td align="center"></td>
     <td>Device ID of the sensor (13/14 digits normally in the format <code>"1000ab23cdSW2"</code>).</td>
     </tr>
     <tr>
