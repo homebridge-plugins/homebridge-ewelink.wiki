@@ -13,7 +13,7 @@ Add the following to your configuration file in the appropriate place. The follo
 }
 ```
 
-* ⚠️ The `"platform": "eWeLink"` line **must not** be changed.
+* ⚠️ The `"platform": "eWeLink"` line **must not** be changed
 * It is recommended to use your main eWeLink account for the plugin (not a shared account)
 * You can optionally use a `base64`-encoded version of your password
 * See [[Connection Methods]] for the exception when your eWeLink credentials can be removed from the configuration in LAN mode
