@@ -33,11 +33,16 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 
 Set the model for this device.
 
-* `"dual_dualr2"` - Sonoff DUAL/R2
-* `"dualr3_switch"` - Sonoff DUALR3 (Switch Mode)
-* `"dualr3_motor"` - Sonoff DUALR3 (Motor Mode)
-* `"4ch"` - Sonoff 4CH/PRO/R2/R3
-* `"t"` - Sonoff T1/T2/T3/TX-2C/3C/4C
+* `"d1"` - Sonoff D1/R2
+* `"b1"` - Sonoff B1/R2
+* `"l1"` - Sonoff L1/Lite
+* `"bulbB02BA60"` - Sonoff B02-B-A60
+* `"bulbB05BA60"` - Sonoff B05-B-A60
+* `"bulbB02FA60"` - Sonoff B02-F-A60
+* `"bulbB02FST64"` - Sonoff B02-F-ST64
+* `"king"` - KingArt KING-M4
+* `"zl_d"` - Zigbee Light (Dimmer)
+* `"zl_dc"` - Zigbee Light (Dimmer + CCT)
 
 </td>
 </tr>
@@ -50,181 +55,34 @@ Set the model for this device.
 <td>This setting has no effect except to help identify this device.</td>
 </tr>
 <tr>
-<td><code>showAs</code></td>
-<td align="center"><code>str</code></td>
+<td><code>brightnessStep</code></td>
+<td align="center"><code>int</code></td>
 <td align="center">No</td>
-<td align="center"><code>"default"</code></td>
-<td align="center"></td>
+<td align="center"><code>1</code></td>
+<td align="center"><code>1</code></td>
 <td>
 
-Expose this device as a different HomeKit accessory type.
+Only has effect if `deviceModel` is **not** `"b1"`.
 
-* `"default"` - Switches (Default)
-* `"outlet"` - Outlets
-* `"purifier"` - 1 Air Purifier
-* `"door"` - 1 Door
-* `"doorbell"` - 1 Doorbell
-* `"garage"` - 1 Garage Door
-* `"garage_two"` - 2 Garage Doors
-* `"garage_four"` - 4 Garage Doors
-* `"valve"` - 1 Irrigation Valve
-* `"valve_two"` - 2 Irrigation Valves
-* `"valve_four"` - 4 Irrigation Valves
-* `"lock"` - 1 Lock
-* `"p_button"` - 1 Programmable Button
-* `"sensor"` - 1 Sensor
-* `"switch_valve"` - 1 Switch & 1 Valve
-* `"tap"` - 1 Tap/Faucet
-* `"tap_two"` - 2 Taps/Faucets
-* `"window"` - 1 Window
-* `"blind"` - 1 Window Blind/Covering
+A minimum step for the brightness slider in the Home app.
 
 </td>
 </tr>
 <tr>
-<td><code>showAsMotor</code></td>
-<td align="center"><code>str</code></td>
-<td align="center">No</td>
-<td align="center"><code>"blind"</code></td>
-<td align="center"></td>
-<td>
-
-Only has effect if `deviceMode` is `"dualr3_motor"`.
-
-The accessory type to show in HomeKit:
-
-* `"blind"` - Window Blind/Covering (default)
-* `"door"` - Door
-* `"window"` - Window
-
-</td>
-</tr>
-<tr>
-<td><code>hideChannels</code></td>
-<td align="center"><code>str</code></td>
-<td align="center">No</td>
-<td align="center"><code>""</code></td>
-<td align="center"></td>
-<td>
-
-Only has effect when `deviceModel` is **not** `"dualr3_motor"` and `showAs` is `"default"` or `"outlet"`.
-
-A comma separated list of channels to hide for this device. For example `"0"` or `"0,1,2"`.
-
-</td>
-</tr>
-<tr>
-<td><code>inUsePowerThreshold</code></td>
+<td><code>adaptiveLightingShift</code></td>
 <td align="center"><code>int</code></td>
 <td align="center">No</td>
 <td align="center"><code>0</code></td>
-<td align="center"><code>0</code></td>
+<td align="center"><code>-1</code></td>
 <td>
 
-Only has effect when `deviceModel` is `"dualr3_switch"` and `showAs` is `"outlet"`.
+Only has effect if `deviceModel` is `"l1"`, `"bulbB02BA60"`, `"bulbB05BA60"`, `"bulbB02FA60"`, `"bulbB02FST64"` or `"zl_dc"`.
 
-HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number.
+The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to `-1` to remove Adaptive Lighting feature.
 
 </td>
 </tr>
 <tr>
-<td><code>sensorType</code></td>
-<td align="center"><code>str</code></td>
-<td align="center">No</td>
-<td align="center"><code>"motion"</code></td>
-<td align="center"></td>
-<td>
-
-The type of sensor to show in HomeKit if `showAs` is `"sensor"`.
-
-* `"motion"` - Motion Sensor (Default)
-* `"smoke"` - Smoke/Fire Sensor
-* `"water"` - Water/Leak Sensor
-* `"co"` - Carbon Monoxide Sensor
-* `"co2"` - Carbon Dioxide Sensor
-* `"occupancy"` - Occupancy Sensor
-* `"contact"` - Contact Sensor
-
-</td>
-</tr>
-<tr>
-<td><code>operationTime</code></td>
-<td align="center"><code>int</code></td>
-<td align="center">See <sup>2</sup></td>
-<td align="center"><code>100</code></td>
-<td align="center"><code>20</code></td>
-<td>
-
-<sup>2</sup> Required if `showAs` is `"garage"`, `"garage_two"`, `"garage_four"`, `"blind"`, `"door"`, `"window"` or `"lock"`.
-
-* Blind - the time to open/close the blind
-* Garage Door - the time to open/close the door
-* Door - the time to open/close the door
-* Window - the time to open/close the window
-* Lock - the time to show as unlocked
-
-This setting is in deciseconds - count the time in seconds and multiply by 10, for example `75` for 7.5 seconds.
-
-</td>
-</tr>
-<tr>
-<td><code>operationTimeDown</code></td>
-<td align="center"><code>int</code></td>
-<td align="center">No</td>
-<td align="center"><code>-</code></td>
-<td align="center"><code>20</code></td>
-<td>
-
-Only has effect if `showAs` is `"garage"`, `"garage_two"`, `"garage_four"`, `"blind"`, `"door"`, or `"window"`.
-
-If your device has a different operation time for up and down, use this setting to specify the operation time DOWN (in deciseconds) and the other setting to specify the operation time UP.
-
-This setting is in deciseconds - count the time in seconds and multiply by 10, for example `75` for 7.5 seconds.
-
-</td>
-</tr>
-<tr>
-<td><code>sensorId</code></td>
-<td align="center"><code>str</code></td>
-<td align="center">No</td>
-<td align="center"><code>""</code></td>
-<td align="center"></td>
-<td>
-
-Only has effect if `showAs` is `"garage"`.
-
-Enter the 10 digit eWeLink Device ID for a DW2 or Zigbee contact sensor that can be used to determine the current state of the garage door.
-
-</td>
-</tr>
-<tr>
-<td><code>hideSensor</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center">No</td>
-<td align="center"><code>false</code></td>
-<td align="center"></td>
-<td>
-
-Only has effect if `showAs` is `"garage"`.
-
-Hide the contact sensor (defined above in `sensorId`) from showing in HomeKit.
-
-</td>
-</tr>
-<tr>
-<td><code>obstructId</code></td>
-<td align="center"><code>str</code></td>
-<td align="center">No</td>
-<td align="center"><code>""</code></td>
-<td align="center"></td>
-<td>
-
-Only has effect if `showAs` is `"garage"`.
-
-An optional switch that will trigger the Obstruction Detected feature depending on its value.
-
-</td>
-</tr>
 <tr>
 <td><code>ipAddress</code></td>
 <td align="center"><code>str</code></td>
@@ -232,6 +90,8 @@ An optional switch that will trigger the Obstruction Detected feature depending 
 <td align="center"><code>""</code></td>
 <td align="center"></td>
 <td>
+
+Only has effect if `deviceModel` is `"d1"`.
 
 You can manually set the IP address for this device if it cannot be discovered by the plugin.
 
@@ -258,13 +118,13 @@ Override global logging setting for this device.
 
 ### Examples
 
-An example to set a custom IP and no disabling all accessory logging for a Sonoff 4CHPROR3.
+An example to set a custom IP and no disabling all accessory logging for a Sonoff D1.
 
 ```json
 "singleDevices": [
    {
       "deviceId": "10009553c8",
-      "deviceModel": "4ch",
+      "deviceModel": "d1",
       "ipAddress": "192.168.1.13",
       "overrideLogging": "disable"
       
@@ -272,14 +132,15 @@ An example to set a custom IP and no disabling all accessory logging for a Sonof
 ]
 ```
 
-An example for a DUALR3 in switch mode to set the `OutletInUse` state to true only when the when power is over 10W
+An example for a generic Zigbee Light (Dimmer + CCT) (connected to Sonoff Zigbee Hub), setting a brightness step to 10% and disabling adaptive lighting feature.
 
 ```json
 "singleDevices": [
    {
       "deviceId": "10009553c8",
-      "deviceModel": "dualr3_switch",
-      "inUsePowerThreshold": 10
+      "deviceModel": "zl_dc",
+      "adaptiveLightingShift": -1,
+      "brightnessStep": 10
    }
 ]
 ```
