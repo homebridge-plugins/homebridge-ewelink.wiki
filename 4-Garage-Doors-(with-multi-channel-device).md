@@ -1,4 +1,4 @@
-This simulation can be setup via the Homebridge/HOOBS UI, adding an entry in the 'Multi Channel Devices' section and setting the Device ID and the 'Show As' to '1 Garage Door'.
+This simulation can be setup via the Homebridge/HOOBS UI, adding an entry in the 'Multi Channel Devices' section and setting the Device ID and the 'Show As' to '4 Garage Doors'.
 
 Or if you prefer to edit the configuration directly, set the `deviceId` and choose the `showAs` option to `"garage_four"`. For example:
 
