@@ -93,49 +93,97 @@ For further guidance, please refer to [[Connection Methods]].
 <td><code>singleDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>See [[Single Channel Devices]] for a further explanation about this option and configuration examples.</td>
+<td>
+
+Optional configuration for single-channel switch, outlet and light switch devices.
+
+See [[Single Channel Devices]] for a further explanation about this option and configuration examples.
+
+</td>
 </tr>
 <tr>
 <td><code>multiDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>See [[Multi Channel Devices]] for a further explanation about this option and configuration examples.</td>
+<td>
+
+Optional configuration for multi-channel switch, outlet and light switch devices.
+
+See [[Multi Channel Devices]] for a further explanation about this option and configuration examples.
+
+</td>
 </tr>
 <tr>
 <td><code>lightDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>See [[Light Devices]] for a further explanation about this option and configuration examples.</td>
+<td>
+
+Optional configuration for dimmer, bulb and LED strip devices.
+
+See [[Light Devices]] for a further explanation about this option and configuration examples.
+
+</td>
 </tr>
 <tr>
 <td><code>thDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>See [[Thermostat Devices]] for a further explanation about this option and configuration examples.</td>
+<td>
+
+Optional configuration for thermostat and TH10/16 devices.
+
+See [[Thermostat Devices]] for a further explanation about this option and configuration examples.
+
+</td>
 </tr>
 <tr>
 <td><code>fanDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>See [[Fan Devices]] for a further explanation about this option and configuration examples.</td>
+<td>
+
+Optional configuration for iFan devices.
+
+See [[Fan Devices]] for a further explanation about this option and configuration examples.
+
+</td>
 </tr>
 <tr>
 <td><code>sensorDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>See [[Sensor Devices]] for a further explanation about this option and configuration examples.</td>
+<td>
+
+Optional configuration for DW2 and Zigbee sensor devices.
+
+See [[Sensor Devices]] for a further explanation about this option and configuration examples.
+
+</td>
 </tr>
 <tr>
 <td><code>rfDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>See [[RF Devices]] for a further explanation about this option and configuration examples.</td>
+<td>
+
+Optional configuration for RF Bridge devices.
+
+See [[RF Devices]] for a further explanation about this option and configuration examples.
+
+</td>
 </tr>
 <tr>
 <td><code>bridgeSensors</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>See [[RF Bridge Sensors]] for a further explanation about this option and configuration examples.</td>
+<td>
+
+Optional configuration for RF Bridge subdevices.
+
+See [[RF Bridge Sensors]] for a further explanation about this option and configuration examples.
+
+</td>
 </tr>
 <tr>
 <td><code>ignoredDevices</code></td>
