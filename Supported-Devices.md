@@ -240,7 +240,7 @@
 <td>Sonoff RF Bridge</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>rfDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>rfDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/RF-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff DW1</td>
