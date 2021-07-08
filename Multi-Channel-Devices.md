@@ -19,6 +19,8 @@ An extra accessory will also be added to Homebridge which acts as an "All On/Off
 
 It is possible to hide both the "All On/Off" accessory and any other channel accessory from Homebridge. You can do this using the `hideChannels` option. If you hide any channel using the above method then it will not be available to be used in any HomeKit automation.
 
+### Configuration
+
 The easiest way to customise these devices is via the Homebridge/HOOBS UI. However, if you prefer to edit your Homebridge config file manually then here is a list of the options and and examples:
 
 <table>
