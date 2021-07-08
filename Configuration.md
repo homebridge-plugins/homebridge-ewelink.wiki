@@ -1,6 +1,6 @@
 ⚠️ It is recommended (and easier) to use the Homebridge/HOOBS UI plugin settings screen to configure the plugin
 
-> If you are using v6.8.0 or below, please see [[Configuration (v6)]]
+> If you are using v6.8.0 or below, see [[Configuration (v6)]]
 
 ## Required Settings
 Add the following to your configuration file in the appropriate place. The following are the basic required fields.
@@ -39,7 +39,7 @@ This setting defines how the plugin communicates with your devices. Options are:
 * <code>"wan"</code> to just use Cloud mode
 * <code>"lan"</code> to just use LAN mode
 
-For further guidance, please refer to [[Connection Methods]].
+For further guidance, see [[Connection Methods]].
 </td>
 </tr>
 <tr>
