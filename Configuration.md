@@ -97,7 +97,7 @@ For further guidance, please refer to [[Connection Methods]]
 <td><code>singleDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>See [[Single Devices]] for a further explanation about this option and configuration examples</td>
+<td>See [[Single Channel Devices]] for a further explanation about this option and configuration examples</td>
 </tr>
 <tr>
 <td><code>multiDevices</code></td>
