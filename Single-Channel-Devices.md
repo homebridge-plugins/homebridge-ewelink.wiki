@@ -2,7 +2,7 @@ Use the 'Single Channel Devices' (`singleDevices[]`) configuration section to cu
 
 See [[Supported Devices]] to see which devices can be customised using this section.
 
-The easiest way to customise these devices is via the Homebridge/HOOBS UI. However, if you prefer to edit your Homebridge config file manually then here is a list of the options and and an example:
+The easiest way to customise these devices is via the Homebridge/HOOBS UI. However, if you prefer to edit your Homebridge config file manually then here is a list of the options and and examples:
 
 <table>
 <thead>
