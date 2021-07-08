@@ -2,6 +2,14 @@ Use the 'Single Channel Devices' (`singleDevices[]`) configuration section to cu
 
 See [[Supported Devices]] to see which devices can be customised using this section.
 
+By default, a device will appear in Homebridge as a single switch. You can use the Home app to change how this accessory appears:
+
+* a switch (by default)
+* a light (useful for devices like the T1-1C, TX-1C)
+* a fan (useful for an outlet connected to a fan)
+
+### Configuration
+
 The easiest way to customise these devices is via the Homebridge/HOOBS UI. However, if you prefer to edit your Homebridge config file manually then here is a list of the options and and examples:
 
 <table>
