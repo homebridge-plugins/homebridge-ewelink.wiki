@@ -15,7 +15,7 @@ In a small number of circumstances, users based in Australia and New Zealand may
 To resolve:
 
 * Verify that you are using the correct username (email or phone number) that is associated with your eWeLink account
-* If you are receiving this error and you are based in Australia or New Zealand, please use the optional settings part of the plugin settings to set 'HTTP Host' to `us-apia.coolkit.cc` the 'Country Code' to e.g. `+61` or `+64`
+* If you are receiving this error and you are based in Australia or New Zealand, use the optional settings part of the plugin settings to set 'HTTP Host' to `us-apia.coolkit.cc` the 'Country Code' to e.g. `+61` or `+64`
 
 
 ## WS Timeout/Slow Error
