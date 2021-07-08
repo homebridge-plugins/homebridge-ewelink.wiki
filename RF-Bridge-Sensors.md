@@ -35,6 +35,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     <th>Type</th>
     <th>Required</th>
     <th>Default</th>
+    <th>Min</th>
     <th>Explanation</th>
     </thead>
     <tr>
@@ -49,6 +50,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     <td align="center"><code>string</code></td>
     <td align="center">No</td>
     <td align="center"><code>""</code></td>
+    <td align="center"></td>
     <td>This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration.</td>
     </tr>
     <tr>
@@ -56,6 +58,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     <td align="center"><code>string</code></td>
     <td align="center">No</td>
     <td align="center"><code>""</code></td>
+    <td align="center"></td>
     <td>Must be <code>"water"</code>, <code>"smoke"</code>, <code>"co"</code>, <code>"co2"</code>, <code>"contact"</code>, <code>"occupancy"</code>, <code>"p_button"</code>, <code>"doorbell"</code> or <code>"motion"</code> (default).</td>
     </tr>
     <tr>
@@ -63,20 +66,23 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     <td align="center"><code>integer</code></td>
     <td align="center">No</td>
     <td align="center"><code>60</code></td>
-    <td>The number of seconds which the sensor tile in the Home app will light up for if this sensor is activated. Must be <code>1</code> or more.</td>
+    <td align="center"><code>1</code></td>
+    <td>The number of seconds which the sensor tile in the Home app will light up for if this sensor is activated</td>
     </tr>
     <tr>
     <td><code>sensorTimeDifference</code></td>
     <td align="center"><code>integer</code></td>
     <td align="center">No</td>
     <td align="center"><code>60</code></td>
-    <td>An offset in seconds to ignore notifications if the delay between this sensor activating and the plugin receiving the notification is greater than this number. Must be <code>5</code> or more.</td>
+    <td align="center"><code>5</code></td>
+    <td>An offset in seconds to ignore notifications if the delay between this sensor activating and the plugin receiving the notification is greater than this number</td>
     </tr>
     <tr>
     <td><code>overrideLogging</code></td>
     <td align="center"><code>"default"</code></td>
     <td align="center">No</td>
     <td align="center"><code>false</code></td>
+    <td align="center"></td>
     <td>Override global logging setting for this device. Can be <code>"default"</code> (follows global setting), <code>"standard"</code> for standard logging, <code>"debug"</code> for debug logging or <code>"disable"</code> to disable accessory logging</td>
     </tr>
     </table>
