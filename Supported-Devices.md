@@ -276,13 +276,13 @@
 <td>Sonoff TH10/TH16/R2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SC</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -314,7 +314,7 @@
 <td>KKMOON HC-T010-EWF</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Configuration#optional-settings">➚</a></td>
+<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 
 <tr>
 <td colspan="4">
