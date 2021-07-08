@@ -171,7 +171,7 @@ Override global logging setting for this device.
 An example to set a custom IP, hide the switch and set a temperature offset of `5.5` for a Sonoff TH16:
 
 ```json
-"multiDevices": [
+"thDevices": [
    {
       "deviceId": "10009553c8",
       "deviceModel": "th",
