@@ -9,7 +9,7 @@ When setting up a new simulation, the plugin should remove any old switch servic
 ## Available Simulations
 
 * [[1 Garage Door (with single channel device)]]
-* [[1 Garage Door (with multi channel device)]] (needs updating for plugin v7)
+* [[1 Garage Door (with multi channel device)]]
 * [[1 Garage Door (with Eachen GDDC5)]]
 * [[2 Garage Doors (with multi channel device)]] (needs updating for plugin v7)
 * [[4 Garage Doors (with multi channel device)]] (needs updating for plugin v7)
