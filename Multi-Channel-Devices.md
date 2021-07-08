@@ -106,7 +106,7 @@ Expose this device as a different HomeKit accessory type.
 <td align="center"></td>
 <td>
 
-Only has effect if `deviceMode` is `"dualr3_motor"`.
+Only has effect if `deviceModel` is `"dualr3_motor"`.
 
 The accessory type to show in HomeKit:
 
