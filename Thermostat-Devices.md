@@ -16,12 +16,28 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 <th>Explanation</th>
 </thead>
 <tr>
+<td><code>label</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>""</code></td>
+<td align="center"></td>
+<td>This setting has no effect except to help identify this device.</td>
+</tr>
+<tr>
 <td><code>deviceId</code></td>
 <td align="center"><code>str</code></td>
 <td align="center">Yes</td>
 <td align="center"><code>""</code></td>
 <td align="center"></td>
 <td>eWeLink Device ID (10 characters e.g. <code>"10000abcde"</code>.</td>
+</tr>
+<tr>
+<td><code>ignoreDevice</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>If <code>true</code>, this accessory will be removed and ignored from HomeKit.</td>
 </tr>
 <tr>
 <td><code>deviceModel</code></td>
@@ -38,14 +54,6 @@ Set the model for this device.
 * `"hc"` - KKMOON HC-T010-EWF
 
 </td>
-</tr>
-<tr>
-<td><code>label</code></td>
-<td align="center"><code>str</code></td>
-<td align="center">No</td>
-<td align="center"><code>""</code></td>
-<td align="center"></td>
-<td>This setting has no effect except to help identify this device.</td>
 </tr>
 <tr>
 <td><code>showAs</code></td>
