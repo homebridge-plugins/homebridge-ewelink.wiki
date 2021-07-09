@@ -407,16 +407,16 @@
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
-<td>Zigbee Single Switch</td>
+<td>Zigbee Single Channel</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
-<td>Zigbee Multi Switch</td>
+<td>Zigbee Multi Channel</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">🔴</td>
-<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Zigbee Light (Dimmer)</td>
