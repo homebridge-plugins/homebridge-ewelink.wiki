@@ -55,6 +55,7 @@ Set the model for this device.
 * `"dualr3_motor"` - Sonoff DUALR3 (Motor Mode)
 * `"4ch"` - Sonoff 4CH/PRO/R2/R3
 * `"t"` - Sonoff T1/T2/T3/TX-2C/3C/4C
+* `"zb"` - Zigbee Multi Switch
 
 </td>
 </tr>
@@ -249,6 +250,8 @@ An optional switch that will trigger the Obstruction Detected feature depending 
 <td align="center"><code>""</code></td>
 <td align="center"></td>
 <td>
+
+Has no effect if `deviceModel` is `"zb"`.
 
 You can manually set the IP address for this device if it cannot be discovered by the plugin.
 
