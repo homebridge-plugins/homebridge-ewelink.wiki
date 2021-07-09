@@ -55,7 +55,7 @@ Set the model for this device.
 * `"dualr3_motor"` - Sonoff DUALR3 (Motor Mode)
 * `"4ch"` - Sonoff 4CH/PRO/R2/R3
 * `"t"` - Sonoff T1/T2/T3/TX-2C/3C/4C
-* `"zb"` - Zigbee Multi Switch
+* `"zb"` - Zigbee Multi Channel
 
 </td>
 </tr>
