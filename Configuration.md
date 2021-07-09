@@ -138,30 +138,4 @@ For further guidance, see [[Connection Methods]].
 <td align="center"><code>[]</code></td>
 <td>Optional configuration for RF Bridge subdevices.<br>See [[RF Bridge Sensors]] for a further explanation about this option and configuration examples.</td>
 </tr>
-<tr>
-<td><code>ignoredDevices</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
-
-An array of devices to ignore by eWeLink Device ID. For example:
-
-```json
-[
-   "10009553c8"
-]
-```
-
-or multiple devices
-
-```json
-[
-   "10009553c7",
-   "10009553c8",
-   "10009553c9"
-]
-```
-
-</td>
-</tr>
 </table>
