@@ -48,7 +48,7 @@ Set the model for this device.
 * `"slampher"` - Sonoff SLAMPHER/R2
 * `"gddc5"` - Eachen GD-DC5
 * `"king"` - KingArt KING-Q4
-* `"zb"` - Zigbee Single Switch (BASICZBR3/ZBMINI/S31ZB)
+* `"zb"` - Zigbee Single Channel (BASICZBR3/ZBMINI/S31ZB)
 
 <sup>1</sup> Required with Eachen GD-DC5 - set to `"gddc5"` to show accessory as a garage door.
 
