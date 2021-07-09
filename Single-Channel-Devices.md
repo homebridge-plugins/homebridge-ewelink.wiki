@@ -162,9 +162,9 @@ This setting is in deciseconds - count the time in seconds and multiply by 10, f
 <td align="center"></td>
 <td>
 
-Only has effect if `showAs` is `"garage"`.
+Only has effect if `showAs` is `"garage"` or `"lock"`.
 
-Enter the 10 digit eWeLink Device ID for a DW2 or Zigbee contact sensor that can be used to determine the current state of the garage door.
+Enter the 10 digit eWeLink Device ID for a DW2 or Zigbee contact sensor that can be used to determine the current state of the garage door or lock.
 
 </td>
 </tr>
@@ -176,7 +176,7 @@ Enter the 10 digit eWeLink Device ID for a DW2 or Zigbee contact sensor that can
 <td align="center"></td>
 <td>
 
-Only has effect if `showAs` is `"garage"`.
+Only has effect if `showAs` is `"garage"` or `"lock"`.
 
 Hide the contact sensor (defined above in `sensorId`) from showing in HomeKit.
 
