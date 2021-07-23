@@ -27,16 +27,10 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff POW/R2</td>
+<td>Sonoff POW/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
-</tr>
-<tr>
-<td>Sonoff POWR3</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
-<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
 </tr>
 <tr>
 <td>Sonoff MINI/R2</td>
