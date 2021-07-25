@@ -21,13 +21,13 @@ If Homebridge is installed using Docker use the following commands.
 To install the beta version:
 
 ```bash
-docker exec <container-name> npm install --unsafe-perm homebridge-ewelink@beta
+docker exec <container-name> npm install homebridge-ewelink@beta
 ```
 
 To revert back to the latest stable version:
 
 ```bash
-docker exec <container-name> npm install --unsafe-perm homebridge-ewelink@latest
+docker exec <container-name> npm install homebridge-ewelink@latest
 ```
 
 ### Homebridge (CLI)
