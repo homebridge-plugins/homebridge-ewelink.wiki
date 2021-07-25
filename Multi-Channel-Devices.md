@@ -121,6 +121,7 @@ The accessory type to show in HomeKit:
 
 * `"blind"` - Window Blind/Covering (default)
 * `"door"` - Door
+* `"garage"` - Garage Door
 * `"window"` - Window
 
 </td>
