@@ -371,6 +371,12 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff S26R2ZB</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
+</tr>
+<tr>
 <td>Sonoff S31ZB</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
