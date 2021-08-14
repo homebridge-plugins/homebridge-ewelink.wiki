@@ -110,6 +110,20 @@ HomeKit will set the 'In Use' status of outlet devices to true when the wattage 
 </td>
 </tr>
 <tr>
+<td><code>isInched</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"><code>0</code></td>
+<td>
+
+Only has effect when `showAs` is `"default"` or `"outlet"`.
+
+If <code>true</code>, the plugin will show the on/off status based on inching mode.
+
+</td>
+</tr>
+<tr>
 <td><code>sensorType</code></td>
 <td align="center"><code>str</code></td>
 <td align="center">No</td>
