@@ -114,7 +114,7 @@ HomeKit will set the 'In Use' status of outlet devices to true when the wattage 
 <td align="center"><code>bool</code></td>
 <td align="center">No</td>
 <td align="center"><code>false</code></td>
-<td align="center"><code>0</code></td>
+<td align="center"></td>
 <td>
 
 Only has effect when `showAs` is `"default"` or `"outlet"`.
