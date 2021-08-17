@@ -49,9 +49,7 @@ Devices are unable to "alert" Homebridge via LAN mode if they go offline - becau
 
 For a list of devices that support LAN control, see [[Supported Devices]].
 
-## LAN Mode (without eWeLink credentials)
-
-This connection method will be available from v7.0.0 of the plugin. 
+## LAN Mode (without eWeLink credentials) 
 
 With your eWeLink credentials, the plugin obtains a device list from your account. This includes retrieving a 'device key' per device which is used to encrypt and decrypt LAN messages sent across your local network to and from your LAN devices. For this reason, it is necessary to configure your eWeLink credentials at least once in the plugin. The plugin will store a 'cache' version of your devices in the Homebridge storage directory.
 
