@@ -43,7 +43,7 @@
 <td>Sonoff MINIR3</td>
 <td align="center">⁉️</td>
 <td align="center">⁉️</td>
-<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
+<td align="center"></td>
 </tr>
 <tr>
 <td>Sonoff RF/R2/R3</td>
@@ -99,7 +99,7 @@
 <td>Sonoff L2</td>
 <td align="center">⁉️</td>
 <td align="center">⁉️</td>
-<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
+<td align="center"></td>
 </tr>
 <tr>
 <td>Sonoff B02-F-A60</td>
@@ -197,7 +197,7 @@
 <td>Sonoff S26R2</td>
 <td align="center">⁉️</td>
 <td align="center">⁉️</td>
-<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
+<td align="center"></td>
 </tr>
 <tr>
 <td>Sonoff S31/Lite</td>
@@ -227,7 +227,7 @@
 <td>Sonoff Micro-CFH</td>
 <td align="center">⁉️</td>
 <td align="center">⁉️</td>
-<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
+<td align="center"></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -301,7 +301,7 @@
 <td>Sonoff iFan04-L</td>
 <td align="center">⁉️</td>
 <td align="center">⁉️</td>
-<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
+<td align="center"></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -386,7 +386,7 @@
 <td>Sonoff S26R2ZB</td>
 <td align="center">⁉️</td>
 <td align="center">🔴</td>
-<td align="center">pending - see <a href="https://github.com/bwp91/homebridge-ewelink/issues/271">issue #217</a></td>
+<td align="center"></td>
 </tr>
 <tr>
 <td>Sonoff S31ZB</td>
