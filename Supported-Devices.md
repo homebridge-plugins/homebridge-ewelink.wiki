@@ -225,8 +225,8 @@
 </tr>
 <tr>
 <td>Sonoff Micro-CFH</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center"></td>
 </tr>
 <tr>
