@@ -90,16 +90,10 @@
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff L1</td>
+<td>Sonoff L1/L2/Lite</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
-</tr>
-<tr>
-<td>Sonoff L2</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
-<td align="center"></td>
 </tr>
 <tr>
 <td>Sonoff B02-F-A60</td>
