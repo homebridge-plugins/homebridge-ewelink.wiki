@@ -186,7 +186,7 @@ An example to add a temperature offset of `6.5` and a humidity offset of `-3` fo
       "deviceId": "a0009553c8",
       "deviceModel": "snzb02",
       "offset": 6.5,
-      "humidityOffset: -3
+      "humidityOffset": -3
    }
 ]
 ```
