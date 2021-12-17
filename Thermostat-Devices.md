@@ -50,6 +50,7 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 Set the model for this device.
 
 * `"th"` - Sonoff TH10/16
+* `"panel"` - Sonoff NSPanel
 * `"sc"` - Sonoff SC
 * `"hc"` - KKMOON HC-T010-EWF
 
