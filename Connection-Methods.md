@@ -8,18 +8,18 @@ This initial connection to the eWeLink server is necessary regardless of your pl
 
 You can use the `mode` setting to allow and restrict which connection methods the plugin should use:
 
-* `auto`
+* Hybrid (`"auto"`)
 
   * LAN control for supported devices will be attempted and will revert to the web socket upon failure
   * Devices that don't support LAN mode will automatically use the web socket
   * This setting is the default and is recommended for most users
 
-* `wan`
+* Cloud-Only (`"wan"`)
 
   * The plugin will only use the web socket to control your devices
   * This setting can be useful if you find LAN updates are slow and failing, and in some cases the web socket can be faster than LAN control
   
-* `lan`
+* LAN-Only (`"lan"`)
 
   * The plugin will only communicate to supported devices via LAN
   * Devices that don't support LAN control will be removed from Homebridge
