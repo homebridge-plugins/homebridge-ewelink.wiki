@@ -10,7 +10,7 @@
 <thead>
 <th>Device</th>
 <th>Cloud Support</th>
-<th>LAN Support</th>
+<th>Local Support</th>
 <th>Notes</th>
 </thead>
 <tr>
