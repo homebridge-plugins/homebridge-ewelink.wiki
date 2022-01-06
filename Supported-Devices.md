@@ -455,6 +455,12 @@
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Zigbee Smoke Sensor</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
+</tr>
+<tr>
 <td colspan="4">
 
 ## Cameras
