@@ -49,7 +49,7 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 
 Set the model for this device.
 
-* `"ifan"` - Sonoff iFan/02/03
+* `"ifan"` - Sonoff iFan/02/03/04
 
 </td>
 </tr>
