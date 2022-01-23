@@ -194,13 +194,7 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff S26</td>
-<td align="center">🟢</td>
-<td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
-</tr>
-<tr>
-<td>Sonoff S26R2</td>
+<td>Sonoff S26/R2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
@@ -292,16 +286,10 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff iFan/02/03</td>
+<td>Sonoff iFan/02/03/04</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>fanDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Fan-Devices">➚</a></td>
-</tr>
-<tr>
-<td>Sonoff iFan04-L</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
-<td align="center"></td>
 </tr>
 <tr>
 <td colspan="4">
