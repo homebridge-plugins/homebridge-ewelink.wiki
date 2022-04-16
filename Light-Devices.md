@@ -85,7 +85,7 @@ A minimum step for the brightness slider in the Home app.
 <td align="center"><code>-1</code></td>
 <td>
 
-Only has effect if `deviceModel` is `"l1"`, `"bulbB02BA60"`, `"bulbB05BA60"`, `"bulbB02FA60"`, `"bulbB02FST64"` or `"zl_dc"`.
+Only has effect if `deviceModel` is `"l1"`, `"bulbB02BA60"`, `"bulbB05BA60"`, `"bulbB02FA60"`, `"bulbB02FST64"`, `"bulbB05BLA19"` or `"zl_dc"`.
 
 The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to `-1` to remove Adaptive Lighting feature.
 
@@ -100,7 +100,7 @@ The mired for each Adaptive Lighting update will be increased by this value, mak
 <td align="center"></td>
 <td>
 
-Only has effect if `deviceModel` is `"d1"`.
+Only has effect if `deviceModel` is `"d1"` or `"bulbB05BLA19"`.
 
 You can manually set the IP address for this device if it cannot be discovered by the plugin.
 
