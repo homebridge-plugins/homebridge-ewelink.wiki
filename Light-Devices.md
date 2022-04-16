@@ -53,9 +53,10 @@ Set the model for this device.
 * `"b1"` - Sonoff B1/R2
 * `"l1"` - Sonoff L1/Lite
 * `"bulbB02BA60"` - Sonoff B02-B-A60
-* `"bulbB05BA60"` - Sonoff B05-B-A60
 * `"bulbB02FA60"` - Sonoff B02-F-A60
 * `"bulbB02FST64"` - Sonoff B02-F-ST64
+* `"bulbB05BA60"` - Sonoff B05-B-A60
+* `"bulbB05BLA19"` - Sonoff B05-BL-A19
 * `"king"` - KingArt KING-M4
 * `"zl_d"` - Zigbee Light (Dimmer)
 * `"zl_dc"` - Zigbee Light (Dimmer + CCT)
