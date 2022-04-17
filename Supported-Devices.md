@@ -42,7 +42,7 @@
 <tr>
 <td>Sonoff MINIR3</td>
 <td align="center">🟢</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
 <td align="center"></td>
 </tr>
 <tr>
