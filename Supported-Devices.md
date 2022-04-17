@@ -43,7 +43,7 @@
 <td>Sonoff MINIR3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center"></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff RF/R2/R3</td>
