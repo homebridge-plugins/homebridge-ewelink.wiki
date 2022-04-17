@@ -33,14 +33,7 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff MINI/R2</td>
-<td align="center">🟢</td>
-<td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
-</tr>
-
-<tr>
-<td>Sonoff MINIR3</td>
+<td>Sonoff MINI/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
@@ -284,6 +277,14 @@
 <td align="center">🔴</td>
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 </tr>
+
+<tr>
+<td>Sonoff S-Mate</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+
 <tr>
 <td colspan="4">
 
