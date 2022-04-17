@@ -41,7 +41,7 @@
 
 <tr>
 <td>Sonoff MINIR3</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
 <td align="center">⁉️</td>
 <td align="center"></td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td>Sonoff B05-BL-A19</td>
 <td align="center">🟢</td>
-<td align="center">🟠</td>
+<td align="center">🟢</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
