@@ -27,7 +27,7 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff POW/R2/R3</td>
+<td>Sonoff POW/R2/R3/R316/R316D/R320D</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
@@ -83,7 +83,7 @@
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff L1/L2/Lite</td>
+<td>Sonoff L1/L2/Lite/L3</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
@@ -260,7 +260,7 @@
 <td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/RF-Bridge-Sensors">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff DW2-WiFi</td>
+<td>Sonoff DW2-WiFi/L</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
@@ -363,7 +363,7 @@
 </td>
 </tr>
 <tr>
-<td>Sonoff Zigbee Bridge</td>
+<td>Sonoff Zigbee Bridge/Pro</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
@@ -439,6 +439,12 @@
 </tr>
 <tr>
 <td>Zigbee Light (Dimmer + CCT)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Zigbee Light (Dimmer + RGBW)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
