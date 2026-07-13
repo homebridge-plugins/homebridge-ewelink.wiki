@@ -24,50 +24,50 @@
 <td>Sonoff BASIC/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff POW/R2/R3/R316/R316D/R320D</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff MINI/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff RF/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SV</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 
 <tr>
 <td>Sonoff RE5V1C</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff DUAL/R2/R3/R3-Lite</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff 4CH/PRO/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -80,49 +80,49 @@
 <td>Sonoff B1/R2</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff L1/L2/Lite/L3</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B02-B-A60</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B02-F-A60</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B02-F-ST64</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B05-B-A60</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff B05-BL-A19</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Konesky Mosquito Killer</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -135,49 +135,49 @@
 <td>Sonoff T1/T2/T3/TX-1C</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff T1/T2/T3/TX-2C/3C/4C</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SwitchMan M5 1-Gang</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SwitchMan M5 2/3-Gang</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff IW101</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SLAMPHER/R2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff D1</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>KingArt KING-M4</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -190,37 +190,37 @@
 <td>Sonoff S20</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff S26/R2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff S31/Lite</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff S55</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff IW100</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff Micro/CFH</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -233,49 +233,49 @@
 <td>Sonoff RF Bridge</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>rfDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/RF-Devices">➚</a></td>
+<td align="center">configure with <code>rfDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/RF-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff DW1</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/RF-Bridge-Sensors">➚</a></td>
+<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/RF-Bridge-Sensors">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff DW2-RF</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/RF-Bridge-Sensors">➚</a></td>
+<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/RF-Bridge-Sensors">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff PIR3-RF</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/RF-Bridge-Sensors">➚</a></td>
+<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/RF-Bridge-Sensors">➚</a></td>
 </tr>
 <tr>
 <td>SA-026 Doorbell</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/RF-Bridge-Sensors">➚</a></td>
+<td align="center">configure with <code>bridgeSensors[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/RF-Bridge-Sensors">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff DW2-WiFi/L</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff TH10/TH16/R2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
+<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SC</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
+<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 </tr>
 
 <tr>
@@ -296,7 +296,7 @@
 <td>Sonoff iFan/02/03/04</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>fanDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Fan-Devices">➚</a></td>
+<td align="center">configure with <code>fanDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Fan-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -309,13 +309,13 @@
 <td>Sonoff NSPanel</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
+<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 </tr>
 <tr>
 <td>KKMOON HC-T010-EWF</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
+<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 
 <tr>
 <td colspan="4">
@@ -328,13 +328,13 @@
 <td>Sonoff DUALR3/R3-Lite (Motor Mode)</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>KingArt KING-Q4</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -347,13 +347,13 @@
 <td>Eachen GD-DC5</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>KingArt KING-Q1</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -375,13 +375,13 @@
 <td>Sonoff BASICZBR3</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff ZBMINI</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff S26R2ZB</td>
@@ -393,73 +393,73 @@
 <td>Sonoff S31ZB</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SNZB-01 Button</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SNZB-02 Temp/Humidity Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SNZB-03 Motion Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SNZB-04 Door/Window Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Zigbee Single Channel</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Zigbee Multi Channel</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Zigbee Light (Dimmer)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Zigbee Light (Dimmer + CCT)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Zigbee Light (Dimmer + RGBW)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Zigbee Leak Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Zigbee Smoke Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td colspan="4">
@@ -472,7 +472,7 @@
 <td>GK-200MP2-B</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">use <code>homebridge-camera-ffmpeg</code> <a href="https://github.com/bwp91/homebridge-ewelink/wiki/Sonoff-Camera-Setup">➚</a></td>
+<td align="center">use <code>homebridge-camera-ffmpeg</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sonoff-Camera-Setup">➚</a></td>
 </tr>
 <tr>
 <td>eWeLink Camera App</td>
