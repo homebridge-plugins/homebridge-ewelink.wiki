@@ -1,9 +1,9 @@
 <p align="center">
-   <a href="https://github.com/homebridge-plugins/homebridge-ewelink"><img alt="Homebridge Verified" src="https://user-images.githubusercontent.com/43026681/101325266-63126600-3863-11eb-9382-4a2924f0e540.png" width="600px"></a>
+   <a href="https://github.com/homebridge-plugins/homebridge-ewelink"><img alt="Homebridge Verified" src="https://raw.githubusercontent.com/homebridge-plugins/homebridge-ewelink/latest/branding/Homebridge_x_eWeLink.png" width="600px"></a>
 </p>
 <span align="center">
-  
-# homebridge-ewelink
+
+## homebridge-ewelink
 
 Homebridge plugin to integrate eWeLink devices into HomeKit
 
@@ -28,7 +28,7 @@ Homebridge plugin to integrate eWeLink devices into HomeKit
 
 - To use this plugin, you will need to already have:
   - [Node](https://nodejs.org): latest version of `v22` or `v24` - any other major version is not supported.
-  - [Homebridge](https://homebridge.io): `v1.6` or `v2` - refer to link for more information and installation instructions.
+  - [Homebridge](https://homebridge.io): `v1.6` or above - refer to link for more information and installation instructions.
 
 ### Setup
 
