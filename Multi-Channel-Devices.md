@@ -93,6 +93,7 @@ Expose this device as a different HomeKit accessory type.
 * `"garage"` - 1 Garage Door
 * `"garage_two"` - 2 Garage Doors
 * `"garage_four"` - 4 Garage Doors
+* `"gate"` - 1 Gate (As Garage Door)
 * `"valve"` - 1 Irrigation Valve
 * `"valve_two"` - 2 Irrigation Valves
 * `"valve_four"` - 4 Irrigation Valves
@@ -104,6 +105,9 @@ Expose this device as a different HomeKit accessory type.
 * `"tap_two"` - 2 Taps/Faucets
 * `"window"` - 1 Window
 * `"blind"` - 1 Window Blind/Covering
+* `"audio"` - 1 Audio Receiver (External Accessory)
+* `"box"` - 1 Set Top Box (External Accessory)
+* `"stick"` - 1 Streaming Stick (External Accessory)
 
 </td>
 </tr>
@@ -141,6 +145,20 @@ A comma separated list of channels to hide for this device. For example `"0"` or
 </td>
 </tr>
 <tr>
+<td><code>inchChannels</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>""</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect when `deviceModel` is **not** `"dualr3_motor"` and `showAs` is `"default"` or `"outlet"`.
+
+A comma separated list of channels to show the on/off status based on inching mode. For example `"1,2"`.
+
+</td>
+</tr>
+<tr>
 <td><code>inUsePowerThreshold</code></td>
 <td align="center"><code>int</code></td>
 <td align="center">No</td>
@@ -151,6 +169,20 @@ A comma separated list of channels to hide for this device. For example `"0"` or
 Only has effect when `deviceModel` is `"dualr3_switch"` and `showAs` is `"outlet"`.
 
 HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number.
+
+</td>
+</tr>
+<tr>
+<td><code>disableTimer</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `showAs` is `"valve"`, `"valve_two"` or `"valve_four"`.
+
+If <code>true</code>, the timer for the valve will be removed.
 
 </td>
 </tr>
@@ -182,7 +214,7 @@ The type of sensor to show in HomeKit if `showAs` is `"sensor"`.
 <td align="center"><code>20</code></td>
 <td>
 
-<sup>2</sup> Required if `showAs` is `"garage"`, `"garage_two"`, `"garage_four"`, `"blind"`, `"door"`, `"window"` or `"lock"`.
+<sup>2</sup> Required if `showAs` is `"garage"`, `"garage_two"`, `"garage_four"`, `"blind"`, `"door"`, `"window"`, `"gate"` or `"lock"`.
 
 * Blind - the time to open/close the blind
 * Garage Door - the time to open/close the door
@@ -270,13 +302,12 @@ You can manually set the IP address for this device if it cannot be discovered b
 <td><code>overrideLogging</code></td>
 <td align="center"><code>str</code></td>
 <td align="center">No</td>
-<td align="center"><code>"default"</code></td>
+<td align="center"></td>
 <td align="center"></td>
 <td>
 
-Override global logging setting for this device.
+Override global logging setting for this device. Leave this out to follow the global setting.
 
-* `"default"` - follows global setting
 * `"standard"` for standard logging
 * `"debug"` for debug logging
 * `"disable"` to disable all accessory logging
