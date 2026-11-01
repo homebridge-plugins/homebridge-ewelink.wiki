@@ -45,6 +45,7 @@ Optional settings for single-channel switch, outlet and light switch devices.
 | --- | :---: | :---: | --- |
 | `label` | `string` | - | This setting has no effect except to help identify this device. |
 | `deviceId` | `string` | - | Enter the 10 digit eWeLink Device ID to begin. |
+| `overrideLogging` | `string` | - | Override the plugin-wide logging setting for this device only. |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
 | `deviceModel` | `string` | - | This setting has no effect except showing the relevant options for this model below. |
 | `showAs` | `string` | - | Expose this device as a different HomeKit accessory type. |
@@ -71,6 +72,7 @@ Optional settings for multi-channel switch, outlet and light switch devices.
 | --- | :---: | :---: | --- |
 | `label` | `string` | - | This setting has no effect except to help identify this device. |
 | `deviceId` | `string` | - | Enter the 10 digit eWeLink Device ID to begin. |
+| `overrideLogging` | `string` | - | Override the plugin-wide logging setting for this device only. |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
 | `deviceModel` | `string` | - | This setting has no effect except showing the relevant options for this model below. |
 | `showAs` | `string` | - | Expose this device as a different HomeKit accessory type. |
@@ -95,6 +97,7 @@ Optional settings for dimmer, bulb and LED strip devices.
 | --- | :---: | :---: | --- |
 | `label` | `string` | - | This setting has no effect except to help identify this device. |
 | `deviceId` | `string` | - | Enter the 10 digit eWeLink Device ID to begin. |
+| `overrideLogging` | `string` | - | Override the plugin-wide logging setting for this device only. |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
 | `deviceModel` | `string` | - | This setting has no effect except showing the relevant options for this model below. |
 | `showAs` | `string` | - | Expose this device as a different HomeKit accessory type. |
@@ -111,6 +114,7 @@ Optional settings for thermostat devices, NSPanel, TH10/16 and THR316/320.
 | --- | :---: | :---: | --- |
 | `label` | `string` | - | This setting has no effect except to help identify this device. |
 | `deviceId` | `string` | - | Enter the 10 digit eWeLink Device ID to begin. |
+| `overrideLogging` | `string` | - | Override the plugin-wide logging setting for this device only. |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
 | `deviceModel` | `string` | - | This setting has no effect except showing the relevant options for this model below. |
 | `showAs` | `string` | - | Expose this device as a different HomeKit accessory type. |
@@ -133,6 +137,7 @@ Optional settings for iFan devices.
 | --- | :---: | :---: | --- |
 | `label` | `string` | - | This setting has no effect except to help identify this device. |
 | `deviceId` | `string` | - | Enter the 10 digit eWeLink Device ID to begin. |
+| `overrideLogging` | `string` | - | Override the plugin-wide logging setting for this device only. |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
 | `deviceModel` | `string` | - | This setting has no effect except showing the relevant options for this model below. |
 | `hideLight` | `boolean` | - | If true, the light switch will be hidden from HomeKit. |
@@ -146,6 +151,7 @@ Optional settings for the DW2 and Zigbee sensor devices.
 | --- | :---: | :---: | --- |
 | `label` | `string` | - | This setting has no effect except to help identify this device. |
 | `deviceId` | `string` | - | Enter the 10 digit eWeLink Device ID to begin. |
+| `overrideLogging` | `string` | - | Override the plugin-wide logging setting for this device only. |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
 | `deviceModel` | `string` | - | This setting has no effect except showing the relevant options for this model below. |
 | `showAs` | `string` | - | Expose this device as a different HomeKit accessory type. |
@@ -166,6 +172,7 @@ Optional settings for RF Bridge devices.
 | --- | :---: | :---: | --- |
 | `label` | `string` | - | This setting has no effect except to help identify this device. |
 | `deviceId` | `string` | - | Enter the 10 digit eWeLink Device ID to begin. |
+| `overrideLogging` | `string` | - | Override the plugin-wide logging setting for this device only. |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
 | `resetOnStartup` | `boolean` | - | If true, the plugin will remove and re-add all subdevices when the plugin initialises. Useful if adding or removing subdevices via the eWeLink app. |
 | `ipAddress` | `string` | - | You can manually set the IP address for this device if it cannot be discovered by the plugin. |
