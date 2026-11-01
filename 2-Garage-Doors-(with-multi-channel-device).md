@@ -6,7 +6,7 @@ Or if you prefer to edit the configuration directly, set the `deviceId` and choo
 "multiDevices": [
    {
       "deviceId": "10009553c8",
-      "deviceModel": "dual_dualr2",
+      "deviceModel": "4ch",
       "showAs": "garage_two",
       "operationTime": 100
    }
