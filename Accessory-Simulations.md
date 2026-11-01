@@ -8,7 +8,7 @@ When setting up a new simulation, the plugin should remove any old switch servic
 
 ## Available Simulations
 
-* [[1 Garage Door (with single channel device)]]
+* [[1 Garage Door (with single channel device)]]
 * [[1 Garage Door (with multi channel device)]]
 * [[1 Garage Door (with Eachen GDDC5)]]
 * [[2 Garage Doors (with multi channel device)]]
@@ -34,3 +34,9 @@ When setting up a new simulation, the plugin should remove any old switch servic
 * 1 Programmable Button (with single or multi channel device)
 * 1 Doorbell (with single or multi channel device)
 * 1 Leak Sensor (with Sonoff DW2) (see [video](https://www.youtube.com/watch?v=YFu2LZfrrqs))
+* 1 Gate (with single or multi channel device)
+* 1 Air Purifier (with single or multi channel device)
+* 1 Heater or 1 Cooler (with single channel device, using another device for the temperature reading)
+* 1 Thermostat (with Sonoff TH10 or TH16)
+* 1 Audio Receiver, Set Top Box or Streaming Stick (with single or multi channel device)
+* 1 Fan (with Sonoff D1 or KingArt KING-M4)
