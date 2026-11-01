@@ -1,4 +1,4 @@
-This simulation can be setup via the Homebridge/HOOBS UI, adding an entry in the 'Thermostat Devices' section and setting the Device ID and the 'Show As' to '1 Heater'.
+This simulation can be setup via the Homebridge/HOOBS UI, adding an entry in the 'Thermostat Devices' section and setting the Device ID and the 'Show As' to '1 Cooler'.
 
 Or if you prefer to edit the configuration directly, set the `deviceId` and choose the `showAs` option to `"cooler"`. For example:
 
