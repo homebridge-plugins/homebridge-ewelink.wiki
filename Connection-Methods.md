@@ -22,7 +22,7 @@ You can use the `mode` setting to allow and restrict which connection methods th
 * LAN-Only (`"lan"`)
 
   * The plugin will only communicate to supported devices via LAN
-  * Devices that don't support LAN control will be removed from Homebridge
+  * Devices that don't support LAN control cannot be controlled - if you also remove your eWeLink credentials (see last section on this page), these devices are removed from Homebridge
   * The plugin will not create a web socket connection with eWeLink
   * This mode can be useful if you **only** use LAN-enabled devices and you can block the devices from accessing the internet
 
