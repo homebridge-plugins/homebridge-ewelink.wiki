@@ -55,7 +55,7 @@ Another example with a different operation times for UP and DOWN:
       "deviceModel": "single",
       "showAs": "garage",
       "operationTime": 150,
-      "operationTimeDown": 120,
+      "operationTimeDown": 120
    }
 ]
 ```
