@@ -49,7 +49,7 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 
 Set the model for this device.
 
-* `"th"` - Sonoff TH10/16
+* `"th"` - Sonoff TH10/16 and THR316/320
 * `"panel"` - Sonoff NSPanel
 * `"sc"` - Sonoff SC
 * `"hc"` - KKMOON HC-T010-EWF
@@ -69,10 +69,25 @@ Only has effect if `deviceModel` is `"th"`.
 Expose this device as a different HomeKit accessory type.
 
 * `"default"` - 1 Switch + Sensors (Default)
+* `"thermostat"` - 1 Thermostat
 * `"heater"` - 1 Heater
 * `"cooler"` - 1 Cooler
 * `"humidifier"` - 1 Humidifier
 * `"dehumidifier"` - 1 Dehumidifier
+
+</td>
+</tr>
+<tr>
+<td><code>showHeatCool</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `deviceModel` is `"th"` and `showAs` is `"thermostat"`.
+
+If <code>true</code>, the 'Heat' and 'Cool' modes will be shown in HomeKit.
 
 </td>
 </tr>
@@ -103,6 +118,20 @@ You can offset the temperature that the sensor reads. An offset of `2` means 2 d
 </td>
 </tr>
 <tr>
+<td><code>offsetFactor</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `offset` is set.
+
+If <code>true</code>, the `offset` value will be used as a factor, so the recorded temperature will be multiplied by this number instead.
+
+</td>
+</tr>
+<tr>
 <td><code>humidityOffset</code></td>
 <td align="center"><code>int</code></td>
 <td align="center">No</td>
@@ -115,6 +144,34 @@ You can offset the humidity that the sensor reads. An offset of `2` means 2% wil
 </td>
 </tr>
 <tr>
+<td><code>humidityOffsetFactor</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `humidityOffset` is set.
+
+If <code>true</code>, the `humidityOffset` value will be used as a factor, so the recorded humidity will be multiplied by this number instead.
+
+</td>
+</tr>
+<tr>
+<td><code>targetTempThreshold</code></td>
+<td align="center"><code>num</code></td>
+<td align="center">No</td>
+<td align="center"><code>0</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `showAs` is `"heater"`.
+
+The device will only switch on when the current temperature is at least this far away from the target temperature. This can be useful if you do not need an exact temperature and want fewer on-off cycles. Must be positive and can include a decimal point.
+
+</td>
+</tr>
+<tr>
 <td><code>minTarget</code></td>
 <td align="center"><code>int</code></td>
 <td align="center">No</td>
@@ -122,7 +179,7 @@ You can offset the humidity that the sensor reads. An offset of `2` means 2% wil
 <td align="center"><code>0</code></td>
 <td>
 
-Only has effect if `deviceModel` is `"th"` and `showAs` is `"heater"` or `"cooler"`.
+Only has effect if `deviceModel` is `"th"` and `showAs` is `"thermostat"`, `"heater"` or `"cooler"`.
 
 Minimum target temperature to show in HomeKit apps.
 
@@ -136,7 +193,7 @@ Minimum target temperature to show in HomeKit apps.
 <td align="center"><code>1</code></td>
 <td>
 
-Only has effect if `deviceModel` is `"th"` and `showAs` is `"heater"` or `"cooler"`.
+Only has effect if `deviceModel` is `"th"` and `showAs` is `"thermostat"`, `"heater"` or `"cooler"`.
 
 Maximum target temperature to show in HomeKit apps.
 
@@ -160,13 +217,12 @@ You can manually set the IP address for this device if it cannot be discovered b
 <td><code>overrideLogging</code></td>
 <td align="center"><code>str</code></td>
 <td align="center">No</td>
-<td align="center"><code>"default"</code></td>
+<td align="center"></td>
 <td align="center"></td>
 <td>
 
-Override global logging setting for this device.
+Override global logging setting for this device. Leave this out to follow the global setting.
 
-* `"default"` - follows global setting
 * `"standard"` for standard logging
 * `"debug"` for debug logging
 * `"disable"` to disable all accessory logging
