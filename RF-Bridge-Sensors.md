@@ -4,7 +4,7 @@ The plugin will expose RF Bridge subdevices dependant on their eWeLink remote ty
 - `2-button` will be exposed as a single accessory with two switches
 - `3-button` will be exposed as a single accessory with three switches
 - `4-button` will be exposed as a single accessory with four switches
-- `Curtain` will be exposed as a single accessory with three switches - `ON` (open), `OFF` (close) and `Stop` (pause)
+- `Curtain` will be exposed as a single accessory with three switches - `ON` (open), `OFF` (close) and `Stop` (pause), or as a window blind, door or window (see `curtainType` below)
 - `Alarm` will be exposed as a single accessory with one sensor
 
 You can setup the type of sensor that is shown for the `Alarm` type. The instructions are detailed below. The valid options are:
@@ -55,6 +55,38 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     <td>This setting has no effect except to help identify this device.</td>
     </tr>
     <tr>
+    <td><code>deviceType</code></td>
+    <td align="center"><code>str</code></td>
+    <td align="center">No</td>
+    <td align="center"><code>"button"</code></td>
+    <td align="center"></td>
+    <td>The type of RF device this is. Can be <code>"button"</code> (default) for button(s), <code>"curtain"</code> for a curtain or <code>"sensor"</code> for a sensor/doorbell. In the plugin settings screen, this shows the options for that type. The plugin itself uses the remote type set in the eWeLink app.</td>
+    </tr>
+    <tr>
+    <td><code>curtainType</code></td>
+    <td align="center"><code>str</code></td>
+    <td align="center">No</td>
+    <td align="center"><code>"buttons"</code></td>
+    <td align="center"></td>
+    <td>Only has effect for a <code>Curtain</code> remote type. Can be <code>"buttons"</code> (default) for 3 buttons (open, close and stop), <code>"blind"</code> for a window blind/covering, <code>"door"</code> for a door or <code>"window"</code> for a window. Showing a curtain as a blind, door or window needs the next plugin release - earlier versions fail to set it up.</td>
+    </tr>
+    <tr>
+    <td><code>operationTime</code></td>
+    <td align="center"><code>int</code></td>
+    <td align="center">No</td>
+    <td align="center"><code>100</code></td>
+    <td align="center"><code>20</code></td>
+    <td>Only has effect if <code>curtainType</code> is <code>"blind"</code>, <code>"door"</code> or <code>"window"</code>. The time to open/close the device. This setting is in deciseconds - count the time in seconds and multiply by 10, for example <code>75</code> for 7.5 seconds.</td>
+    </tr>
+    <tr>
+    <td><code>operationTimeDown</code></td>
+    <td align="center"><code>int</code></td>
+    <td align="center">No</td>
+    <td align="center"></td>
+    <td align="center"><code>20</code></td>
+    <td>Only has effect if <code>curtainType</code> is <code>"blind"</code>, <code>"door"</code> or <code>"window"</code>. If your device has a different operation time for up and down, use this setting to specify the operation time DOWN (in deciseconds) and <code>operationTime</code> to specify the operation time UP. Otherwise leave it out.</td>
+    </tr>
+    <tr>
     <td><code>type</code></td>
     <td align="center"><code>str</code></td>
     <td align="center">No</td>
@@ -79,12 +111,12 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     <td>An offset in seconds to ignore notifications if the delay between this sensor activating and the plugin receiving the notification is greater than this number.</td>
     </tr>
     <tr>
-    <td><code>overrideLogging</code></td>
+    <td><code>sensorWebHook</code></td>
     <td align="center"><code>str</code></td>
     <td align="center">No</td>
-    <td align="center"><code>“default”</code></td>
+    <td align="center"><code>""</code></td>
     <td align="center"></td>
-    <td>Override global logging setting for this device. Can be <code>"default"</code> (follows global setting), <code>"standard"</code> for standard logging, <code>"debug"</code> for debug logging or <code>"disable"</code> to disable accessory logging.</td>
+    <td>Only has effect for the <code>Alarm</code> remote type. A URL for the plugin to call (with an HTTP GET request) when the sensor is activated, for example <code>"http://192.168.1.1/endpoint"</code>.</td>
     </tr>
     </table>
     
@@ -95,8 +127,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
           "label": "Kitchen Leak Sensor",
           "type": "water",
           "sensorTimeLength": 60,
-          "sensorTimeDifference": 60,
-          "overrideLogging": "standard"
+          "sensorTimeDifference": 60
        },
        {
           "fullDeviceId": "10009553c8SW2",
