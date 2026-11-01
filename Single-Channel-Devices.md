@@ -63,7 +63,7 @@ Set the model for this device.
 * `"micro"` - Sonoff Micro
 * `"slampher"` - Sonoff SLAMPHER/R2
 * `"gddc5"` - Eachen GD-DC5
-* `"king"` - KingArt KING-Q4
+* `"king"` - KingArt KING-Q1/Q4
 * `"zb"` - Zigbee Single Channel (BASICZBR3/ZBMINI/S31ZB)
 
 <sup>1</sup> Required with Eachen GD-DC5 - set to `"gddc5"` to show accessory as a garage door.
@@ -85,13 +85,55 @@ Has no effect if `deviceModel` is `"gddc5"`.
 * `"default"` - 1 Switch (Default)
 * `"outlet"` - 1 Outlet
 * `"purifier"` - 1 Air Purifier
+* `"heater"` - 1 Heater
+* `"cooler"` - 1 Cooler
 * `"doorbell"` - 1 Doorbell
 * `"garage"` - 1 Garage Door
+* `"gate"` - 1 Gate (As Garage Door)
 * `"valve"` - 1 Irrigation Valve
 * `"lock"` - 1 Lock
 * `"p_button"` - 1 Programmable Button
 * `"sensor"` - 1 Sensor
 * `"tap"` - 1 Tap/Faucet
+* `"audio"` - 1 Audio Receiver (External Accessory)
+* `"box"` - 1 Set Top Box (External Accessory)
+* `"stick"` - 1 Streaming Stick (External Accessory)
+
+</td>
+</tr>
+<tr>
+<td><code>showAsMotor</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>"blind"</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `deviceModel` is `"king"`.
+
+Select the accessory type to show in HomeKit.
+
+* `"blind"` - Window Blind/Covering (Default)
+* `"door"` - Door
+* `"garage"` - Garage Door
+* `"window"` - Window
+
+</td>
+</tr>
+<tr>
+<td><code>showAsEachen</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>"garage"</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `deviceModel` is `"gddc5"`.
+
+Select the accessory type to show in HomeKit.
+
+* `"garage"` - Garage Door (Default)
+* `"lock"` - Lock
 
 </td>
 </tr>
@@ -106,6 +148,34 @@ Has no effect if `deviceModel` is `"gddc5"`.
 Only has effect when `deviceModel` is `"pow"` or `"iw"` and `showAs` is `"outlet"`.
 
 HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number.
+
+</td>
+</tr>
+<tr>
+<td><code>disableTimer</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `showAs` is `"valve"`.
+
+If <code>true</code>, the timer for the valve will be removed.
+
+</td>
+</tr>
+<tr>
+<td><code>temperatureSource</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">See <sup>3</sup></td>
+<td align="center"><code>""</code></td>
+<td align="center"></td>
+<td>
+
+<sup>3</sup> Required if `showAs` is `"heater"` or `"cooler"` - without it, the accessory will not be added.
+
+Enter an eWeLink, Govee or Meross device ID which provides a current temperature reading.
 
 </td>
 </tr>
@@ -151,7 +221,7 @@ The type of sensor to show in HomeKit if `showAs` is `"sensor"`.
 <td align="center"><code>20</code></td>
 <td>
 
-<sup>2</sup> Required if `deviceModel` is `"gddc5"` or `showAs` is `"garage"` or `"lock"`.
+<sup>2</sup> Required if `deviceModel` is `"gddc5"` or `showAs` is `"garage"`, `"gate"` or `"lock"`.
 
 * Garage Door - the time to open/close the door
 * Lock - the time to show as unlocked
@@ -173,6 +243,20 @@ Only has effect if `showAs` is `"garage"`.
 If your garage door has a different operation time for up and down, use this setting to specify the operation time DOWN (in deciseconds) and the other setting to specify the operation time UP.
 
 This setting is in deciseconds - count the time in seconds and multiply by 10, for example `75` for 7.5 seconds.
+
+</td>
+</tr>
+<tr>
+<td><code>invertGarageState</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `showAs` is `"garage"` and `sensorId` is not set.
+
+If <code>true</code>, the open and closed states for this garage door will be swapped. Useful if HomeKit shows the door as open when it is physically closed (and the other way round).
 
 </td>
 </tr>
@@ -236,13 +320,12 @@ Has no effect if `deviceModel` is `"king"` or `"zb"`.
 <td><code>overrideLogging</code></td>
 <td align="center"><code>str</code></td>
 <td align="center">No</td>
-<td align="center"><code>"default"</code></td>
+<td align="center"></td>
 <td align="center"></td>
 <td>
 
-Override global logging setting for this device.
+Override global logging setting for this device. Leave this out to follow the global setting.
 
-* `"default"` - follows global setting
 * `"standard"` for standard logging
 * `"debug"` for debug logging
 * `"disable"` to disable all accessory logging
@@ -281,7 +364,7 @@ An example for a POWR2 device to set the `OutletInUse` state to true only when t
 
 ### Accessory Simulations
 
-* [[1 Garage Door (with single channel device)]]
+* [[1 Garage Door (with single channel device)]]
 * [[1 Garage Door (with Eachen GDDC5)]]
 
 #### Documentation Pending
