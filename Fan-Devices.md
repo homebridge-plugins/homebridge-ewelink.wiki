@@ -85,13 +85,12 @@ You can manually set the IP address for this device if it cannot be discovered b
 <td><code>overrideLogging</code></td>
 <td align="center"><code>str</code></td>
 <td align="center">No</td>
-<td align="center"><code>"default"</code></td>
+<td align="center"></td>
 <td align="center"></td>
 <td>
 
-Override global logging setting for this device.
+Override global logging setting for this device. Leave this out to follow the global setting.
 
-* `"default"` - follows global setting
 * `"standard"` for standard logging
 * `"debug"` for debug logging
 * `"disable"` to disable all accessory logging
