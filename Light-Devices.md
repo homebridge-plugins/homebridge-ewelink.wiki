@@ -51,7 +51,7 @@ Set the model for this device.
 
 * `"d1"` - Sonoff D1/R2
 * `"b1"` - Sonoff B1/R2
-* `"l1"` - Sonoff L1/Lite
+* `"l1"` - Sonoff L1/L2/Lite
 * `"bulbB02BA60"` - Sonoff B02-B-A60
 * `"bulbB02FA60"` - Sonoff B02-F-A60
 * `"bulbB02FST64"` - Sonoff B02-F-ST64
@@ -60,6 +60,23 @@ Set the model for this device.
 * `"king"` - KingArt KING-M4
 * `"zl_d"` - Zigbee Light (Dimmer)
 * `"zl_dc"` - Zigbee Light (Dimmer + CCT)
+
+</td>
+</tr>
+<tr>
+<td><code>showAs</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>"default"</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `deviceModel` is `"d1"` or `"king"`.
+
+Expose this device as a different HomeKit accessory type.
+
+* `"default"` - 1 Light (Default)
+* `"fan"` - 1 Fan
 
 </td>
 </tr>
@@ -92,6 +109,17 @@ The mired for each Adaptive Lighting update will be increased by this value, mak
 </td>
 </tr>
 <tr>
+<td><code>offlineAsOff</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>
+
+If <code>true</code>, this accessory will show as off if reported offline.
+
+</td>
+</tr>
 <tr>
 <td><code>ipAddress</code></td>
 <td align="center"><code>str</code></td>
@@ -110,13 +138,12 @@ You can manually set the IP address for this device if it cannot be discovered b
 <td><code>overrideLogging</code></td>
 <td align="center"><code>str</code></td>
 <td align="center">No</td>
-<td align="center"><code>"default"</code></td>
+<td align="center"></td>
 <td align="center"></td>
 <td>
 
-Override global logging setting for this device.
+Override global logging setting for this device. Leave this out to follow the global setting.
 
-* `"default"` - follows global setting
 * `"standard"` for standard logging
 * `"debug"` for debug logging
 * `"disable"` to disable all accessory logging
