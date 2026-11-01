@@ -70,6 +70,18 @@
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff SPM-4Relay</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>eWeLink Virtual Switch/Button</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
 <td colspan="4">
 
 ## Light Bulbs/Strips
@@ -272,6 +284,18 @@
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff TH Origin/Elite (THR316/THR320)</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Air Quality Sensor</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
 <td>Sonoff SC</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -299,6 +323,12 @@
 <td align="center">configure with <code>fanDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Fan-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Three Gear Fan</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
 <td colspan="4">
 
 ## Thermostats
@@ -316,6 +346,19 @@
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff NSPanel Pro (as a temperature sensor)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Air Conditioner</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
 
 <tr>
 <td colspan="4">
@@ -358,12 +401,37 @@
 <tr>
 <td colspan="4">
 
+## Other Devices
+
+</td>
+</tr>
+<tr>
+<td>Sonoff Hum Humidifier</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Diffuser</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>eWeLink Groups (shown as a switch)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+
 ## Zigbee Bridge
 
 </td>
 </tr>
 <tr>
-<td>Sonoff Zigbee Bridge/Pro</td>
+<td>Sonoff Zigbee Bridge/Pro/Ultra</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
@@ -462,6 +530,60 @@
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff SNZB-01M Button</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff SNZB-06P Presence Sensor</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff AirGuard TH Sensor</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff MINI DUO 2-Gang Switch</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff S60ZBTPF Outlet</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff TRVZB Radiator Valve</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff SWV-BSP/SWV-ZNE Water Valve</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff SNZB-09P Indoor Siren</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Zigbee Motor Controller</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
 <td colspan="4">
 
 ## Cameras
@@ -487,6 +609,7 @@
 An accessory simulation can be used to create a custom accessory in Homebridge/HomeKit from a generic single/multi-channel device. See [[Accessory Simulations]] for information. The following accessories can be setup using Accessory Simulations:
 
 * Garage Doors
+* Gates
 * Blinds
 * Windows
 * Doors
@@ -498,3 +621,10 @@ An accessory simulation can be used to create a custom accessory in Homebridge/H
 * Humidifiers
 * Dehumidifiers
 * Leak Sensors
+* Air Purifiers
+* Thermostats
+* Fans
+* Doorbells
+* Programmable Buttons
+* Sensors
+* Audio Receivers, Set Top Boxes and Streaming Sticks
