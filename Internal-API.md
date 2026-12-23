@@ -16,7 +16,7 @@ The plugin has a built-in HTTP API which lets you query and control your eWeLink
   - all requests are `HTTP GET`
   - all requests need an `Authorization: Basic ...` header, where the value is a base64-encoded `username:password` of your eWeLink credentials
   - all responses are JSON with a `success` property, and an `error` string when something went wrong
-  - devices are addressed by their Homebridge ID (e.g. `10000abcdeSWX`), which you can find in the Homebridge log or via the API's device list command
+  - devices are addressed by their Homebridge ID (e.g. `10000abcdeSWX`), which you can find as the Serial Number in the Home app, as 'Homebridge ID' in the 'My Devices' tab of the plugin settings, or via the API's device list command
 
 ## Example
 
