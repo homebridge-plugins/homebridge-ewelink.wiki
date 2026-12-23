@@ -68,7 +68,7 @@ You can setup the type of sensor that is shown for the `Alarm` type. The instruc
     <td align="center">No</td>
     <td align="center"><code>"buttons"</code></td>
     <td align="center"></td>
-    <td>Only has effect for a <code>Curtain</code> remote type. Can be <code>"buttons"</code> (default) for 3 buttons (open, close and stop), <code>"blind"</code> for a window blind/covering, <code>"door"</code> for a door or <code>"window"</code> for a window. Showing a curtain as a blind, door or window needs the next plugin release - earlier versions fail to set it up.</td>
+    <td>Only has effect for a <code>Curtain</code> remote type. Can be <code>"buttons"</code> (default) for 3 buttons (open, close and stop), <code>"blind"</code> for a window blind/covering, <code>"door"</code> for a door or <code>"window"</code> for a window. Showing a curtain as a blind, door or window needs v12.20.0 or later.</td>
     </tr>
     <tr>
     <td><code>operationTime</code></td>

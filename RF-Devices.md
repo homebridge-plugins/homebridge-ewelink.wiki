@@ -1,4 +1,4 @@
-Use the 'RF Devices' (`rfDevices[]`) configuration section to customise how your RF Bridge devices are exposed to HomeKit.
+Use the 'RF Bridge Devices' (`rfDevices[]`) configuration section to customise how your RF Bridge devices are exposed to HomeKit.
 
 See [[Supported Devices]] to see which devices can be customised using this section.
 
