@@ -207,7 +207,7 @@ Maximum target temperature to show in HomeKit apps.
 <td align="center"></td>
 <td>
 
-Only has effect if `deviceModel` is `"th"`.
+Only has effect if `deviceModel` is `"th"` or `"panel"`.
 
 You can manually set the IP address for this device if it cannot be discovered by the plugin.
 
@@ -255,3 +255,7 @@ An example to set a custom IP, hide the switch and set a temperature offset of `
 * [[1 Cooler (with Sonoff TH10 or TH16)]]
 * [[1 Humidifier (with Sonoff TH10 or TH16)]]
 * [[1 Dehumidifier (with Sonoff TH10 or TH16)]]
+
+#### Documentation Pending
+
+* 1 Thermostat (with Sonoff TH10 or TH16)
