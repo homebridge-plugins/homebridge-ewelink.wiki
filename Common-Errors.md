@@ -23,13 +23,14 @@ Entries in the log may be displayed as:
 
 * `***** Disabling plugin. *****`
 
-    `***** password error! [10001]. *****`
+    `***** password error! [10001]. *****` (the code can also be `[10014]`)
 
 This error appears when the password for your eWeLink account is not correct.
 
 To resolve:
 
 * Check the password in the plugin settings - try logging out of the eWeLink app and logging back in with the same password to confirm it is correct
+* If you sign in to the eWeLink app with a phone number that starts with 0, keep that 0 after the country code, for example `+88609...` rather than `+8869...`
 
 ## Missing Credentials Error
 
@@ -64,7 +65,7 @@ To resolve:
 
 Entries in the log may be displayed as:
 
-* `[Device] device update failed as request timeout [504] at connectionWS.sendUpdate...`
+* `[Device] device update failed as request timeout [504]...`
 
 This error can appear when controlling an accessory but the device is unreachable by eWeLink.
 
