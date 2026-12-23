@@ -70,7 +70,7 @@ Set the model for this device.
 * `"dualr3_switch"` - Sonoff DUALR3 (Switch Mode)
 * `"dualr3_motor"` - Sonoff DUALR3 (Motor Mode)
 * `"4ch"` - Sonoff 4CH/PRO/R2/R3
-* `"t"` - Sonoff T1/T2/T3/TX-2C/3C/4C
+* `"t"` - Sonoff T1/T2/T3/TX-2C/3C/4C/M5-2/3-Gang
 * `"zb"` - Zigbee Multi Channel
 
 </td>
@@ -154,7 +154,7 @@ A comma separated list of channels to hide for this device. For example `"0"` or
 
 Only has effect when `deviceModel` is **not** `"dualr3_motor"` and `showAs` is `"default"` or `"outlet"`.
 
-A comma separated list of channels to show the on/off status based on inching mode. For example `"1,2"`.
+A comma separated list of channels to show the on/off status based on inching mode. For example `"1,2"`. Setting this also hides the 'All On/Off' accessory (channel 0).
 
 </td>
 </tr>
@@ -166,7 +166,7 @@ A comma separated list of channels to show the on/off status based on inching mo
 <td align="center"><code>0</code></td>
 <td>
 
-Only has effect when `deviceModel` is `"dualr3_switch"` and `showAs` is `"outlet"`.
+Only has effect when `deviceModel` is `"dualr3_switch"` and `showAs` is `"default"` or `"outlet"`.
 
 HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number.
 
@@ -252,7 +252,7 @@ This setting is in deciseconds - count the time in seconds and multiply by 10, f
 
 Only has effect if `showAs` is `"garage"` or `"lock"`.
 
-Enter the 10 digit eWeLink Device ID for a DW2 or Zigbee contact sensor that can be used to determine the current state of the garage door or lock.
+Enter the 10 digit eWeLink Device ID for a DW2 or an older Zigbee contact sensor (SNZB-04, UIID 3026) that can be used to determine the current state of the garage door or lock. Newer Zigbee contact sensors (UIID 7003) do not work for this yet.
 
 </td>
 </tr>
@@ -368,6 +368,9 @@ An example for a DUALR3 in motor mode to show as a window accessory type:
 #### Documentation Pending
 
 * 1 Lock (with single or multi channel device)
+* 1 Gate (with single or multi channel device)
+* 1 Air Purifier (with single or multi channel device)
+* 1 Audio Receiver, Set Top Box or Streaming Stick (with single or multi channel device)
 * 1 Tap/Faucet (with single or multi channel device)
 * 2 Taps/Faucets (with multi channel device)
 * 1 Irrigation Valve (with single or multi channel device)

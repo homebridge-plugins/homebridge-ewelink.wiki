@@ -56,7 +56,7 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 Set the model for this device.
 
 * `"single"` - Sonoff BASIC/MINI/RF/SV/RE5V1C
-* `"t"` - Sonoff T1/T2/T3/TX-1C
+* `"t"` - Sonoff T1/T2/T3/TX-1C/M5-1-Gang
 * `"pow"` - Sonoff POW/R2
 * `"iw"` - Sonoff IW100/IW101
 * `"s"` - Sonoff S20/S26/S31/S55
@@ -145,7 +145,7 @@ Select the accessory type to show in HomeKit.
 <td align="center"><code>0</code></td>
 <td>
 
-Only has effect when `deviceModel` is `"pow"` or `"iw"` and `showAs` is `"outlet"`.
+Only has effect when `deviceModel` is `"pow"` or `"iw"` and `showAs` is `"default"` or `"outlet"`.
 
 HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number.
 
@@ -270,7 +270,7 @@ If <code>true</code>, the open and closed states for this garage door will be sw
 
 Only has effect if `showAs` is `"garage"` or `"lock"`.
 
-Enter the 10 digit eWeLink Device ID for a DW2 or Zigbee contact sensor that can be used to determine the current state of the garage door or lock.
+Enter the 10 digit eWeLink Device ID for a DW2 or an older Zigbee contact sensor (SNZB-04, UIID 3026) that can be used to determine the current state of the garage door or lock. Newer Zigbee contact sensors (UIID 7003) do not work for this yet.
 
 </td>
 </tr>
@@ -370,6 +370,11 @@ An example for a POWR2 device to set the `OutletInUse` state to true only when t
 #### Documentation Pending
 
 * 1 Lock (with single or multi channel device)
+* 1 Lock (with Eachen GDDC5)
+* 1 Gate (with single or multi channel device)
+* 1 Air Purifier (with single or multi channel device)
+* 1 Heater/Cooler (with single channel device)
+* 1 Audio Receiver, Set Top Box or Streaming Stick (with single or multi channel device)
 * 1 Tap/Faucet (with single or multi channel device)
 * 1 Irrigation Valve (with single or multi channel device)
 * 1 Sensor (with single or multi channel device)
