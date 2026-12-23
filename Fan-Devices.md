@@ -68,6 +68,20 @@ If `true`, the light switch will be hidden from HomeKit
 </td>
 </tr>
 <tr>
+<td><code>speedAsPercent</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `deviceModel` is `"ifan"`.
+
+If `true`, the fan speed shows as a percentage (low 33%, medium 66%, high 99%) instead of levels 1 to 3. Siri's low, medium and high only work with a percentage. Changing this re-adds the fan to HomeKit, so check any scenes or automations that use it.
+
+</td>
+</tr>
+<tr>
 <td><code>ipAddress</code></td>
 <td align="center"><code>str</code></td>
 <td align="center">No</td>

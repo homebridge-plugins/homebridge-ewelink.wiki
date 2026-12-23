@@ -3,6 +3,7 @@
 * This assumes the latest device firmware and latest plugin version installed
 * Older model revisions may not (fully) support LAN mode - [more info](https://itead.cc/sonoff/what-is-lan-mode/)
 * The plugin does not support devices in DIY mode
+* ⁉️ means it is not known yet - if you have the device, let me know
 
 ### Supported Devices
 
@@ -39,6 +40,12 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff MINI-1GSP</td>
+<td align="center">🟢</td>
+<td align="center">⁉️</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+</tr>
+<tr>
 <td>Sonoff RF/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -67,6 +74,18 @@
 <td>Sonoff 4CH/PRO/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Matter Metering Switch 2/4-Channel (UIID 289/290)</td>
+<td align="center">🟢</td>
+<td align="center">⁉️</td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+</tr>
+<tr>
+<td>4-Channel Switch with eWeLink-Remote (UIID 163)</td>
+<td align="center">🟢</td>
+<td align="center">⁉️</td>
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
@@ -217,6 +236,12 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Two-Way Metering Socket (UIID 294)</td>
+<td align="center">🟢</td>
+<td align="center">⁉️</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+</tr>
+<tr>
 <td>Sonoff S55</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -342,6 +367,12 @@
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff NSPanel86PB (relay only, as a 2-channel switch)</td>
+<td align="center">🟢</td>
+<td align="center">⁉️</td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+</tr>
+<tr>
 <td>KKMOON HC-T010-EWF</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -452,6 +483,12 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff MINI-ZB1GP</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+</tr>
+<tr>
 <td>Sonoff S26R2ZB</td>
 <td align="center">⁉️</td>
 <td align="center">🔴</td>
@@ -471,6 +508,12 @@
 </tr>
 <tr>
 <td>Sonoff SNZB-02 Temp/Humidity Sensor</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff SNZB-02B/SNZB-02M Temp/Humidity Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
@@ -542,6 +585,12 @@
 <td align="center"></td>
 </tr>
 <tr>
+<td>Sonoff SNZB-06P24 Presence Sensor (with light level)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
 <td>Sonoff AirGuard TH Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -560,13 +609,25 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td>Sonoff TRVZB Radiator Valve</td>
+<td>Sonoff TRVZB Radiator Valve (1st and 2nd generation)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff TP-WGZBA Wall Thermostat</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
 </tr>
 <tr>
 <td>Sonoff SWV-BSP/SWV-ZNE Water Valve</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff SWV-ZF2E Two-Zone Water Valve</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
