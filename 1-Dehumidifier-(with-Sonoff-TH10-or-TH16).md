@@ -17,3 +17,5 @@ A fully working implementation of using a TH10/16 device as a dehumidifier is no
 You can use the home app to choose a target relative humidity and the plugin will automatically turn ON the switch if the current relative humidity rises above this target relative humidity. The plugin will turn OFF the switch once the current relative humidity reaches the target relative humidity.
 
 This can be useful if you have a dehumidifier connected to the TH device.
+
+⚠️ This needs a probe that reads humidity. It will not be added with a temperature-only probe such as the DS18B20.
