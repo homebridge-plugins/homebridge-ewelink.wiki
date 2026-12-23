@@ -28,6 +28,12 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff BASIC-1GS</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+</tr>
+<tr>
 <td>Sonoff POW/R2/R3/R316/R316D/R320D</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -42,7 +48,7 @@
 <tr>
 <td>Sonoff MINI-1GSP</td>
 <td align="center">🟢</td>
-<td align="center">⁉️</td>
+<td align="center">🔴</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
@@ -71,6 +77,12 @@
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff MINI-2GS</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+</tr>
+<tr>
 <td>Sonoff 4CH/PRO/R2/R3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -79,13 +91,25 @@
 <tr>
 <td>Matter Metering Switch 2/4-Channel (UIID 289/290)</td>
 <td align="center">🟢</td>
-<td align="center">⁉️</td>
+<td align="center">🔴</td>
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
 <td>4-Channel Switch with eWeLink-Remote (UIID 163)</td>
 <td align="center">🟢</td>
-<td align="center">⁉️</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+</tr>
+<tr>
+<td>CK-BL602-PCSW-01 Switch</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+</tr>
+<tr>
+<td>CK-BL602-SWP1-02 4-Channel Switch</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
@@ -96,6 +120,12 @@
 </tr>
 <tr>
 <td>eWeLink Virtual Switch/Button</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff iHost sub-devices (1 or 4-channel switch)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
@@ -140,7 +170,7 @@
 <tr>
 <td>Sonoff B05-B-A60</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
 </tr>
 <tr>
@@ -151,6 +181,18 @@
 </tr>
 <tr>
 <td>Konesky Mosquito Killer</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+</tr>
+<tr>
+<td>CCT Bulb (UIID 52, for example Cygnett)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Dimmable LED Controller (UIID 20006)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
@@ -187,6 +229,24 @@
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff SwitchMan R5 (as buttons)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff TX Ultimate T5-1C</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff TX Ultimate T5-2C/3C/4C</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+</tr>
+<tr>
 <td>Sonoff IW101</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -200,6 +260,12 @@
 </tr>
 <tr>
 <td>Sonoff D1</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff MINI-DIM</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">configure with <code>lightDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Light-Devices">➚</a></td>
@@ -236,9 +302,21 @@
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
+<td>Sonoff S40</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff S61STPF</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+</tr>
+<tr>
 <td>Two-Way Metering Socket (UIID 294)</td>
 <td align="center">🟢</td>
-<td align="center">⁉️</td>
+<td align="center">🔴</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
 </tr>
 <tr>
@@ -315,10 +393,16 @@
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 </tr>
 <tr>
-<td>Air Quality Sensor</td>
+<td>Air Quality Sensor (SAWF-07P/SAWF-08P)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
+</tr>
+<tr>
+<td>Wireless Temp/Humidity Sensor (UIID 242)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
 <td>Sonoff SC</td>
@@ -369,7 +453,7 @@
 <tr>
 <td>Sonoff NSPanel86PB (relay only, as a 2-channel switch)</td>
 <td align="center">🟢</td>
-<td align="center">⁉️</td>
+<td align="center">🔴</td>
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
 </tr>
 <tr>
@@ -379,7 +463,7 @@
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff NSPanel Pro (as a temperature sensor)</td>
+<td>Sonoff NSPanel Pro/Pro 120 (as a temperature sensor)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>thDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Thermostat-Devices">➚</a></td>
@@ -425,6 +509,12 @@
 </tr>
 <tr>
 <td>KingArt KING-Q1</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Electric Gate Controller (UIID 216)</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
@@ -513,7 +603,7 @@
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
 </tr>
 <tr>
-<td>Sonoff SNZB-02B/SNZB-02M Temp/Humidity Sensor</td>
+<td>Sonoff SNZB-02B/02D/02M/02WD Temp/Humidity Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>sensorDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Sensor-Devices">➚</a></td>
@@ -591,6 +681,12 @@
 <td align="center"></td>
 </tr>
 <tr>
+<td>Sonoff SNZB-03PR2 Presence Sensor (with light level)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
 <td>Sonoff AirGuard TH Sensor</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -598,6 +694,24 @@
 </tr>
 <tr>
 <td>Sonoff MINI DUO 2-Gang Switch</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff MINI DUO-L 2-Gang Switch (MINI-ZB2GS-L)</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff ZBM5-1C Wall Switch</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">configure with <code>singleDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Single-Channel-Devices">➚</a></td>
+</tr>
+<tr>
+<td>Sonoff ZBM5-3C Wall Switch</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">configure with <code>multiDevices[]</code> <a href="https://github.com/homebridge-plugins/homebridge-ewelink/wiki/Multi-Channel-Devices">➚</a></td>
@@ -640,6 +754,18 @@
 </tr>
 <tr>
 <td>Zigbee Motor Controller</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Sonoff MINI-ZBRBS Curtain Motor</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Graywind Zigbee Shades</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center"></td>
