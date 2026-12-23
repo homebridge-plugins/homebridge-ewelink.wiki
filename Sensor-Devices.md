@@ -102,6 +102,20 @@ You can offset the temperature that the SNZB-02 sensor reads. An offset of `2` m
 </td>
 </tr>
 <tr>
+<td><code>offsetFactor</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `deviceModel` is `"snzb02"` and `offset` is set.
+
+If `true`, the temperature is multiplied by `offset` instead of adding it.
+
+</td>
+</tr>
+<tr>
 <td><code>humidityOffset</code></td>
 <td align="center"><code>num</code></td>
 <td align="center">No</td>
@@ -111,7 +125,21 @@ You can offset the temperature that the SNZB-02 sensor reads. An offset of `2` m
 
 Only has effect if `deviceModel` is `"snzb02"`.
 
-You can offset the humidity that the SNZB-02 sensor reads. An offset of `2` means 2% will be added to the recorded relative humidity. Can be positive or negative.
+You can offset the humidity that the SNZB-02 sensor reads. An offset of `2` means 2% will be added to the recorded relative humidity. Can be positive or negative. Whole numbers only.
+
+</td>
+</tr>
+<tr>
+<td><code>humidityOffsetFactor</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center">No</td>
+<td align="center"><code>false</code></td>
+<td align="center"></td>
+<td>
+
+Only has effect if `deviceModel` is `"snzb02"` and `humidityOffset` is set.
+
+If `true`, the humidity is multiplied by `humidityOffset` instead of adding it.
 
 </td>
 </tr>
