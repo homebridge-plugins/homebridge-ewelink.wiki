@@ -141,6 +141,7 @@ Optional settings for iFan devices.
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
 | `deviceModel` | `string` | - | This setting has no effect except showing the relevant options for this model below. |
 | `hideLight` | `boolean` | - | If true, the light switch will be hidden from HomeKit. |
+| `speedAsPercent` | `boolean` | - | If true, the fan speed shows as a percentage (low 33%, medium 66%, high 99%) instead of levels 1 to 3. Siri's low, medium and high only work with a percentage. Changing this re-adds the fan to HomeKit, so check any scenes or automations that use it. |
 | `ipAddress` | `string` | - | You can manually set the IP address for this device if it cannot be discovered by the plugin. |
 
 ### Sensor Devices (`sensorDevices`)
