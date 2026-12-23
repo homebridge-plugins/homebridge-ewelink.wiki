@@ -1,6 +1,6 @@
 ## HTTPS API
 
-The plugin connects to the eWeLink HTTPS API on Homebridge startup to authenticate user credentials and request a list of devices and current state. The plugin also uses the HTTPS API to request the full details of a new device that is added to your eWeLink account whilst Homebridge is running.
+The plugin connects to the eWeLink HTTPS API on Homebridge startup to authenticate user credentials and request a list of devices and current state. If you add a new device to your eWeLink account, restart Homebridge so the plugin can find it. The HTTPS API is also used to control eWeLink groups.
 
 This initial connection to the eWeLink server is necessary regardless of your plugin `mode` setting (except when using LAN mode without eWeLink credentials, see last section on this page).
 
@@ -22,7 +22,7 @@ You can use the `mode` setting to allow and restrict which connection methods th
 * LAN-Only (`"lan"`)
 
   * The plugin will only communicate to supported devices via LAN
-  * Devices that don't support LAN control cannot be controlled - if you also remove your eWeLink credentials (see last section on this page), these devices are removed from Homebridge
+  * Devices that don't support LAN control are removed from Homebridge in this mode
   * The plugin will not create a web socket connection with eWeLink
   * This mode can be useful if you **only** use LAN-enabled devices and you can block the devices from accessing the internet
 
